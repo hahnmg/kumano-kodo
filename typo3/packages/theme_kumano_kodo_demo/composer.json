@@ -5,9 +5,9 @@
 	"license": "GPL-2.0-or-later",
 	"version": "0.1.0",
 	"require": {
-		"typo3/cms-core": "^14.3",
-		"typo3/cms-form": "^14.3",
-		"typo3/cms-impexp": "^14.3",
+		"typo3/cms-core": "15.0.*@dev",
+		"typo3/cms-form": "15.0.*@dev",
+		"typo3/cms-impexp": "15.0.*@dev",
 		"typo3/theme-kumano-kodo": "@dev"
 	},
 	"autoload": {
@@ -17,7 +17,10 @@
 	},
 	"extra": {
 		"typo3/cms": {
-			"extension-key": "theme_kumano_kodo_demo"
+			"extension-key": "theme_kumano_kodo_demo",
+			"Package": {
+				"providesPackages": {}
+			}
 		}
 	}
 }

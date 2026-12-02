@@ -5,11 +5,11 @@
 	"license": "GPL-2.0-or-later",
 	"version": "0.1.0",
 	"require": {
-		"typo3/cms-backend": "^14.3",
-		"typo3/cms-core": "^14.3",
-		"typo3/cms-fluid": "^14.3",
-		"typo3/cms-frontend": "^14.3",
-		"typo3/cms-rte-ckeditor": "^14.3"
+		"typo3/cms-backend": "15.0.*@dev",
+		"typo3/cms-core": "15.0.*@dev",
+		"typo3/cms-fluid": "15.0.*@dev",
+		"typo3/cms-frontend": "15.0.*@dev",
+		"typo3/cms-rte-ckeditor": "15.0.*@dev"
 	},
 	"autoload": {
 		"psr-4": {

@@ -102,8 +102,8 @@ renders every page in every language and fails on any link that points nowhere.
 
 ## TYPO3
 
-`typo3/` is a TYPO3 v14 installation for developing the packages users install;
-what they do for users is in the manual,
+`typo3/` is a TYPO3 v15 (core main) installation for developing the packages
+users install; what they do for users is in the manual,
 `typo3/packages/theme_kumano_kodo/Documentation/` (docs.typo3.org format). Why
 it is built this way: `docs/adr/2026-09-30-typo3-sitepackage.md`,
 `docs/adr/2026-10-15-one-extension.md`, `docs/adr/2026-11-26-demo-package.md`,
@@ -138,7 +138,7 @@ as the site `kumano-kodo-starter` on `/starter/`.
 | `npm run export:demo`, `npm run export:starter`                 | Writes the demo or starter from the Storybook content and exports it as the package's `data.xml` (needs DDEV); one step, so the form and its content element stay in step |
 | `npm run export:demo:content`, `npm run export:starter:content` | Only the first step: the pages and texts as JSON, for debugging                                                                                                           |
 | `npm run review:ja`                                             | Writes `docs/review/japanese.csv`: every Japanese text beside its English source, with a column for comments, for native speakers                                         |
-| `ddev composer phpstan`                                         | PHPStan at level 5, as the TYPO3 core, for PHP 8.2                                                                                                                        |
+| `ddev composer phpstan`                                         | PHPStan at level 5, as the TYPO3 core, for PHP 8.5                                                                                                                        |
 | `ddev composer test:functional`                                 | Functional tests on SQLite: rendering, the starter and the demo import (about 4 minutes)                                                                                  |
 | `npm run test:typo3`                                            | axe with colour contrast against the running site: 10 pages × 5 themes × light and dark                                                                                   |
 | `ddev exec -d /var/www/html/typo3 composer cs`                  | Checks the PHP against typo3/coding-standards; `cs:fix` corrects it                                                                                                       |

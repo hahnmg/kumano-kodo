@@ -14,7 +14,10 @@
 	},
 	"extra": {
 		"typo3/cms": {
-			"extension-key": "kumano_kodo_build"
+			"extension-key": "kumano_kodo_build",
+			"Package": {
+				"providesPackages": {}
+			}
 		}
 	}
 }
