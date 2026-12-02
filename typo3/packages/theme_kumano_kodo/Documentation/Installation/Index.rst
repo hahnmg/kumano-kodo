@@ -8,8 +8,8 @@ Installation
 
     composer require typo3/theme-kumano-kodo
 
-Installing the extension adds no pages. Add its sets to your site, install the
-demo package, or create the starter as a site of its own (below).
+Installing the extension adds no pages. Add its sets to your site, or install
+the demo or the starter package, each a site of its own (below).
 
 Every page needs one of the theme's page layouts (Default, Sidebar, Landing,
 Journal, Overview). Set one on the root page and as layout for the subpages; a
@@ -52,14 +52,13 @@ The starter
 ===========
 
 Five pages with placeholder texts to replace (home, about us, contact, imprint,
-privacy), the footer and the theme's contact form, in the reduced theme Mono. It
-is created as a site of its own from Sites › Kumano Kodo in the backend or on
-the command line, and needs impexp:
+privacy), the footer and the theme's contact form, in the reduced theme Mono, as
+a package of its own:
 
 ..  code-block:: bash
 
-    vendor/bin/typo3 kumano:starter:create
+    composer require typo3/theme-kumano-kodo-starter
 
-Without options the command picks a free site identifier and puts the site on
-`/` when it is the first one, else on `/<identifier>/`; `--identifier` and
-`--base` set both.
+TYPO3 imports it once when the package is set up, as the site
+`kumano-kodo-starter` on `/`. Demo and starter both take `/`; install one of
+them. The package needs impexp and form.

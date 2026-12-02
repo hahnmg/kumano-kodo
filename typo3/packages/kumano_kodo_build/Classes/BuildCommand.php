@@ -87,7 +87,7 @@ final class BuildCommand extends Command
     protected function execute(InputInterface $input, OutputInterface $output): int
     {
         Bootstrap::initializeBackendAuthentication();
-        $json = $input->getOption('starter') ? Environment::getProjectPath() . '/packages/theme_kumano_kodo/Resources/Private/Starter/starter.json' : $input->getOption('json');
+        $json = $input->getOption('starter') ? Environment::getProjectPath() . '/Build/Demo/starter.json' : $input->getOption('json');
         $demo = json_decode((string)file_get_contents($json), true, 512, JSON_THROW_ON_ERROR);
 
         try {

@@ -30,7 +30,8 @@
 		"typo3/cms-setup": "15.0.*@dev",
 		"typo3/cms-tstemplate": "15.0.*@dev",
 		"typo3/theme-kumano-kodo": "@dev",
-		"typo3/theme-kumano-kodo-demo": "@dev"
+		"typo3/theme-kumano-kodo-demo": "@dev",
+		"typo3/theme-kumano-kodo-starter": "@dev"
 	},
 	"config": {
 		"allow-plugins": {
@@ -55,7 +56,8 @@
 	"autoload-dev": {
 		"psr-4": {
 			"TYPO3\\CMS\\ThemeKumanoKodo\\Tests\\": "packages/theme_kumano_kodo/Tests/",
-			"TYPO3\\CMS\\ThemeKumanoKodoDemo\\Tests\\": "packages/theme_kumano_kodo_demo/Tests/"
+			"TYPO3\\CMS\\ThemeKumanoKodoDemo\\Tests\\": "packages/theme_kumano_kodo_demo/Tests/",
+			"TYPO3\\CMS\\ThemeKumanoKodoStarter\\Tests\\": "packages/theme_kumano_kodo_starter/Tests/"
 		}
 	},
 	"require-dev": {

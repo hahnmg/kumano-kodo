@@ -15,11 +15,7 @@ if [ ! -f config/system/settings.php ]; then
     TYPO3_SETUP_ADMIN_EMAIL=admin@kumano-kodo.ddev.site TYPO3_PROJECT_NAME="Kumano Kodo" \
     TYPO3_SERVER_TYPE=other vendor/bin/typo3 setup --no-interaction
     mkdir -p var && printf '%s\n' "$password" > var/admin-password
-    # setup imported the demo package as the site kumano-kodo on "/". KUMANO_STARTER=1 adds the five placeholder
-    # pages to build on, as the site kumano-kodo-starter on /starter/.
-    if [ "${KUMANO_STARTER:-}" = "1" ]; then
-        vendor/bin/typo3 kumano:starter:create --identifier=kumano-kodo-starter --base=/starter/
-    fi
+    # setup imported the demo package as the site kumano-kodo on "/" and the starter package on /starter/.
     echo "Backend: https://kumano-kodo.ddev.site/typo3 · admin / $password (also in typo3/var/admin-password)"
 else
     vendor/bin/typo3 extension:setup

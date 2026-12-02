@@ -1,0 +1,21 @@
+{
+	"name": "typo3/theme-kumano-kodo-starter",
+	"description": "Kumano Kodo starter - Five pages with placeholder texts to build a site on, in the theme's reduced look Mono",
+	"type": "typo3-cms-extension",
+	"license": "GPL-2.0-or-later",
+	"version": "0.1.0",
+	"require": {
+		"typo3/cms-core": "15.0.*@dev",
+		"typo3/cms-form": "15.0.*@dev",
+		"typo3/cms-impexp": "15.0.*@dev",
+		"typo3/theme-kumano-kodo": "@dev"
+	},
+	"extra": {
+		"typo3/cms": {
+			"extension-key": "theme_kumano_kodo_starter",
+			"Package": {
+				"providesPackages": {}
+			}
+		}
+	}
+}

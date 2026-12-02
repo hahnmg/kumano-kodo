@@ -1,7 +1,8 @@
 # The demo is a package of its own, imported on setup
 
 Date: 2026-11-26 Status: accepted; replaces the demo part of
-`2026-10-15-one-extension.md`
+`2026-10-15-one-extension.md`; its starter part is replaced by
+`2026-12-02-starter-distribution.md`
 
 ## Context
 

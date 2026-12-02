@@ -9,6 +9,7 @@ parameters:
     - packages/theme_kumano_kodo/Tests
     - packages/theme_kumano_kodo_demo/Classes
     - packages/theme_kumano_kodo_demo/Tests
+    - packages/theme_kumano_kodo_starter/Tests
     - packages/kumano_kodo_build/Classes
     # Not kumano_kodo_extras: it rests until news and container support TYPO3 v15.
   excludePaths:

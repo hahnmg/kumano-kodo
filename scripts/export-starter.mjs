@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const out = join(root, 'typo3/packages/theme_kumano_kodo/Resources/Private/Starter/starter.json');
+const out = join(root, 'typo3/Build/Demo/starter.json');
 
 const t = (en, de, ja) => ({ en, de, ja });
 const p = (text) => ({ en: `<p>${text.en}</p>`, de: `<p>${text.de}</p>`, ja: `<p>${text.ja}</p>` });

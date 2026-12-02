@@ -1,7 +1,7 @@
 base: /
 baseVariants:
   -
-    base: '%env(DDEV_PRIMARY_URL)%/'
+    base: '%env(DDEV_PRIMARY_URL)%/starter/'
     condition: 'getenv("IS_DDEV_PROJECT") == "true"'
 dependencies:
   - typo3/theme-kumano-kodo
@@ -32,5 +32,5 @@ languages:
     base: /ja/
     flag: jp
     fallbackType: strict
-rootPageId: 115
+rootPageId: 358
 websiteTitle: 'Your site'

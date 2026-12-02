@@ -25,8 +25,8 @@
 		}
 	},
 	"suggest": {
-		"typo3/cms-impexp": "Needed by kumano:starter:create",
 		"typo3/cms-form": "Forms in the theme's markup",
-		"typo3/theme-kumano-kodo-demo": "The demo site, imported on installation"
+		"typo3/theme-kumano-kodo-demo": "The demo site, imported on installation",
+		"typo3/theme-kumano-kodo-starter": "Five pages to build a site on, imported on installation"
 	}
 }

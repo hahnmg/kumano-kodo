@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5d9b399ff3fe3f46ec5c8d2d6efa988f",
+    "content-hash": "f74b40e487654a1f3676cd75ae632396",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -7513,7 +7513,7 @@
             "dist": {
                 "type": "path",
                 "url": "packages/theme_kumano_kodo",
-                "reference": "c7795cd8f4547449f2fa72d83f783063a048d1f5"
+                "reference": "ff1611fb0bdc4221201a3e3843c79fb16e264dfb"
             },
             "require": {
                 "typo3/cms-backend": "15.0.*@dev",
@@ -7524,8 +7524,8 @@
             },
             "suggest": {
                 "typo3/cms-form": "Forms in the theme's markup",
-                "typo3/cms-impexp": "Needed by kumano:starter:create",
-                "typo3/theme-kumano-kodo-demo": "The demo site, imported on installation"
+                "typo3/theme-kumano-kodo-demo": "The demo site, imported on installation",
+                "typo3/theme-kumano-kodo-starter": "Five pages to build a site on, imported on installation"
             },
             "type": "typo3-cms-framework",
             "extra": {
@@ -7581,6 +7581,37 @@
                 "GPL-2.0-or-later"
             ],
             "description": "Kumano Kodo demo - The trail journal for the theme Kumano Kodo, installed as a site: pages in English, German and Japanese with photos",
+            "transport-options": {
+                "relative": true
+            }
+        },
+        {
+            "name": "typo3/theme-kumano-kodo-starter",
+            "version": "0.1.0",
+            "dist": {
+                "type": "path",
+                "url": "packages/theme_kumano_kodo_starter",
+                "reference": "247375eabf16be5d68276e03808c4e279a6c7bcd"
+            },
+            "require": {
+                "typo3/cms-core": "15.0.*@dev",
+                "typo3/cms-form": "15.0.*@dev",
+                "typo3/cms-impexp": "15.0.*@dev",
+                "typo3/theme-kumano-kodo": "@dev"
+            },
+            "type": "typo3-cms-extension",
+            "extra": {
+                "typo3/cms": {
+                    "extension-key": "theme_kumano_kodo_starter",
+                    "Package": {
+                        "providesPackages": []
+                    }
+                }
+            },
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "Kumano Kodo starter - Five pages with placeholder texts to build a site on, in the theme's reduced look Mono",
             "transport-options": {
                 "relative": true
             }
@@ -10947,7 +10978,8 @@
         "typo3/cms-tstemplate": 20,
         "typo3/testing-framework": 20,
         "typo3/theme-kumano-kodo": 20,
-        "typo3/theme-kumano-kodo-demo": 20
+        "typo3/theme-kumano-kodo-demo": 20,
+        "typo3/theme-kumano-kodo-starter": 20
     },
     "prefer-stable": true,
     "prefer-lowest": false,
