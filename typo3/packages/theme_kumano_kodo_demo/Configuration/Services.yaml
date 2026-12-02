@@ -6,3 +6,8 @@ services:
 
   TYPO3\CMS\ThemeKumanoKodoDemo\:
     resource: '../Classes/*'
+
+  TYPO3\CMS\ThemeKumanoKodoDemo\DataProcessing\ChapterNumberProcessor:
+    tags:
+      - name: data.processor
+        identifier: kumano-chapter-number

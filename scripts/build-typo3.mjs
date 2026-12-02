@@ -9,6 +9,9 @@ import { build, createServer } from 'vite';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const pkg = join(root, 'typo3/packages/theme_kumano_kodo');
+// The journal's elements ship with the demo package, not with the theme.
+const demo = join(root, 'typo3/packages/theme_kumano_kodo_demo');
+const journal = ['organisms/chapter', 'organisms/route-map'];
 const css = join(pkg, 'Resources/Public/Css');
 const js = join(pkg, 'Resources/Public/JavaScript');
 const partials = join(pkg, 'Resources/Private/Templates/Partials/Kumano');
@@ -54,8 +57,10 @@ const buildCss = async () => {
   const parts = await Promise.all(global.map(async (f) => `/* ${f} */\n${await readFile(join(root, f), 'utf8')}`));
   await writeFile(join(css, 'global.css'), parts.join('\n'));
   const own = all.filter((c) => !c.startsWith('atoms/') && !frame.includes(c));
+  await mkdir(join(demo, 'Resources/Public/Css/Components'), { recursive: true });
   for (const c of own) {
-    await writeFile(join(css, 'Components', `${basename(c)}.css`), await readFile(join(root, 'stories', `${c}.css`), 'utf8'));
+    const target = journal.includes(c) ? join(demo, 'Resources/Public/Css') : css;
+    await writeFile(join(target, 'Components', `${basename(c)}.css`), await readFile(join(root, 'stories', `${c}.css`), 'utf8'));
   }
   return own.length;
 };
@@ -291,7 +296,7 @@ const buildLabels = async (sources) => {
   await writeXliff(language, 'messages', labelsOf, sources);
   await writeXliff(language, 'form', formLabelsOf, sources);
   await writeXliff(language, 'form_contact', contactFormLabelsOf, sources);
-  await writeXliff(language, 'journal', journalLabelsOf, sources);
+  await writeXliff(join(demo, 'Resources/Private/Language'), 'journal', journalLabelsOf, sources, 'theme_kumano_kodo_demo');
 };
 
 // Theme presets for the site settings: what an empty setting falls back to, and which fonts a theme loads.

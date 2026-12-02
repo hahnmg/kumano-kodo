@@ -704,13 +704,13 @@
 					"image": [
 						{
 							"photo": "trailhead-river",
-							"tx_themekumanokodo_span": 8,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 8,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "signpost",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 1
 						}
 					]
 				},
@@ -746,38 +746,38 @@
 					"image": [
 						{
 							"photo": "misty-valley",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "roadside-markers",
-							"tx_themekumanokodo_span": 3,
-							"tx_themekumanokodo_shift": 2
+							"tx_themekumanokododemo_span": 3,
+							"tx_themekumanokododemo_shift": 2
 						},
 						{
 							"photo": "stone-path-walkers",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "forest-stream",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "land-crab",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 2
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 2
 						},
 						{
 							"photo": "vending-machines",
-							"tx_themekumanokodo_span": 3,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 3,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "chikatsuyu-gate",
-							"tx_themekumanokodo_span": 12,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 12,
+							"tx_themekumanokododemo_shift": 0
 						}
 					]
 				},
@@ -826,63 +826,63 @@
 					"image": [
 						{
 							"photo": "morning-bus",
-							"tx_themekumanokodo_span": 3,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 3,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "cedar-canopy",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "walker-in-mist",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "root-path",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 2
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 2
 						},
 						{
 							"photo": "oji-shrine",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "cobbled-path",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "sunlit-path",
-							"tx_themekumanokodo_span": 8,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 8,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "ridge-view",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "fern-frond",
-							"tx_themekumanokodo_span": 3,
-							"tx_themekumanokodo_shift": 2
+							"tx_themekumanokododemo_span": 3,
+							"tx_themekumanokododemo_shift": 2
 						},
 						{
 							"photo": "yunomine-street",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "river-bridge",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "outdoor-bath",
-							"tx_themekumanokodo_span": 6,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 6,
+							"tx_themekumanokododemo_shift": 0
 						}
 					]
 				},
@@ -909,23 +909,23 @@
 					"image": [
 						{
 							"photo": "seaside-station",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "nachi-pagoda",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "harbour-ferry",
-							"tx_themekumanokodo_span": 7,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 7,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "ryokan-room",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 1
 						}
 					]
 				},
@@ -961,10 +961,10 @@
 							"de": "<p>Schematische Karte der Route mit sechs Stationen</p>",
 							"ja": "<p>六つの地点を結ぶルートの概略図</p>"
 						},
-						"tx_themekumanokodo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
+						"tx_themekumanokododemo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
 					},
 					"items": {
-						"tx_themekumanokodo_stations": [
+						"tx_themekumanokododemo_stations": [
 							{
 								"name": {
 									"en": "Takijiri",
@@ -1050,7 +1050,7 @@
 								"link": "page:place-nachi"
 							}
 						],
-						"tx_themekumanokodo_day_marks": [
+						"tx_themekumanokododemo_day_marks": [
 							{
 								"label": {
 									"en": "Day 1 · 3.7 km",
@@ -1500,10 +1500,10 @@
 							"de": "<p>Schematische Karte der Route mit sechs Stationen</p>",
 							"ja": "<p>六つの地点を結ぶルートの概略図</p>"
 						},
-						"tx_themekumanokodo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
+						"tx_themekumanokododemo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
 					},
 					"items": {
-						"tx_themekumanokodo_stations": [
+						"tx_themekumanokododemo_stations": [
 							{
 								"name": {
 									"en": "Takijiri",
@@ -1589,7 +1589,7 @@
 								"link": "page:place-nachi"
 							}
 						],
-						"tx_themekumanokodo_day_marks": [
+						"tx_themekumanokododemo_day_marks": [
 							{
 								"label": {
 									"en": "Day 1 · 3.7 km",
@@ -2421,10 +2421,10 @@
 							"de": "<p>Schematische Karte der Route mit sechs Stationen</p>",
 							"ja": "<p>六つの地点を結ぶルートの概略図</p>"
 						},
-						"tx_themekumanokodo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
+						"tx_themekumanokododemo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
 					},
 					"items": {
-						"tx_themekumanokodo_stations": [
+						"tx_themekumanokododemo_stations": [
 							{
 								"name": {
 									"en": "Takijiri",
@@ -2510,7 +2510,7 @@
 								"link": "page:place-nachi"
 							}
 						],
-						"tx_themekumanokodo_day_marks": [
+						"tx_themekumanokododemo_day_marks": [
 							{
 								"label": {
 									"en": "Day 1 · 3.7 km",
@@ -2792,10 +2792,10 @@
 							"de": "<p>Schematische Karte der Route mit sechs Stationen</p>",
 							"ja": "<p>六つの地点を結ぶルートの概略図</p>"
 						},
-						"tx_themekumanokodo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
+						"tx_themekumanokododemo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
 					},
 					"items": {
-						"tx_themekumanokodo_stations": [
+						"tx_themekumanokododemo_stations": [
 							{
 								"name": {
 									"en": "Takijiri",
@@ -2881,7 +2881,7 @@
 								"link": "page:place-nachi"
 							}
 						],
-						"tx_themekumanokodo_day_marks": [
+						"tx_themekumanokododemo_day_marks": [
 							{
 								"label": {
 									"en": "Day 1 · 3.7 km",
@@ -3177,10 +3177,10 @@
 							"de": "<p>Schematische Karte der Route mit sechs Stationen</p>",
 							"ja": "<p>六つの地点を結ぶルートの概略図</p>"
 						},
-						"tx_themekumanokodo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
+						"tx_themekumanokododemo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
 					},
 					"items": {
-						"tx_themekumanokodo_stations": [
+						"tx_themekumanokododemo_stations": [
 							{
 								"name": {
 									"en": "Takijiri",
@@ -3266,7 +3266,7 @@
 								"link": "page:place-nachi"
 							}
 						],
-						"tx_themekumanokodo_day_marks": [
+						"tx_themekumanokododemo_day_marks": [
 							{
 								"label": {
 									"en": "Day 1 · 3.7 km",
@@ -3566,10 +3566,10 @@
 							"de": "<p>Schematische Karte der Route mit sechs Stationen</p>",
 							"ja": "<p>六つの地点を結ぶルートの概略図</p>"
 						},
-						"tx_themekumanokodo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
+						"tx_themekumanokododemo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
 					},
 					"items": {
-						"tx_themekumanokodo_stations": [
+						"tx_themekumanokododemo_stations": [
 							{
 								"name": {
 									"en": "Takijiri",
@@ -3655,7 +3655,7 @@
 								"link": "page:place-nachi"
 							}
 						],
-						"tx_themekumanokodo_day_marks": [
+						"tx_themekumanokododemo_day_marks": [
 							{
 								"label": {
 									"en": "Day 1 · 3.7 km",
@@ -4683,13 +4683,13 @@
 					"image": [
 						{
 							"photo": "trailhead-river",
-							"tx_themekumanokodo_span": 8,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 8,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "signpost",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 1
 						}
 					]
 				},
@@ -4716,38 +4716,38 @@
 					"image": [
 						{
 							"photo": "misty-valley",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "roadside-markers",
-							"tx_themekumanokodo_span": 3,
-							"tx_themekumanokodo_shift": 2
+							"tx_themekumanokododemo_span": 3,
+							"tx_themekumanokododemo_shift": 2
 						},
 						{
 							"photo": "stone-path-walkers",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "forest-stream",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "land-crab",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 2
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 2
 						},
 						{
 							"photo": "vending-machines",
-							"tx_themekumanokodo_span": 3,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 3,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "chikatsuyu-gate",
-							"tx_themekumanokodo_span": 12,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 12,
+							"tx_themekumanokododemo_shift": 0
 						}
 					]
 				},
@@ -4774,63 +4774,63 @@
 					"image": [
 						{
 							"photo": "morning-bus",
-							"tx_themekumanokodo_span": 3,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 3,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "cedar-canopy",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "walker-in-mist",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "root-path",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 2
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 2
 						},
 						{
 							"photo": "oji-shrine",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "cobbled-path",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "sunlit-path",
-							"tx_themekumanokodo_span": 8,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 8,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "ridge-view",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "fern-frond",
-							"tx_themekumanokodo_span": 3,
-							"tx_themekumanokodo_shift": 2
+							"tx_themekumanokododemo_span": 3,
+							"tx_themekumanokododemo_shift": 2
 						},
 						{
 							"photo": "yunomine-street",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "river-bridge",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "outdoor-bath",
-							"tx_themekumanokodo_span": 6,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 6,
+							"tx_themekumanokododemo_shift": 0
 						}
 					]
 				},
@@ -4857,23 +4857,23 @@
 					"image": [
 						{
 							"photo": "seaside-station",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "nachi-pagoda",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "harbour-ferry",
-							"tx_themekumanokodo_span": 7,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 7,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "ryokan-room",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 1
 						}
 					]
 				},
@@ -6607,10 +6607,10 @@
 							"de": "<p>Schematische Karte der Route mit sechs Stationen</p>",
 							"ja": "<p>六つの地点を結ぶルートの概略図</p>"
 						},
-						"tx_themekumanokodo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
+						"tx_themekumanokododemo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
 					},
 					"items": {
-						"tx_themekumanokodo_stations": [
+						"tx_themekumanokododemo_stations": [
 							{
 								"name": {
 									"en": "Takijiri",
@@ -6696,7 +6696,7 @@
 								"link": "page:place-nachi"
 							}
 						],
-						"tx_themekumanokodo_day_marks": [
+						"tx_themekumanokododemo_day_marks": [
 							{
 								"label": {
 									"en": "Day 1 · 3.7 km",
@@ -9950,10 +9950,10 @@
 							"de": "<p>Schematische Karte der Route mit sechs Stationen</p>",
 							"ja": "<p>六つの地点を結ぶルートの概略図</p>"
 						},
-						"tx_themekumanokodo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
+						"tx_themekumanokododemo_path": "M40 200 C 140 190, 170 110, 250 100 S 360 160, 430 140 C 500 120, 520 60, 610 70 S 730 150, 800 120 C 870 90, 920 110, 960 86"
 					},
 					"items": {
-						"tx_themekumanokodo_stations": [
+						"tx_themekumanokododemo_stations": [
 							{
 								"name": {
 									"en": "Takijiri",
@@ -10039,7 +10039,7 @@
 								"link": "page:place-nachi"
 							}
 						],
-						"tx_themekumanokodo_day_marks": [
+						"tx_themekumanokododemo_day_marks": [
 							{
 								"label": {
 									"en": "Day 1 · 3.7 km",
@@ -10128,38 +10128,38 @@
 					"image": [
 						{
 							"photo": "misty-valley",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "roadside-markers",
-							"tx_themekumanokodo_span": 3,
-							"tx_themekumanokodo_shift": 2
+							"tx_themekumanokododemo_span": 3,
+							"tx_themekumanokododemo_shift": 2
 						},
 						{
 							"photo": "stone-path-walkers",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "forest-stream",
-							"tx_themekumanokodo_span": 5,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 5,
+							"tx_themekumanokododemo_shift": 0
 						},
 						{
 							"photo": "land-crab",
-							"tx_themekumanokodo_span": 4,
-							"tx_themekumanokodo_shift": 2
+							"tx_themekumanokododemo_span": 4,
+							"tx_themekumanokododemo_shift": 2
 						},
 						{
 							"photo": "vending-machines",
-							"tx_themekumanokodo_span": 3,
-							"tx_themekumanokodo_shift": 1
+							"tx_themekumanokododemo_span": 3,
+							"tx_themekumanokododemo_shift": 1
 						},
 						{
 							"photo": "chikatsuyu-gate",
-							"tx_themekumanokodo_span": 12,
-							"tx_themekumanokodo_shift": 0
+							"tx_themekumanokododemo_span": 12,
+							"tx_themekumanokododemo_shift": 0
 						}
 					]
 				},

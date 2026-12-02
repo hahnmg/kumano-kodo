@@ -6,7 +6,7 @@
 <f:argument name="date" type="string|TYPO3Fluid\Fluid\Core\Parser\UnsafeHTML" optional="{true}" description="A line above the title."/>
 <f:argument name="images" type="iterable" optional="{true}" description="File references; their span (1 to 12) and shift set the layout."/>
 
-<f:asset.css identifier="kumano-chapter" href="EXT:theme_kumano_kodo/Resources/Public/Css/Components/chapter.css"/>
+<f:asset.css identifier="kumano-chapter" href="EXT:theme_kumano_kodo_demo/Resources/Public/Css/Components/chapter.css"/>
 <section class="chapter" aria-labelledby="{id}">
     <div class="chapter-inner">
         <div class="chapter-head">
@@ -21,9 +21,9 @@
         </div>
         <kk:lightboxGroup tag="div" class="chapter-media">
             <f:for each="{images}" as="image">
-                <f:variable name="span">{image.properties.tx_themekumanokodo_span -> f:or(alternative: 6)}</f:variable>
+                <f:variable name="span">{image.properties.tx_themekumanokododemo_span -> f:or(alternative: 6)}</f:variable>
                 <f:variable name="orientation">{f:if(condition: '{image.properties.height} > {image.properties.width}', then: 'portrait', else: 'landscape')}</f:variable>
-                <f:variable name="shift">{image.properties.tx_themekumanokodo_shift -> f:or(alternative: 0)}</f:variable>
+                <f:variable name="shift">{image.properties.tx_themekumanokododemo_shift -> f:or(alternative: 0)}</f:variable>
                 <figure class="chapter-media-item chapter-media-item-{orientation} chapter-media-item-shift-{shift}" style="--span: {span}">
                     <kk:lightboxLink
                         image="{image}"

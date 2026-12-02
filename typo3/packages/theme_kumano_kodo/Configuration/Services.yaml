@@ -17,11 +17,6 @@ services:
       - name: data.processor
         identifier: kumano-structured-data
 
-  TYPO3\CMS\ThemeKumanoKodo\DataProcessing\ChapterNumberProcessor:
-    tags:
-      - name: data.processor
-        identifier: kumano-chapter-number
-
   TYPO3\CMS\ThemeKumanoKodo\DataProcessing\SectionsProcessor:
     tags:
       - name: data.processor

@@ -110,13 +110,13 @@ it is built this way: `docs/adr/2026-09-30-typo3-sitepackage.md`,
 `docs/adr/2026-09-30-typo3-content-model.md`,
 `docs/adr/2026-09-30-typo3-content-form.md`.
 
-| Package                                                         | Is                                                                                                      |
-| --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| `typo3/theme-kumano-kodo` (`theme_kumano_kodo`)                 | The theme. Sets: theme, journal                                                                         |
-| `typo3/theme-kumano-kodo-demo` (`theme_kumano_kodo_demo`)       | The demo site in `Initialisation/`, imported on setup; the set demo                                     |
-| `typo3/theme-kumano-kodo-starter` (`theme_kumano_kodo_starter`) | Five pages to build on in `Initialisation/`, imported on setup                                          |
-| `kumano-kodo/theme-extras` (`kumano_kodo_extras`)               | Sets for third-party extensions, outside the core: news, containers. Rests until they support TYPO3 v15 |
-| `kumano-kodo/build` (`kumano_kodo_build`)                       | `kumano:demo:build` for the exports below; development only, never shipped                              |
+| Package                                                         | Is                                                                                                                  |
+| --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| `typo3/theme-kumano-kodo` (`theme_kumano_kodo`)                 | The theme. Set: theme                                                                                               |
+| `typo3/theme-kumano-kodo-demo` (`theme_kumano_kodo_demo`)       | The demo site in `Initialisation/`, imported on setup; the set demo with the journal layout, route map and chapters |
+| `typo3/theme-kumano-kodo-starter` (`theme_kumano_kodo_starter`) | Five pages to build on in `Initialisation/`, imported on setup                                                      |
+| `kumano-kodo/theme-extras` (`kumano_kodo_extras`)               | Sets for third-party extensions, outside the core: news, containers. Rests until they support TYPO3 v15             |
+| `kumano-kodo/build` (`kumano_kodo_build`)                       | `kumano:demo:build` for the exports below; development only, never shipped                                          |
 
 ```
 ddev start               # installs TYPO3 and imports demo and starter on the first start

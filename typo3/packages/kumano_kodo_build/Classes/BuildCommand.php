@@ -37,8 +37,8 @@ final class BuildCommand extends Command
         'tx_themekumanokodo_links' => 'tx_themekumanokodo_entry',
         'tx_themekumanokodo_facts' => 'tx_themekumanokodo_fact',
         'tx_themekumanokodo_questions' => 'tx_themekumanokodo_question',
-        'tx_themekumanokodo_stations' => 'tx_themekumanokodo_station',
-        'tx_themekumanokodo_day_marks' => 'tx_themekumanokodo_day_mark',
+        'tx_themekumanokododemo_stations' => 'tx_themekumanokododemo_station',
+        'tx_themekumanokododemo_day_marks' => 'tx_themekumanokododemo_day_mark',
         'tx_themekumanokodo_chips' => 'tx_themekumanokodo_entry',
     ];
 

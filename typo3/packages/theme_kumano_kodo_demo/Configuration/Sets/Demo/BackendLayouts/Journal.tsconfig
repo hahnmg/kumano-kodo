@@ -1,7 +1,7 @@
 mod.web_layout.BackendLayouts {
   Journal {
-    title = LLL:theme_kumano_kodo.backend_layouts:layout.journal
-    icon = EXT:theme_kumano_kodo/Resources/Public/Images/BackendLayouts/journal.png
+    title = LLL:theme_kumano_kodo_demo.backend_layouts:layout.journal
+    icon = EXT:theme_kumano_kodo_demo/Resources/Public/Images/BackendLayouts/journal.png
     config {
       backend_layout {
         colCount = 2

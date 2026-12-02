@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
-  <file source-language="en" datatype="plaintext" original="EXT:theme_kumano_kodo/Resources/Private/Language/journal_fields.xlf" date="2026-12-02T00:00:00Z" product-name="theme_kumano_kodo">
+  <file source-language="en" datatype="plaintext" original="EXT:theme_kumano_kodo_demo/Resources/Private/Language/journal_fields.xlf" date="2026-12-02T00:00:00Z" product-name="theme_kumano_kodo_demo">
     <body>
       <trans-unit id="preview.chapter">
         <source>Chapter</source>
@@ -14,52 +14,52 @@
       <trans-unit id="sys_file_reference.palettes.chapter">
         <source>Place in the chapter</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_shift">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_shift">
         <source>Lowered by</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_shift.0">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_shift.0">
         <source>No step</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_shift.1">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_shift.1">
         <source>One step</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_shift.2">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_shift.2">
         <source>Two steps</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_span">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_span">
         <source>Width in twelfths</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_span.10">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_span.10">
         <source>10 / 12</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_span.11">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_span.11">
         <source>11 / 12</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_span.12">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_span.12">
         <source>12 / 12</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_span.2">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_span.2">
         <source>2 / 12</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_span.3">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_span.3">
         <source>3 / 12</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_span.4">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_span.4">
         <source>4 / 12</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_span.5">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_span.5">
         <source>5 / 12</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_span.6">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_span.6">
         <source>6 / 12</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_span.7">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_span.7">
         <source>7 / 12</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_span.8">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_span.8">
         <source>8 / 12</source>
       </trans-unit>
-      <trans-unit id="sys_file_reference.tx_themekumanokodo_span.9">
+      <trans-unit id="sys_file_reference.tx_themekumanokododemo_span.9">
         <source>9 / 12</source>
       </trans-unit>
       <trans-unit id="tabs.map">
@@ -83,64 +83,64 @@
       <trans-unit id="tt_content.group.kumano_journal">
         <source>Journal</source>
       </trans-unit>
-      <trans-unit id="tt_content.tx_themekumanokodo_day_marks">
+      <trans-unit id="tt_content.tx_themekumanokododemo_day_marks">
         <source>Day marks</source>
       </trans-unit>
-      <trans-unit id="tt_content.tx_themekumanokodo_path">
+      <trans-unit id="tt_content.tx_themekumanokododemo_path">
         <source>Route line (SVG path in 1000 × 250)</source>
       </trans-unit>
-      <trans-unit id="tt_content.tx_themekumanokodo_stations">
+      <trans-unit id="tt_content.tx_themekumanokododemo_stations">
         <source>Stations</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_day_mark">
+      <trans-unit id="tx_themekumanokododemo_day_mark">
         <source>Day mark</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_day_mark.label">
+      <trans-unit id="tx_themekumanokododemo_day_mark.label">
         <source>Label</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_day_mark.link">
+      <trans-unit id="tx_themekumanokododemo_day_mark.link">
         <source>Links to</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_day_mark.x">
+      <trans-unit id="tx_themekumanokododemo_day_mark.x">
         <source>Across (0–1000)</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_station">
+      <trans-unit id="tx_themekumanokododemo_station">
         <source>Station</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_station.anchor">
+      <trans-unit id="tx_themekumanokododemo_station.anchor">
         <source>Name aligned</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_station.anchor.end">
+      <trans-unit id="tx_themekumanokododemo_station.anchor.end">
         <source>Right</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_station.anchor.middle">
+      <trans-unit id="tx_themekumanokododemo_station.anchor.middle">
         <source>Centred</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_station.anchor.start">
+      <trans-unit id="tx_themekumanokododemo_station.anchor.start">
         <source>Left</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_station.boundary">
+      <trans-unit id="tx_themekumanokododemo_station.boundary">
         <source>Marks the end of a day</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_station.highlight">
+      <trans-unit id="tx_themekumanokododemo_station.highlight">
         <source>Part of the highlighted stretch</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_station.highlight.description">
+      <trans-unit id="tx_themekumanokododemo_station.highlight.description">
         <source>The stretch from the first to the last station switched on is drawn in accent, the rest of the route steps back. For a day page: switch on the stations of that day.</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_station.label_y">
+      <trans-unit id="tx_themekumanokododemo_station.label_y">
         <source>Name at (0–250)</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_station.link">
+      <trans-unit id="tx_themekumanokododemo_station.link">
         <source>Links to</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_station.name">
+      <trans-unit id="tx_themekumanokododemo_station.name">
         <source>Name</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_station.x">
+      <trans-unit id="tx_themekumanokododemo_station.x">
         <source>Across (0–1000)</source>
       </trans-unit>
-      <trans-unit id="tx_themekumanokodo_station.y">
+      <trans-unit id="tx_themekumanokododemo_station.y">
         <source>Down (0–250)</source>
       </trans-unit>
     </body>

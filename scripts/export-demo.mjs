@@ -143,11 +143,11 @@ const routeMap = (fields, day) =>
     {
       ...fields,
       bodytext: t((x) => x.kumano.route.label),
-      tx_themekumanokodo_path: c.en.kumano.route.path,
+      tx_themekumanokododemo_path: c.en.kumano.route.path,
     },
     {
       items: {
-        tx_themekumanokodo_stations: list(
+        tx_themekumanokododemo_stations: list(
           (x) => x.kumano.route.stations,
           (s, i) => ({
             name: t((x) => s(x).name),
@@ -160,7 +160,7 @@ const routeMap = (fields, day) =>
             link: link(routeLinks.stations[i]),
           }),
         ),
-        tx_themekumanokodo_day_marks: list(
+        tx_themekumanokododemo_day_marks: list(
           (x) => x.kumano.route.days,
           (d, i) => ({ label: t((x) => d(x).label), x: d(c.en).x, link: link(routeLinks.days[i]) }),
         ),
@@ -190,8 +190,8 @@ const chapter = (i, id) =>
     {
       image: dayPhotos[i].map(([name, span, shift]) => ({
         photo: name,
-        tx_themekumanokodo_span: span,
-        tx_themekumanokodo_shift: shift ?? 0,
+        tx_themekumanokododemo_span: span,
+        tx_themekumanokododemo_shift: shift ?? 0,
       })),
     },
   );

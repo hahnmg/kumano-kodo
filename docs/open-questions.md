@@ -38,6 +38,9 @@ earlier ones stay.
   files `original` and `date` as the core's check wants them, the theme is of
   type `typo3-cms-framework` with Camino's description pattern.
 - **Photos**: GPL-2.0-or-later instead of CC BY 4.0, as the code.
+- **Journal**: the route map, the chapters, their tables and the page layout
+  Journal move from the theme to the demo package, as only the demo uses them;
+  tables and fields become `tx_themekumanokododemo_*`.
 - **Starter**: a distribution of its own, `typo3/theme-kumano-kodo-starter`,
   without the backend module and the command. See
   `adr/2026-12-02-starter-distribution.md`.

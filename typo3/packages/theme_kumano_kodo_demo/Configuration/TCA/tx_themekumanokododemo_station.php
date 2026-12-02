@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 return [
     'ctrl' => [
-        'title' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_station',
+        'title' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_station',
         'label' => 'name',
         'tstamp' => 'tstamp',
         'crdate' => 'crdate',
@@ -35,7 +35,7 @@ return [
             ],
         ],
         'name' => [
-            'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_station.name',
+            'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_station.name',
             'config' => [
                 'type' => 'input',
                 'size' => 40,
@@ -44,7 +44,7 @@ return [
             ],
         ],
         'x' => [
-            'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_station.x',
+            'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_station.x',
             'config' => [
                 'type' => 'number',
                 'range' => [
@@ -54,7 +54,7 @@ return [
             ],
         ],
         'y' => [
-            'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_station.y',
+            'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_station.y',
             'config' => [
                 'type' => 'number',
                 'range' => [
@@ -64,7 +64,7 @@ return [
             ],
         ],
         'label_y' => [
-            'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_station.label_y',
+            'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_station.label_y',
             'config' => [
                 'type' => 'number',
                 'range' => [
@@ -74,21 +74,21 @@ return [
             ],
         ],
         'anchor' => [
-            'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_station.anchor',
+            'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_station.anchor',
             'config' => [
                 'type' => 'select',
                 'renderType' => 'selectSingle',
                 'items' => [
                     [
-                        'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_station.anchor.middle',
+                        'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_station.anchor.middle',
                         'value' => 'middle',
                     ],
                     [
-                        'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_station.anchor.start',
+                        'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_station.anchor.start',
                         'value' => 'start',
                     ],
                     [
-                        'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_station.anchor.end',
+                        'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_station.anchor.end',
                         'value' => 'end',
                     ],
                 ],
@@ -96,22 +96,22 @@ return [
             ],
         ],
         'boundary' => [
-            'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_station.boundary',
+            'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_station.boundary',
             'config' => [
                 'type' => 'check',
                 'renderType' => 'checkboxToggle',
             ],
         ],
         'highlight' => [
-            'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_station.highlight',
-            'description' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_station.highlight.description',
+            'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_station.highlight',
+            'description' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_station.highlight.description',
             'config' => [
                 'type' => 'check',
                 'renderType' => 'checkboxToggle',
             ],
         ],
         'link' => [
-            'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_station.link',
+            'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_station.link',
             'config' => [
                 'type' => 'link',
                 'size' => 40,

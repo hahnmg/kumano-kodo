@@ -12,7 +12,7 @@ root=$($typo3 site:show kumano-kodo | sed -n 's/.*rootPageId: *\([0-9]*\).*/\1/p
 $typo3 impexp:export data --type=xml --pid="$root" --levels=999 \
     --table=tt_content --table=tx_themekumanokodo_link --table=tx_themekumanokodo_nav_column \
     --table=tx_themekumanokodo_entry --table=tx_themekumanokodo_fact --table=tx_themekumanokodo_question \
-    --table=tx_themekumanokodo_station --table=tx_themekumanokodo_day_mark --table=sys_file_reference \
+    --table=tx_themekumanokododemo_station --table=tx_themekumanokododemo_day_mark --table=sys_file_reference \
     --table=fe_groups --table=fe_users \
     --include-related=sys_file --include-related=sys_file_metadata \
     --save-files-outside-export-file --title="Kumano Kodo demo" --dependency=theme_kumano_kodo_demo

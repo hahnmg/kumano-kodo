@@ -23,9 +23,6 @@
       <trans-unit id="column.footerLegal">
         <source>Footer: copyright and legal links (inherited)</source>
       </trans-unit>
-      <trans-unit id="layout.journal">
-        <source>Kumano Kodo: journal home without top bar</source>
-      </trans-unit>
       <trans-unit id="layout.overview">
         <source>Kumano Kodo: overview with its own hero, without top bar</source>
       </trans-unit>

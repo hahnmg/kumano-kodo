@@ -8,8 +8,8 @@ defined('TYPO3') or die();
 
 ExtensionManagementUtility::addRecordType(
     [
-        'label' => 'theme_kumano_kodo.journal_fields:tt_content.CType.kumano_chapter',
-        'description' => 'theme_kumano_kodo.journal_fields:tt_content.CType.kumano_chapter.description',
+        'label' => 'theme_kumano_kodo_demo.journal_fields:tt_content.CType.kumano_chapter',
+        'description' => 'theme_kumano_kodo_demo.journal_fields:tt_content.CType.kumano_chapter.description',
         'value' => 'kumano_chapter',
         'icon' => 'kumano-chapter',
         'group' => 'kumano_journal',

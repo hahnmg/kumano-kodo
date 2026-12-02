@@ -8,7 +8,7 @@
 <f:argument name="stations" type="iterable" description="Entries with x, y, name, label_y, anchor, boundary, highlight and link; the last is the end."/>
 <f:argument name="days" type="iterable" optional="{true}" description="Entries with x, label and link, set below the map."/>
 
-<f:asset.css identifier="kumano-route-map" href="EXT:theme_kumano_kodo/Resources/Public/Css/Components/route-map.css"/>
+<f:asset.css identifier="kumano-route-map" href="EXT:theme_kumano_kodo_demo/Resources/Public/Css/Components/route-map.css"/>
 <f:variable name="from" value=""/>
 <f:variable name="to" value=""/>
 <f:variable name="linked" value=""/>
@@ -87,17 +87,17 @@
     <figcaption class="route-map-legend type-caption">
         <f:if condition="{span}">
             <span>
-                <i class="route-map-key route-map-key-day"></i>{f:translate(key: 'mapDay', domain: 'theme_kumano_kodo.journal')}
+                <i class="route-map-key route-map-key-day"></i>{f:translate(key: 'mapDay', domain: 'theme_kumano_kodo_demo.journal')}
             </span>
         </f:if>
         <span>
-            <i class="route-map-key route-map-key-completed"></i>{f:translate(key: 'mapWalked', domain: 'theme_kumano_kodo.journal')}
+            <i class="route-map-key route-map-key-completed"></i>{f:translate(key: 'mapWalked', domain: 'theme_kumano_kodo_demo.journal')}
         </span>
         <span>
-            <i class="route-map-key route-map-key-end"></i>{f:translate(key: 'mapEnd', domain: 'theme_kumano_kodo.journal')}
+            <i class="route-map-key route-map-key-end"></i>{f:translate(key: 'mapEnd', domain: 'theme_kumano_kodo_demo.journal')}
         </span>
         <span>
-            <i class="route-map-key route-map-key-boundary"></i>{f:translate(key: 'mapBoundary', domain: 'theme_kumano_kodo.journal')}
+            <i class="route-map-key route-map-key-boundary"></i>{f:translate(key: 'mapBoundary', domain: 'theme_kumano_kodo_demo.journal')}
         </span>
     </figcaption>
 </figure>

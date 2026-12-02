@@ -12,8 +12,8 @@ Installing the extension adds no pages. Add its sets to your site, or install
 the demo or the starter package, each a site of its own (below).
 
 Every page needs one of the theme's page layouts (Default, Sidebar, Landing,
-Journal, Overview). Set one on the root page and as layout for the subpages; a
-page without layout falls back to Default.
+Overview). Set one on the root page and as layout for the subpages; a page
+without layout falls back to Default.
 
 Sets
 ====
@@ -26,10 +26,6 @@ theme. Sets for third-party extensions such as news come with the package
     The theme. It loads fluid_styled_content, felogin, indexed_search, form and
     the sitemap of seo before itself where they are installed; none of them is
     required.
-
-`typo3/theme-kumano-kodo-journal` · Kumano Kodo · Journal
-    The travel journal's own elements: a route map with linked stations and
-    days, and numbered chapters.
 
 The demo
 ========
@@ -46,7 +42,8 @@ pages, photos, a search page, a contact form and a log-in with a published
 account (user `pilgrim`, password `Kumano-Kodo-2024`) that leads to a page only
 logged-in visitors see. Unknown addresses answer with its page "Page not found".
 The package brings the set Kumano Kodo · Demo (`typo3/theme-kumano-kodo-demo`)
-and needs impexp and form.
+with the journal's own page layout Journal and its elements Route map and
+Chapter, and needs impexp and form.
 
 The starter
 ===========

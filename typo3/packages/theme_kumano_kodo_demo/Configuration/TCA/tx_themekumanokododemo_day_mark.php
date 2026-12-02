@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 return [
     'ctrl' => [
-        'title' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_day_mark',
+        'title' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_day_mark',
         'label' => 'label',
         'tstamp' => 'tstamp',
         'crdate' => 'crdate',
@@ -35,7 +35,7 @@ return [
             ],
         ],
         'label' => [
-            'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_day_mark.label',
+            'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_day_mark.label',
             'config' => [
                 'type' => 'input',
                 'size' => 40,
@@ -44,7 +44,7 @@ return [
             ],
         ],
         'x' => [
-            'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_day_mark.x',
+            'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_day_mark.x',
             'config' => [
                 'type' => 'number',
                 'range' => [
@@ -55,7 +55,7 @@ return [
         ],
 
         'link' => [
-            'label' => 'theme_kumano_kodo.journal_fields:tx_themekumanokodo_day_mark.link',
+            'label' => 'theme_kumano_kodo_demo.journal_fields:tx_themekumanokododemo_day_mark.link',
             'config' => [
                 'type' => 'link',
                 'size' => 40,
