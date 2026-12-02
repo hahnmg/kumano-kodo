@@ -150,10 +150,6 @@
         <source>Where you write about the walk, if anywhere.</source>
         <target>ウォークについて書いている場所があれば。</target>
       </trans-unit>
-      <trans-unit id="element.departure.properties.elementDescription">
-        <source>As day.month.year, for example 25.04.2024.</source>
-        <target>日.月.年の形式で。例：25.04.2024</target>
-      </trans-unit>
       <trans-unit id="element.photo.properties.elementDescription">
         <source>JPG or PNG.</source>
         <target>JPGまたはPNG。</target>

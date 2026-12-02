@@ -754,7 +754,6 @@ const build = (p: Photos): LocaleContent => {
     groupSize: 'グループの人数',
     arrival: '到着日',
     departure: '出発日',
-    departureHint: '日.月.年の形式で。例：25.04.2024',
     account: 'アカウント',
     password: 'パスワード',
     newPassword: '新しいパスワード',

@@ -27,10 +27,6 @@ Forms (form)
     language. The theme ships a plain contact form (name, email, message,
     consent) to pick in the form plugin.
 
-    The element "Date picker" works as a text field for a date in the form's
-    format: its calendar needs jQuery UI, which the theme does not load. For a
-    calendar, use the element "Date", which shows the browser's own.
-
 Sitemap (seo)
     `/sitemap.xml`. Pages with "No index" stay out. Absolute URLs need a site
     base with a host.

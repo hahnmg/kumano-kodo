@@ -1356,11 +1356,7 @@ const walkForm = () => {
             renderables: [
               field('arrival-column', 'GridColumn', '', { renderables: [field('arrival', 'Date', w(c.en).arrival)] }),
               field('departure-column', 'GridColumn', '', {
-                renderables: [
-                  field('departure', 'DatePicker', w(c.en).departure, {
-                    properties: { dateFormat: 'd.m.Y', elementDescription: w(c.en).departureHint },
-                  }),
-                ],
+                renderables: [field('departure', 'Date', w(c.en).departure)],
               }),
             ],
           }),
@@ -1461,7 +1457,7 @@ const walkForm = () => {
       'route-file': v.routeFile,
     }).forEach(([id, text]) => label(id, text));
     u['element.new-password.properties.confirmationLabel'] = v.confirmPassword;
-    Object.entries({ website: v.websiteHint, departure: v.departureHint, photo: v.photoHint, 'route-file': v.fileHint }).forEach(
+    Object.entries({ website: v.websiteHint, photo: v.photoHint, 'route-file': v.fileHint }).forEach(
       ([id, text]) => (u[`element.${id}.properties.elementDescription`] = text),
     );
     Object.entries({ route: v.routes, pace: v.paces, interests: v.interestOptions, languages: v.languageOptions }).forEach(([id, list]) =>

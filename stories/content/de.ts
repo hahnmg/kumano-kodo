@@ -777,7 +777,6 @@ const build = (p: Photos): LocaleContent => {
     groupSize: 'Wandernde in deiner Gruppe',
     arrival: 'Anreise',
     departure: 'Abreise',
-    departureHint: 'Als Tag.Monat.Jahr, zum Beispiel 25.04.2024.',
     account: 'Dein Konto',
     password: 'Passwort',
     newPassword: 'Neues Passwort',

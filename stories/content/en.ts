@@ -780,7 +780,6 @@ const build = (p: Photos) => {
     groupSize: 'Walkers in your group',
     arrival: 'Arrival',
     departure: 'Departure',
-    departureHint: 'As day.month.year, for example 25.04.2024.',
     account: 'Your account',
     password: 'Password',
     newPassword: 'New password',

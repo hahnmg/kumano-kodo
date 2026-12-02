@@ -9,11 +9,11 @@ errorHandling:
   -
     errorCode: 403
     errorHandler: Page
-    errorContentSource: 't3://page?uid=1582'
+    errorContentSource: 't3://page?uid=328'
   -
     errorCode: 404
     errorHandler: Page
-    errorContentSource: 't3://page?uid=1588'
+    errorContentSource: 't3://page?uid=334'
 languages:
   -
     languageId: 0
@@ -41,5 +41,5 @@ languages:
     base: /ja/
     flag: jp
     fallbackType: strict
-rootPageId: 1498
+rootPageId: 244
 websiteTitle: 'Kumano Kodo'

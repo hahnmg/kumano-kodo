@@ -150,10 +150,6 @@
         <source>Where you write about the walk, if anywhere.</source>
         <target>Wo du über die Wanderung schreibst, falls irgendwo.</target>
       </trans-unit>
-      <trans-unit id="element.departure.properties.elementDescription">
-        <source>As day.month.year, for example 25.04.2024.</source>
-        <target>Als Tag.Monat.Jahr, zum Beispiel 25.04.2024.</target>
-      </trans-unit>
       <trans-unit id="element.photo.properties.elementDescription">
         <source>JPG or PNG.</source>
         <target>JPG oder PNG.</target>

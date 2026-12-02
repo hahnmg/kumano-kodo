@@ -30,7 +30,7 @@ export const walkForm = (c: Content, step: WalkFormStep = 0): string => {
       textField({ label: w.groupSize, name: 'group', type: 'number', min: 1, max: 12, value: '2' }),
       formRow([
         textField({ label: w.arrival, name: 'arrival', type: 'date' }),
-        textField({ label: w.departure, name: 'departure', placeholder: 'd.m.Y', description: w.departureHint }),
+        textField({ label: w.departure, name: 'departure', type: 'date' }),
       ]),
       formFieldset(w.account, [
         textField({ label: w.password, name: 'password', type: 'password', autocomplete: 'current-password' }),

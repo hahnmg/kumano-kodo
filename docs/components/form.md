@@ -27,11 +27,11 @@ Parts for EXT:form's other element types, in the same file:
 | `formSummary`  | SummaryPage         | each page's label as an H4, then one row per answer, label left and value right                   |
 
 Every other type maps to an atom: Text, Email, Telephone, Url, Number, Date,
-DatePicker, Password and AdvancedPassword to Text Field; SingleSelect,
-CountrySelect and MultiSelect to Select; Textarea; Checkbox; RadioButton and
-MultiCheckbox to Choice Group; FileUpload and ImageUpload to File Upload. A
-ContentElement renders the chosen element inside the form without its section
-spacing. Hidden and Honeypot render nothing to see.
+Password and AdvancedPassword to Text Field; SingleSelect, CountrySelect and
+MultiSelect to Select; Textarea; Checkbox; RadioButton and MultiCheckbox to
+Choice Group; FileUpload and ImageUpload to File Upload. A ContentElement
+renders the chosen element inside the form without its section spacing. Hidden
+and Honeypot render nothing to see.
 
 Tokens: `--space-8`, `--space-12`, `--space-14`, `--space-16`, `--space-24`,
 `--color-muted`, `--color-ink`, `--color-line`, `--color-accent`,
