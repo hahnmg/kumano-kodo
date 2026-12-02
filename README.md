@@ -114,7 +114,7 @@ it is built this way: `docs/adr/2026-09-30-typo3-sitepackage.md`,
 | --------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
 | `typo3/theme-kumano-kodo` (`theme_kumano_kodo`)           | The theme. Sets: theme, journal. The starter is created by `kumano:starter:create` or Sites › Kumano Kodo |
 | `typo3/theme-kumano-kodo-demo` (`theme_kumano_kodo_demo`) | The demo site in `Initialisation/`, imported on setup; the set demo                                       |
-| `kumano-kodo/theme-extras` (`kumano_kodo_extras`)         | Sets for third-party extensions, outside the core: news                                                   |
+| `kumano-kodo/theme-extras` (`kumano_kodo_extras`)         | Sets for third-party extensions, outside the core: news, containers. Rests until they support TYPO3 v15   |
 | `kumano-kodo/build` (`kumano_kodo_build`)                 | `kumano:demo:build` for the exports below; development only, never shipped                                |
 
 ```

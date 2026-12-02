@@ -34,6 +34,9 @@ Sitemap (seo)
 Third-party
 ===========
 
+None of these supports TYPO3 v15 yet; the theme's support for them waits until
+they do.
+
 Container (b13/container)
     Optional. The set **Kumano Kodo · Containers**
     (`kumano-kodo/theme-extras-containers`) of the package

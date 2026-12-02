@@ -15,18 +15,34 @@ earlier ones stay.
 | Containers in the core (v15): restore Section and Columns                                                                          | Alexander with Benni Mack                                              | Sections and page layouts; see adr 2026-12-02               |
 | Package type `typo3-cms-framework` now that no container is required                                                               | Alexander                                                              | `typo3-cms-extension`                                       |
 | Japanese web font: bundle Noto Sans JP or use system fonts                                                                         | Alexander                                                              | Runtime download stays                                      |
-| Photo licence: CC BY 4.0, GPL or CC0                                                                                               | Alexander                                                              | CC BY 4.0                                                   |
 | Contrast of text on photos (hero figures): axe measures it against the page behind the photo                                       | A check that reads the photo and its scrim                             | Excluded from the contrast rule only; checked by eye        |
 | Visual Editor 1.11.1 fails on rich-text fields with the RTE preset `minimal` (no `editor.externalPlugins`, TextViewHelper.php:342) | Visual editing moving into the core (#111576)                          | No workaround in the theme; rich text not editable in place |
 
 ## Decided, to do
 
-Nothing decided is waiting to be built.
+- License headers in all PHP files; `original` and `date` in the English XLIFF
+  files; type `typo3-cms-framework` and the description in Camino's pattern.
+- Photos under GPL-2.0-or-later instead of CC BY 4.0.
+- The starter as a distribution of its own (`Initialisation/`), without the
+  backend module and the command; next to the demo.
+- Noto Sans JP moves to `kumano-kodo/theme-extras`; Japanese falls back to the
+  system font in the theme.
+- Crowdin: Alexander registers the project with the localization team; the
+  German and Japanese XLIFF files leave the repository once they are there.
 
 ## Decisions
 
 ### 2026-12-02
 
+- **Core first**: what keeps the theme out of the core can be revised; the goal
+  is a mergeable patch.
+- **TYPO3 v15**: development runs against the core main on PHP 8.5. news,
+  b13/container and the Visual Editor do not support v15 yet, so
+  `kumano-kodo/theme-extras` rests and is not installed.
+- **Demo**: stays as it is, three languages and all photos. Whether it is a
+  package of its own or part of the theme, and whether the core takes the
+  starter, Alexander settles with Benni Mack. The installer offers a choice only
+  in classic mode; with Composer it imports every installed distribution.
 - **Containers**: no container elements in the theme until the core has them.
   Sections by the field Continue the section above; content and sidebar by the
   layout Sidebar; the route's page top and its list by two areas of Landing; no
