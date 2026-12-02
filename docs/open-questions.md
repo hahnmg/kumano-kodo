@@ -5,23 +5,21 @@ earlier ones stay.
 
 ## Waiting
 
-| Topic                                                                                                                              | Waiting for                                                            | Until then                                                  |
-| ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ----------------------------------------------------------- |
-| Themes that differ more (colour, type, header, vertical rhythm, type on large images)                                              | Annett's direction                                                     | Nothing is built                                            |
-| Japanese texts checked by a native speaker                                                                                         | Alexander finds reviewers; a table of every Japanese text goes to them | Known problem in the manual                                 |
-| A real YouTube clip for Atoms › Video › External                                                                                   | Alexander                                                              | The story keeps a placeholder id                            |
-| Core content elements without fluid_styled_content                                                                                 | What TYPO3 v15's core does                                             | Kumano renders its own elements only                        |
-| npm audit (braces, source-map-js, development only)                                                                                | Dependabot                                                             | No manual upgrade                                           |
-| Containers in the core (v15): restore Section and Columns                                                                          | Alexander with Benni Mack                                              | Sections and page layouts; see adr 2026-12-02               |
-| Package type `typo3-cms-framework` now that no container is required                                                               | Alexander                                                              | `typo3-cms-extension`                                       |
-| Japanese web font: bundle Noto Sans JP or use system fonts                                                                         | Alexander                                                              | Runtime download stays                                      |
-| Contrast of text on photos (hero figures): axe measures it against the page behind the photo                                       | A check that reads the photo and its scrim                             | Excluded from the contrast rule only; checked by eye        |
-| Visual Editor 1.11.1 fails on rich-text fields with the RTE preset `minimal` (no `editor.externalPlugins`, TextViewHelper.php:342) | Visual editing moving into the core (#111576)                          | No workaround in the theme; rich text not editable in place |
+| Topic                                                                                                                              | Waiting for                                                         | Until then                                                  |
+| ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------------------- |
+| Themes that differ more (colour, type, header, vertical rhythm, type on large images)                                              | Annett's direction                                                  | Nothing is built                                            |
+| Japanese texts checked by a native speaker                                                                                         | Labels through Crowdin; the demo pages need a reviewer of their own | Known problem in the manual                                 |
+| A real YouTube clip for Atoms › Video › External                                                                                   | Alexander                                                           | The story keeps a placeholder id                            |
+| Core content elements without fluid_styled_content                                                                                 | What TYPO3 v15's core does                                          | Kumano renders its own elements only                        |
+| npm audit (braces, source-map-js, development only)                                                                                | Dependabot                                                          | No manual upgrade                                           |
+| Containers in the core (v15): restore Section and Columns                                                                          | Alexander with Benni Mack                                           | Sections and page layouts; see adr 2026-12-02               |
+| Package type `typo3-cms-framework` now that no container is required                                                               | Alexander                                                           | `typo3-cms-extension`                                       |
+| Japanese web font: bundle Noto Sans JP or use system fonts                                                                         | Alexander                                                           | Runtime download stays                                      |
+| Contrast of text on photos (hero figures): axe measures it against the page behind the photo                                       | Accepted: checked by eye                                            | Known problem in the manual                                 |
+| Visual Editor 1.11.1 fails on rich-text fields with the RTE preset `minimal` (no `editor.externalPlugins`, TextViewHelper.php:342) | Visual editing moving into the core (#111576)                       | No workaround in the theme; rich text not editable in place |
 
 ## Decided, to do
 
-- Noto Sans JP moves to `kumano-kodo/theme-extras`; Japanese falls back to the
-  system font in the theme.
 - Crowdin: Alexander registers the project with the localization team; the
   German and Japanese XLIFF files leave the repository once they are there.
 
@@ -38,6 +36,14 @@ earlier ones stay.
   files `original` and `date` as the core's check wants them, the theme is of
   type `typo3-cms-framework` with Camino's description pattern.
 - **Photos**: GPL-2.0-or-later instead of CC BY 4.0, as the code.
+- **Noto Sans JP**: in `kumano-kodo/theme-extras` as the set
+  `kumano-kodo/theme-extras-japanese`; the theme uses the system's Japanese
+  font.
+- **composer.json**: the theme's follows Camino's; `version` and
+  `providesPackages` stay until the core lists the theme as a framework package.
+- **Smaller fixes**: TrimComponentOutput trims the components again (prefix
+  since the rename); layout previews for Sidebar and Default; functional test
+  instances are no longer synced by Mutagen.
 - **Journal**: the route map, the chapters, their tables and the page layout
   Journal move from the theme to the demo package, as only the demo uses them;
   tables and fields become `tx_themekumanokododemo_*`.

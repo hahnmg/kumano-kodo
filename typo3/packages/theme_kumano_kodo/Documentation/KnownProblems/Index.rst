@@ -13,4 +13,9 @@ fluid_styled_content and lib.contentElement
 
 Japanese texts
     The Japanese texts of the demo and the interface have not been checked by a
-    native speaker.
+    native speaker. The interface's labels will be, through Crowdin.
+
+Contrast of text on photos
+    The figures over the hero photo are checked by eye: the automatic contrast
+    check measures them against the page behind the photo, not against the photo
+    and its scrim, and leaves them out.
