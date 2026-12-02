@@ -1,6 +1,7 @@
 mod.web_layout.BackendLayouts {
   Sidebar {
     title = LLL:theme_kumano_kodo.backend_layouts:layout.sidebar
+    icon = EXT:theme_kumano_kodo/Resources/Public/Images/BackendLayouts/sidebar.png
     config {
       backend_layout {
         colCount = 2
