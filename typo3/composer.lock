@@ -7513,7 +7513,7 @@
             "dist": {
                 "type": "path",
                 "url": "packages/theme_kumano_kodo",
-                "reference": "ff1611fb0bdc4221201a3e3843c79fb16e264dfb"
+                "reference": "431558b3f44ec981624eec73e1a43e8df1aa636d"
             },
             "require": {
                 "typo3/cms-backend": "15.0.*@dev",
@@ -7522,6 +7522,9 @@
                 "typo3/cms-frontend": "15.0.*@dev",
                 "typo3/cms-rte-ckeditor": "15.0.*@dev"
             },
+            "conflict": {
+                "typo3/cms": "*"
+            },
             "suggest": {
                 "typo3/cms-form": "Forms in the theme's markup",
                 "typo3/theme-kumano-kodo-demo": "The demo site, imported on installation",
@@ -7529,6 +7532,9 @@
             },
             "type": "typo3-cms-framework",
             "extra": {
+                "branch-alias": {
+                    "dev-main": "15.0.x-dev"
+                },
                 "typo3/cms": {
                     "extension-key": "theme_kumano_kodo",
                     "Package": {
@@ -7544,7 +7550,30 @@
             "license": [
                 "GPL-2.0-or-later"
             ],
+            "authors": [
+                {
+                    "name": "TYPO3 Core Team",
+                    "email": "typo3cms@typo3.org",
+                    "role": "Developer"
+                }
+            ],
             "description": "TYPO3 Theme: \"Kumano Kodo\" - A theme for TYPO3 sites, built from the Kumano Kodo design system",
+            "homepage": "https://typo3.community/",
+            "support": {
+                "issues": "https://forge.typo3.org/issues/",
+                "forum": "https://talk.typo3.org/",
+                "source": "https://github.com/TYPO3/typo3/",
+                "docs": "https://docs.typo3.org/",
+                "rss": "https://news.typo3.com/rss/",
+                "chat": "https://typo3.community/meet/slack/",
+                "security": "https://typo3.org/security/"
+            },
+            "funding": [
+                {
+                    "type": "membership",
+                    "url": "https://typo3.org/membership"
+                }
+            ],
             "transport-options": {
                 "relative": true
             }
