@@ -3,8 +3,16 @@
 <f:section name="Main">
     <main id="main">
         <!--TYPO3SEARCH_begin-->
+        <f:if condition="{rows.top}">
+            <f:then>
+                <f:render partial="Page/Row" arguments="{row: rows.top, layout: 'hero'}"/>
+            </f:then>
+            <f:else>
+                <f:render partial="Page/Sections" arguments="{blocks: sections.top}"/>
+            </f:else>
+        </f:if>
         <f:if condition="{content.main}">
-            <f:render.contentArea contentArea="{content.main}"/>
+            <f:render partial="Page/Sections" arguments="{blocks: sections.main}"/>
         </f:if>
         <!--TYPO3SEARCH_end-->
     </main>

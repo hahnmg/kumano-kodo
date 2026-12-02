@@ -1,6 +1,7 @@
 # Containers for layout, content elements per family
 
-Date: 2026-09-30 Status: accepted Supersedes: the content part of
+Date: 2026-09-30 Status: accepted; layout part replaced by
+`2026-12-02-placement-instead-of-containers.md` Supersedes: the content part of
 2026-09-30-typo3-content-and-theme-settings.md
 
 ## Context

@@ -1,0 +1,5 @@
+name: kumano-kodo/theme-extras-containers
+label: 'Kumano Kodo · Containers'
+# Section and Columns as container elements of EXT:container, beside the theme's sections and page layouts.
+dependencies:
+  - typo3/theme-kumano-kodo

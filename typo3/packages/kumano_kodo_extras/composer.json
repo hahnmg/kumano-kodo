@@ -5,6 +5,7 @@
 	"license": "GPL-2.0-or-later",
 	"version": "0.1.0",
 	"require": {
+		"b13/container": "^4.1",
 		"georgringer/news": "^14.1",
 		"typo3/theme-kumano-kodo": "@dev"
 	},

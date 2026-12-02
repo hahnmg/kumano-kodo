@@ -84,17 +84,11 @@ const pages = [
     ],
   }),
   page('contact', 'home', '/contact', titles.contact, {
+    layout: 'Sidebar',
     content: [
-      el(
-        'kumano_columns',
-        { tx_themekumanokodo_layout: 'content-sidebar' },
-        {
-          children: {
-            201: [el('form_formframework', { pi_flexform: formFlexform })],
-            202: [text(t('Write to us using the form.', 'Schreiben Sie uns über das Formular.', 'フォームからご連絡ください。'))],
-          },
-        },
-      ),
+      // The layout With sidebar: the form, and the text beside it.
+      { ...el('form_formframework', { pi_flexform: formFlexform }), colPos: 1 },
+      { ...text(t('Write to us using the form.', 'Schreiben Sie uns über das Formular.', 'フォームからご連絡ください。')), colPos: 2 },
     ],
   }),
   page('imprint', 'home', '/imprint', titles.imprint, {

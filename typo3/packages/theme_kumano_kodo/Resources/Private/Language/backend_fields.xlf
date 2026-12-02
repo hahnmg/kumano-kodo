@@ -2,15 +2,6 @@
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
   <file source-language="en" datatype="plaintext" original="backend_fields" product-name="theme_kumano_kodo">
     <body>
-      <trans-unit id="container.kumano_columns.201">
-        <source>First column</source>
-      </trans-unit>
-      <trans-unit id="container.kumano_columns.202">
-        <source>Second column</source>
-      </trans-unit>
-      <trans-unit id="container.kumano_section.201">
-        <source>Content</source>
-      </trans-unit>
       <trans-unit id="frame.label">
         <source>Background</source>
       </trans-unit>
@@ -149,12 +140,6 @@
       <trans-unit id="tt_content.CType.kumano_cards.description">
         <source>Cards of one style, as a grid or a slider.</source>
       </trans-unit>
-      <trans-unit id="tt_content.CType.kumano_columns">
-        <source>Columns</source>
-      </trans-unit>
-      <trans-unit id="tt_content.CType.kumano_columns.description">
-        <source>Two columns side by side in one of the design's arrangements.</source>
-      </trans-unit>
       <trans-unit id="tt_content.CType.kumano_facts">
         <source>Facts</source>
       </trans-unit>
@@ -197,12 +182,6 @@
       <trans-unit id="tt_content.CType.kumano_questions.description">
         <source>Questions that open to their answer, beside the heading.</source>
       </trans-unit>
-      <trans-unit id="tt_content.CType.kumano_section">
-        <source>Section</source>
-      </trans-unit>
-      <trans-unit id="tt_content.CType.kumano_section.description">
-        <source>A section of the page holding elements one below the other.</source>
-      </trans-unit>
       <trans-unit id="tt_content.CType.kumano_text_image">
         <source>Text and image</source>
       </trans-unit>
@@ -211,9 +190,6 @@
       </trans-unit>
       <trans-unit id="tt_content.bodytext.description.caption">
         <source>The caption. Empty: the caption of the photo itself.</source>
-      </trans-unit>
-      <trans-unit id="tt_content.group.kumano_layout">
-        <source>Layout</source>
       </trans-unit>
       <trans-unit id="tt_content.group.kumano_lists">
         <source>Cards, lists and facts</source>
@@ -319,6 +295,12 @@
       </trans-unit>
       <trans-unit id="tt_content.tx_themekumanokodo_facts.description.hero">
         <source>Figures on the photo.</source>
+      </trans-unit>
+      <trans-unit id="tt_content.tx_themekumanokodo_join">
+        <source>Continue the section above</source>
+      </trans-unit>
+      <trans-unit id="tt_content.tx_themekumanokodo_join.description">
+        <source>The element joins the section of the element above: one background, one spacing, one anchor, all from the section's first element. A Header element that starts a section is its heading.</source>
       </trans-unit>
       <trans-unit id="tt_content.tx_themekumanokodo_layout">
         <source>Arrangement</source>

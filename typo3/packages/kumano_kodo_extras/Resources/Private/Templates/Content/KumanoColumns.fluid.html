@@ -43,7 +43,7 @@
                     <f:fragment name="second">{second -> f:format.raw()}</f:fragment>
                 </kk:split>
             </f:variable>
-            <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 1, bleed: 0, body: body}"/>
+            <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 1, bleed: 0, body: body}"/>
         </f:else>
     </f:if>
 </f:section>

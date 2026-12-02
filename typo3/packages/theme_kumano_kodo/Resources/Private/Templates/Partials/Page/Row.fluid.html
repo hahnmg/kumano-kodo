@@ -1,0 +1,38 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" xmlns:kk="http://typo3.org/ns/TYPO3/CMS/ThemeKumanoKodo/Components" data-namespace-typo3-fluid="true">
+<f:comment>Two areas of the page layout side by side: content and sidebar in a section, or the page top beside its panel.</f:comment>
+<f:variable name="first"><f:render section="Column" arguments="{records: row.first}"/></f:variable>
+<f:variable name="second"><f:render section="Column" arguments="{records: row.second}"/></f:variable>
+<f:if condition="{layout} == 'hero'">
+    <f:then>
+        <kk:heroSplit>
+            <f:fragment name="text">{first -> f:format.raw()}</f:fragment>
+            <f:fragment name="panel">{second -> f:format.raw()}</f:fragment>
+        </kk:heroSplit>
+    </f:then>
+    <f:else>
+        <kk:section tone="paper" space="default" bleed="0">
+            <kk:split ratio="{layout}" align="start">
+                <f:fragment name="first">{first -> f:format.raw()}</f:fragment>
+                <f:fragment name="second">{second -> f:format.raw()}</f:fragment>
+            </kk:split>
+        </kk:section>
+    </f:else>
+</f:if>
+
+<f:section name="Column">
+    <f:if condition="{records -> f:count()} == 1">
+        <f:then>
+            <f:render.record record="{records.0}"/>
+        </f:then>
+        <f:else>
+            <f:if condition="{records}">
+                <kk:stack gap="column">
+                    <f:for each="{records}" as="record">
+                        <f:render.record record="{record}"/>
+                    </f:for>
+                </kk:stack>
+            </f:if>
+        </f:else>
+    </f:if>
+</f:section>
+</html>

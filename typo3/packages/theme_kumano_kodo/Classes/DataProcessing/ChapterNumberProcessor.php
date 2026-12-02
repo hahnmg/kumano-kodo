@@ -28,7 +28,6 @@ final class ChapterNumberProcessor implements DataProcessorInterface
         $before = (int)$query->count('uid')->from('tt_content')->where(
             $query->expr()->eq('pid', $query->createNamedParameter((int)$row['pid'])),
             $query->expr()->eq('colPos', $query->createNamedParameter((int)$row['colPos'])),
-            $query->expr()->eq('tx_container_parent', $query->createNamedParameter((int)($row['tx_container_parent'] ?? 0))),
             $query->expr()->eq('CType', $query->createNamedParameter('kumano_chapter')),
             $query->expr()->in('sys_language_uid', [0, -1]),
             $query->expr()->lt('sorting', $query->createNamedParameter($sorting)),

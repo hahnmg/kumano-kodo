@@ -17,7 +17,7 @@ final class StarterInstallerTest extends FunctionalTestCase
 {
     protected array $coreExtensionsToLoad = ['impexp', 'rte_ckeditor'];
 
-    protected array $testExtensionsToLoad = ['b13/container', 'typo3/theme-kumano-kodo'];
+    protected array $testExtensionsToLoad = ['typo3/theme-kumano-kodo'];
 
     protected function setUp(): void
     {

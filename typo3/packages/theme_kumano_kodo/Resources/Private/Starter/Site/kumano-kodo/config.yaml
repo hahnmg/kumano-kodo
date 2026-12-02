@@ -32,5 +32,5 @@ languages:
     base: /ja/
     flag: jp
     fallbackType: strict
-rootPageId: 226
+rootPageId: 1483
 websiteTitle: 'Your site'

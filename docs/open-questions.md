@@ -12,7 +12,8 @@ earlier ones stay.
 | A real YouTube clip for Atoms › Video › External                                                                                   | Alexander                                                              | The story keeps a placeholder id                            |
 | Core content elements without fluid_styled_content                                                                                 | What TYPO3 v15's core does                                             | Kumano renders its own elements only                        |
 | npm audit (braces, source-map-js, development only)                                                                                | Dependabot                                                             | No manual upgrade                                           |
-| Containers (b13/container) in the core theme                                                                                       | Alexander with Benni Mack                                              | Untouched; nothing new builds on them                       |
+| Containers in the core (v15): restore Section and Columns                                                                          | Alexander with Benni Mack                                              | Sections and page layouts; see adr 2026-12-02               |
+| Package type `typo3-cms-framework` now that no container is required                                                               | Alexander                                                              | `typo3-cms-extension`                                       |
 | Japanese web font: bundle Noto Sans JP or use system fonts                                                                         | Alexander                                                              | Runtime download stays                                      |
 | Photo licence: CC BY 4.0, GPL or CC0                                                                                               | Alexander                                                              | CC BY 4.0                                                   |
 | Contrast of text on photos (hero figures): axe measures it against the page behind the photo                                       | A check that reads the photo and its scrim                             | Excluded from the contrast rule only; checked by eye        |
@@ -23,6 +24,15 @@ earlier ones stay.
 Nothing decided is waiting to be built.
 
 ## Decisions
+
+### 2026-12-02
+
+- **Containers**: no container elements in the theme until the core has them.
+  Sections by the field Continue the section above; content and sidebar by the
+  layout Sidebar; the route's page top and its list by two areas of Landing; no
+  free columns. Section and Columns as containers stay in
+  `kumano-kodo/theme-extras-containers`. Every former row and how to go back:
+  `adr/2026-12-02-placement-instead-of-containers.md`.
 
 ### 2026-11-26
 

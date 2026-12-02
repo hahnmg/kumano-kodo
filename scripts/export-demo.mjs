@@ -73,9 +73,16 @@ const el = (type, fields = {}, extra = {}) => ({
 // Buttons and the link below a list are entries of the element's Links.
 const links = (...items) => ({ tx_themekumanokodo_links: items });
 const list = (pickList, map) => pickList(c.en).map((_, i) => map((x) => pickList(x)[i], i));
-const section = (fields, children) => el('kumano_section', fields, { children: { 201: children } });
-const columns = (layout, fields, first, second) =>
-  el('kumano_columns', { tx_themekumanokodo_layout: layout, ...fields }, { children: { 201: first, 202: second } });
+// No containers: a section's first element leads it and the others join it; a heading of its own becomes a header
+// element in front. Content beside a sidebar, and a panel beside the page top, are areas of the page layouts.
+const withFields = (element, fields) => ({ ...element, fields: { ...element.fields, ...fields } });
+const section = (fields, children) =>
+  (fields.header ? [el('header', fields), ...children.flat()] : children.flat().map((e, i) => (i === 0 ? withFields(e, fields) : e))).map(
+    (e, i) => (i === 0 ? e : withFields(e, { tx_themekumanokodo_join: 1 })),
+  );
+const inArea = (colPos, elements) => elements.flat().map((e) => ({ ...e, colPos }));
+const sidebar = (content, aside) => [...inArea(1, content), ...inArea(2, aside)];
+const besideTop = (top, panel) => [...inArea(3, top), ...inArea(4, panel)];
 const text = (html, fields = {}) => el('text', { bodytext: html, ...fields });
 const sunk = { frame_class: 'sunk' };
 
@@ -244,9 +251,7 @@ const prepCards = () =>
     }),
   );
 const routeContent = [
-  columns(
-    'hero',
-    {},
+  besideTop(
     [
       el(
         'kumano_page_top',
@@ -335,9 +340,7 @@ const dayContent = (n) => {
   const d = (x) => x.kumano.days[i];
   const sd = (x) => x.site.day;
   return [
-    columns(
-      'content-sidebar',
-      {},
+    sidebar(
       [
         images('figure-plain', n === 2 ? ['video:trail', names[0]] : [names[0]]),
         text(t((x) => `<p>${esc(x.home.draft.chapters[i])}</p><p>${esc(d(x).description)}</p>`)),
@@ -383,7 +386,7 @@ const placeContent = (slug) => {
   const [lead, ...more] = c.en.site.places[slug].photos;
   return [
     images('fullwidth', [lead]),
-    columns('content-sidebar', {}, [text(paragraphs((x) => p(x).text)), images('gallery', more)], []),
+    section({}, [text(paragraphs((x) => p(x).text)), images('gallery', more)]),
     listEl('links', {}, [
       { title: t((x) => x.site.days.title), link: 'page:days', direction: 'back' },
       {
@@ -398,18 +401,11 @@ const placeContent = (slug) => {
 const practicalContent = [
   text(t((x) => `<p>${esc(x.site.practical.intro)}</p>`)),
   tiles({ space_before_class: 'flush-top', tx_themekumanokodo_edge: 1 }),
-  columns(
-    'heading-content',
-    { ...sunk, tx_themekumanokodo_colour: 'first' },
-    [el('header', { header: t((x) => x.home.practical.title) })],
-    [questions({})],
-  ),
+  questions({ ...sunk, header: t((x) => x.home.practical.title) }),
 ];
 
 const practicalSubContent = (slug) => [
-  columns(
-    'content-sidebar',
-    {},
+  sidebar(
     [
       text(paragraphs((x) => x.site.practical.pages[slug].text)),
       ...(slug === 'maps'
@@ -441,17 +437,15 @@ const photosContent = [
 
 const textPage = (pickText, after = []) => [section({}, [text(paragraphs(pickText)), ...after])];
 
-const place = (i) => {
+const placeCard = (i) => {
   const p = (x) => x.kumano.places[i];
-  return cards('place', 2, {}, [
-    {
-      image: photo(p(c.en).image),
-      title: t((x) => p(x).title),
-      text: t((x) => p(x).description),
-      // The editors' choice Ruled is the card with rule and tall photo.
-      emphasis: p(c.en).rule ? 'ruled' : (p(c.en).variant ?? 'default'),
-    },
-  ]);
+  return {
+    image: photo(p(c.en).image),
+    title: t((x) => p(x).title),
+    text: t((x) => p(x).description),
+    // The editors' choice Ruled is the card with rule and tall photo.
+    emphasis: p(c.en).rule ? 'ruled' : (p(c.en).variant ?? 'default'),
+  };
 };
 // Two more slides, as Storybook's Hero › Slides: the second day and the end of the walk.
 const moreSlides = [
@@ -500,11 +494,12 @@ const photoHero = (fields = {}, slides = true) =>
   );
 const v3 = [
   photoHero(),
-  columns(
-    'text-media',
+  section(
     heading((x) => x.home.why),
-    [text(t((x) => x.kumano.intro.map((p) => `<p>${p}</p>`).join('')))],
-    [images('figure', ['forest-stream'], { bodytext: t((x) => x.home.bridgeCaption) })],
+    [
+      text(t((x) => x.kumano.intro.map((p) => `<p>${p}</p>`).join(''))),
+      images('figure', ['forest-stream'], { bodytext: t((x) => x.home.bridgeCaption) }),
+    ],
   ),
   highlight(),
   el('kumano_callout', {
@@ -549,13 +544,8 @@ const v3 = [
   ),
   routeMap(heading((x) => x.home.map)),
   section({ space_before_class: 'flush-top', ...heading((x) => x.home.places) }, [
-    columns('wide-narrow', {}, [place(0)], [place(1)]),
-    columns(
-      'narrow-wide',
-      {},
-      [place(2)],
-      [images('figure', ['land-crab', 'cedar-canopy'], { bodytext: t((x) => x.home.roadsideCaption) })],
-    ),
+    cards('place', 3, {}, [0, 1, 2].map(placeCard)),
+    images('figure', ['land-crab', 'cedar-canopy'], { bodytext: t((x) => x.home.roadsideCaption) }),
   ]),
   questions({
     tx_themekumanokodo_anchor: 'faq',
@@ -578,34 +568,28 @@ const components = [
     },
     { image: [photo(c.en.kumano.places[1].image)], items: links({ title: t((x) => x.ui.readMore), link: 'page:route' }) },
   ),
-  columns(
-    'even',
-    {},
-    [
-      listEl(
-        'media',
-        { header: t((x) => x.pages.start.panelTitle) },
-        mediaItems((x) => x.guide.routes),
-        [{ title: t((x) => x.pages.start.panelMore), link: 'page:days' }],
+  section({}, [
+    listEl(
+      'media',
+      { header: t((x) => x.pages.start.panelTitle) },
+      mediaItems((x) => x.guide.routes),
+      [{ title: t((x) => x.pages.start.panelMore), link: 'page:days' }],
+    ),
+    cards(
+      'person',
+      2,
+      {},
+      list(
+        (x) => x.guide.hosts,
+        (h) => ({
+          image: photo(h(c.en).image),
+          title: t((x) => h(x).name),
+          meta: t((x) => h(x).role),
+          text: t((x) => h(x).focus),
+        }),
       ),
-    ],
-    [
-      cards(
-        'person',
-        2,
-        {},
-        list(
-          (x) => x.guide.hosts,
-          (h) => ({
-            image: photo(h(c.en).image),
-            title: t((x) => h(x).name),
-            meta: t((x) => h(x).role),
-            text: t((x) => h(x).focus),
-          }),
-        ),
-      ),
-    ],
-  ),
+    ),
+  ]),
 ];
 
 const nav = (i) => t((x) => x.kumano.nav[i].menu);
@@ -657,7 +641,6 @@ const shown = (id, element, variant) => ({
   header: t((x) => (typeof variant === 'function' ? variant(x) : sc(x).variants[variant])),
 });
 const practicalLinks = () => practicalSlugs.map((p) => ({ title: t((x) => x.site.practical.pages[p].title), link: `page:practical-${p}` }));
-const intro = (i) => text(t((x) => `<p>${esc(x.kumano.intro[i])}</p>`));
 const textImage = (fields, image, more) => el('kumano_text_image', fields, { image, ...(more ? { items: links(more) } : {}) });
 const showcaseBlocks = [
   // Below the page's own h1 the heroes take an h2 (header_layout 2); a heading before them carries the anchor.
@@ -733,7 +716,7 @@ const showcaseBlocks = [
   ],
   ['teaser', 'cards', 'teaser', (h) => cards('teaser', 4, h, teasers(dayTeasers))],
   ['teaser-edge', 'cards', 'teaserEdge', (h) => cards('teaser', 4, { ...h, tx_themekumanokodo_edge: 1 }, teasers(dayTeasers))],
-  ['place', 'cards', 'place', (h) => section(h, [columns('wide-narrow', {}, [place(0)], [place(1)])])],
+  ['place', 'cards', 'place', (h) => section(h, [cards('place', 2, {}, [placeCard(0), placeCard(1)])])],
   [
     'person',
     'cards',
@@ -891,24 +874,6 @@ const showcaseBlocks = [
       ]),
   ],
   ['questions', 'questions', (x) => x.home.practical.title, (h) => questions(h)],
-  ...['even', 'content-sidebar', 'text-media', 'heading-content', 'wide-narrow', 'narrow-wide'].map((ratio) => [
-    `columns-${ratio}`,
-    'columns',
-    ratio.replace(/-(\w)/g, (_, l) => l.toUpperCase()),
-    (h) => columns(ratio, h, [intro(0)], [intro(1)]),
-  ]),
-  [
-    'columns-colour',
-    'columns',
-    'colourColumn',
-    (h) =>
-      columns(
-        'heading-content',
-        { ...h, tx_themekumanokodo_colour: 'first' },
-        [el('header', { subheader: t((x) => x.home.practical.eyebrow), header: t((x) => x.home.practical.title) })],
-        [questions({})],
-      ),
-  ],
   ['section-sunk', 'section', 'sunk', (h) => section({ ...sunk, ...h }, [text(t((x) => `<p>${esc(x.site.days.intro)}</p>`))])],
   [
     'newsletter',
@@ -929,19 +894,11 @@ const showcaseBlocks = [
     'plugins',
     'form',
     (h) =>
-      columns(
-        'content-sidebar',
-        h,
-        [el('form_formframework', { pi_flexform: formFlexform('EXT:theme_kumano_kodo_demo/Resources/Private/Forms/contact.form.yaml') })],
-        [],
-      ),
+      section(h, [
+        el('form_formframework', { pi_flexform: formFlexform('EXT:theme_kumano_kodo_demo/Resources/Private/Forms/contact.form.yaml') }),
+      ]),
   ],
-  [
-    'login',
-    'plugins',
-    'login',
-    (h) => columns('content-sidebar', h, [el('felogin_login', { pi_flexform: loginFlexform('walkers', { login: 'papers' }) })], []),
-  ],
+  ['login', 'plugins', 'login', (h) => section(h, [el('felogin_login', { pi_flexform: loginFlexform('walkers', { login: 'papers' }) })])],
   ['search', 'plugins', 'search', (h) => [el('header', h), el('indexedsearch_pi2')]],
 ];
 const showcaseContent = [
@@ -1143,9 +1100,7 @@ const pages = [
       navHide: true,
       noIndex: true,
       content: [
-        columns(
-          'content-sidebar',
-          {},
+        sidebar(
           [el('felogin_login', { pi_flexform: loginFlexform('walkers', { login: 'papers' }) })],
           [
             el('kumano_callout', {
@@ -1167,9 +1122,7 @@ const pages = [
       navHide: true,
       feGroup: anyLogin,
       content: [
-        columns(
-          'content-sidebar',
-          {},
+        sidebar(
           [
             text(t((x) => `<p>${esc(x.ui.papersText)}</p>`)),
             el(
@@ -1217,9 +1170,7 @@ const pages = [
     {
       navHide: true,
       content: [
-        columns(
-          'content-sidebar',
-          {},
+        sidebar(
           [
             el('form_formframework', {
               pi_flexform: formFlexform('EXT:theme_kumano_kodo_demo/Resources/Private/Forms/contact.form.yaml'),
@@ -1256,7 +1207,7 @@ const pages = [
     t((x) => x.walkForm.title),
     {
       navHide: true,
-      content: [columns('content-sidebar', {}, [el('form_formframework', { pi_flexform: formFlexform(walkFormTarget) })], [])],
+      content: [sidebar([el('form_formframework', { pi_flexform: formFlexform(walkFormTarget) })], [])],
     },
   ),
   // The element the form's ContentElement shows; kept in a folder so it does not render on a page of its own.
@@ -1547,7 +1498,11 @@ await writeFile(
 for (const lang of langs)
   await writeFile(join(demoPackage, `Resources/Private/Language/${lang === 'en' ? '' : `${lang}.`}form_walk.xlf`), xliff(lang));
 
-const count = (elements) => elements.reduce((n, e) => n + 1 + count(Object.values(e.children ?? {}).flat()), 0);
+for (const p of pages) {
+  p.content = p.content.flat(Infinity);
+  if (p.content.some((e) => e.colPos === 1 || e.colPos === 2)) p.layout = 'Sidebar';
+}
+const count = (elements) => elements.length;
 // A placeholder clip made from four trip photos; on day 2 it stands in the opening figure, its photo as poster.
 const videos = { trail: { file: 'img/video/trail.mp4', width: 1280, height: 720 } };
 

@@ -10,13 +10,13 @@
                     </f:for>
                 </kk:statRow>
             </f:variable>
-            <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 1, bleed: 0, body: body}"/>
+            <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 1, bleed: 0, body: body}"/>
         </f:case>
         <f:case value="pairs">
             <f:variable name="body">
                 <kk:factList title="{record.header}" facts="{record.tx_themekumanokodo_facts}"/>
             </f:variable>
-            <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 0, bleed: 0, body: body}"/>
+            <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 0, bleed: 0, body: body}"/>
         </f:case>
         <f:defaultCase>
             <f:variable name="body">
@@ -26,7 +26,7 @@
                     </f:for>
                 </kk:grid>
             </f:variable>
-            <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 1, bleed: 0, body: body}"/>
+            <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 1, bleed: 0, body: body}"/>
         </f:defaultCase>
     </f:switch>
 </f:section>

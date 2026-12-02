@@ -11,9 +11,9 @@ Installation
 Installing the extension adds no pages. Add its sets to your site, install the
 demo package, or create the starter as a site of its own (below).
 
-Every page needs one of the theme's page layouts (Default, Landing, Journal,
-Overview). Set one on the root page and as layout for the subpages; a page
-without layout falls back to Default.
+Every page needs one of the theme's page layouts (Default, Sidebar, Landing,
+Journal, Overview). Set one on the root page and as layout for the subpages; a
+page without layout falls back to Default.
 
 Sets
 ====

@@ -3,6 +3,6 @@
 <f:section name="Main">
     <f:render partial="Kumano/Css" arguments="{names: 'search-form,search-results,pagination,media-list,login-form,form,choice-group'}"/>
     <f:variable name="body"><f:cObject typoscriptObjectPath="tt_content.{data.CType}.20" data="{data}" table="tt_content"/></f:variable>
-    <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 1, bleed: 0, body: body}"/>
+    <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 1, bleed: 0, body: body}"/>
 </f:section>
 </html>

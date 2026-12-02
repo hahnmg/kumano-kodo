@@ -21,7 +21,7 @@
                     </div>
                 </f:if>
             </f:variable>
-            <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 0, bleed: 0, body: body}"/>
+            <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 0, bleed: 0, body: body}"/>
         </f:case>
         <f:defaultCase>
             <f:if condition="{record.tx_themekumanokodo_entries}">

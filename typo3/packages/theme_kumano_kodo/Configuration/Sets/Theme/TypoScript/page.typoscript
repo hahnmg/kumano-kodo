@@ -40,6 +40,19 @@ page {
       }
 
       40 = kumano-structured-data
+
+      # Sections of the page's areas; content and sidebar, page top and panel side by side in one row.
+      50 = kumano-sections
+      50 {
+        areas = main, top
+        rows {
+          content.second = sidebar
+          top {
+            second = beside
+            onlyWithSecond = 1
+          }
+        }
+      }
     }
   }
 }

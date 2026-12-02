@@ -39,7 +39,11 @@ Third-party
 ===========
 
 Container (b13/container)
-    Required. The containers Section and Columns are built on it.
+    Optional. The set **Kumano Kodo · Containers**
+    (`kumano-kodo/theme-extras-containers`) of the package
+    `kumano-kodo/theme-extras` adds Section and Columns as container elements.
+    The theme itself places elements in sections and columns by their own fields
+    (:ref:`editors`).
 
 Visual Editor (friendsoftypo3/visual-editor)
     Edits the texts of the elements in place: titles, eyebrows, rich text and

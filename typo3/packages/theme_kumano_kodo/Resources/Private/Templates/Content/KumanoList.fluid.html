@@ -39,13 +39,13 @@
                             </f:for>
                         </kk:timeline>
                     </f:variable>
-                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 1, bleed: 0, body: body}"/>
+                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 1, bleed: 0, body: body}"/>
                 </f:case>
                 <f:case value="downloads">
                     <f:variable name="body">
                         <kk:downloadList files="{record.media}"/>
                     </f:variable>
-                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 1, bleed: 0, body: body}"/>
+                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 1, bleed: 0, body: body}"/>
                 </f:case>
                 <f:case value="links">
                     <f:variable name="body">
@@ -55,7 +55,7 @@
                             </f:for>
                         </kk:cluster>
                     </f:variable>
-                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 1, bleed: 0, body: body}"/>
+                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 1, bleed: 0, body: body}"/>
                 </f:case>
                 <f:case value="links-stacked">
                     <f:variable name="body">
@@ -65,7 +65,7 @@
                             </f:for>
                         </kk:stack>
                     </f:variable>
-                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 1, bleed: 0, body: body}"/>
+                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 1, bleed: 0, body: body}"/>
                 </f:case>
                 <f:case value="link-groups">
                     <f:variable name="body">
@@ -81,7 +81,7 @@
                             </f:groupedFor>
                         </kk:linkGroups>
                     </f:variable>
-                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 1, bleed: 0, body: body}"/>
+                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 1, bleed: 0, body: body}"/>
                 </f:case>
                 <f:case value="subnav">
                     <f:variable name="current">{f:uri.page()}</f:variable>
@@ -93,7 +93,7 @@
                             </f:for>
                         </kk:subNav>
                     </f:variable>
-                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 0, bleed: 0, body: body}"/>
+                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 0, bleed: 0, body: body}"/>
                 </f:case>
                 <f:defaultCase>
                     <f:variable name="more" value="{record.tx_themekumanokodo_links -> f:first()}"/>
@@ -111,7 +111,7 @@
                             </f:fragment>
                         </kk:mediaList>
                     </f:variable>
-                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 0, bleed: 0, body: body}"/>
+                    <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 0, bleed: 0, body: body}"/>
                 </f:defaultCase>
             </f:switch>
         </f:defaultCase>

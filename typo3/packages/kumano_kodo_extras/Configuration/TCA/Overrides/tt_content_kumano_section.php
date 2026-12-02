@@ -11,8 +11,8 @@ defined('TYPO3') or die();
 GeneralUtility::makeInstance(Registry::class)->configureContainer(
     (new ContainerConfiguration(
         'kumano_section',
-        'theme_kumano_kodo.backend_fields:tt_content.CType.kumano_section',
-        'theme_kumano_kodo.backend_fields:tt_content.CType.kumano_section.description',
+        'kumano_kodo_extras.backend_fields:tt_content.CType.kumano_section',
+        'kumano_kodo_extras.backend_fields:tt_content.CType.kumano_section.description',
         [
             [
                 [
@@ -22,7 +22,7 @@ GeneralUtility::makeInstance(Registry::class)->configureContainer(
             ],
         ]
     ))
-        ->setIcon('EXT:theme_kumano_kodo/Resources/Public/Icons/Content/kumano-section.svg')
+        ->setIcon('EXT:kumano_kodo_extras/Resources/Public/Icons/Content/kumano-section.svg')
         ->setGroup('kumano_layout')
 );
 

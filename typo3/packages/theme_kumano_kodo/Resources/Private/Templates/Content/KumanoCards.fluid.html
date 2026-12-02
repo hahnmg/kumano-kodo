@@ -10,7 +10,7 @@
                     </f:for>
                 </kk:slider>
             </f:variable>
-            <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 0, bleed: 1, body: body}"/>
+            <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 0, bleed: 1, body: body}"/>
         </f:then>
         <f:else>
             <f:variable name="body">
@@ -29,7 +29,7 @@
                     </f:else>
                 </f:if>
             </f:variable>
-            <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 1, bleed: 0, body: body}"/>
+            <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 1, bleed: 0, body: body}"/>
         </f:else>
     </f:if>
 </f:section>

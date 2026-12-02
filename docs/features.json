@@ -21,10 +21,10 @@
 		},
 		{
 			"title": "Content",
-			"summary": "Two containers and 12 content elements, a hero that can turn into a slideshow, galleries with a lightbox, video in an image's place and tables from the text editor.",
+			"summary": "12 content elements in sections, a page layout with sidebar, a hero that can turn into a slideshow, galleries with a lightbox, video in an image's place and tables from the text editor.",
 			"features": [
 				{
-					"text": "Two containers and 12 content elements",
+					"text": "12 content elements in sections, a layout with sidebar",
 					"manual": "Editors/Index.html"
 				},
 				{

@@ -1202,111 +1202,101 @@
 			},
 			"content": [
 				{
-					"type": "kumano_columns",
+					"type": "kumano_page_top",
 					"fields": {
-						"tx_themekumanokodo_layout": "hero"
+						"tx_themekumanokodo_variant": "text",
+						"header": {
+							"en": "The Nakahechi in four days",
+							"de": "Der Nakahechi in vier Tagen",
+							"ja": "四日間の中辺路"
+						},
+						"bodytext": {
+							"en": "<p>From Takijiri to Nachi on foot, 20 to 23 April 2024: the days, the places worth a detour and what we wish we had known before setting out.</p>",
+							"de": "<p>Zu Fuß von Takijiri nach Nachi, 20. bis 23. April 2024: die Tage, die Orte, die einen Umweg lohnen, und was wir gern vor dem Aufbruch gewusst hätten.</p>",
+							"ja": "<p>2024年4月20日〜23日、滝尻から那智まで徒歩で。日ごとの記録、寄り道する価値のある場所、出発前に知っておきたかったこと。</p>"
+						}
 					},
-					"children": {
-						"201": [
+					"items": {
+						"tx_themekumanokodo_links": [
 							{
-								"type": "kumano_page_top",
-								"fields": {
-									"tx_themekumanokodo_variant": "text",
-									"header": {
-										"en": "The Nakahechi in four days",
-										"de": "Der Nakahechi in vier Tagen",
-										"ja": "四日間の中辺路"
-									},
-									"bodytext": {
-										"en": "<p>From Takijiri to Nachi on foot, 20 to 23 April 2024: the days, the places worth a detour and what we wish we had known before setting out.</p>",
-										"de": "<p>Zu Fuß von Takijiri nach Nachi, 20. bis 23. April 2024: die Tage, die Orte, die einen Umweg lohnen, und was wir gern vor dem Aufbruch gewusst hätten.</p>",
-										"ja": "<p>2024年4月20日〜23日、滝尻から那智まで徒歩で。日ごとの記録、寄り道する価値のある場所、出発前に知っておきたかったこと。</p>"
-									}
+								"title": {
+									"en": "See the days",
+									"de": "Zu den Tagen",
+									"ja": "日程を見る"
 								},
-								"items": {
-									"tx_themekumanokodo_links": [
-										{
-											"title": {
-												"en": "See the days",
-												"de": "Zu den Tagen",
-												"ja": "日程を見る"
-											},
-											"link": "page:days"
-										}
-									]
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "kumano_list",
-								"fields": {
-									"tx_themekumanokodo_variant": "media",
-									"header": {
-										"en": "Ways to walk it",
-										"de": "Wege, ihn zu gehen",
-										"ja": "歩き方"
-									}
-								},
-								"items": {
-									"tx_themekumanokodo_entries": [
-										{
-											"image": "stone-path-walkers",
-											"title": {
-												"en": "Nakahechi",
-												"de": "Nakahechi",
-												"ja": "中辺路"
-											},
-											"meta": {
-												"en": "Four days on foot · this journal",
-												"de": "Vier Tage zu Fuß · dieses Tagebuch",
-												"ja": "徒歩四日間 · この日記"
-											},
-											"link": "page:route"
-										},
-										{
-											"image": "walker-in-mist",
-											"title": {
-												"en": "Day 3",
-												"de": "Tag 3",
-												"ja": "3日目"
-											},
-											"meta": {
-												"en": "Chikatsuyu → Hongu · the longest day",
-												"de": "Chikatsuyu → Hongu · der längste Tag",
-												"ja": "近露 → 本宮 · いちばん長い日"
-											},
-											"link": "page:day-3"
-										},
-										{
-											"image": "cedar-canopy",
-											"title": {
-												"en": "Kohechi",
-												"de": "Kohechi",
-												"ja": "小辺路"
-											},
-											"meta": {
-												"en": "Koyasan → Hongu · next time",
-												"de": "Koyasan → Hongu · beim nächsten Mal",
-												"ja": "高野山 → 本宮 · 次の機会に"
-											},
-											"link": "page:kohechi"
-										}
-									],
-									"tx_themekumanokodo_links": [
-										{
-											"title": {
-												"en": "All days and places",
-												"de": "Alle Tage und Orte",
-												"ja": "すべての日程と見どころ"
-											},
-											"link": "page:days"
-										}
-									]
-								}
+								"link": "page:days"
 							}
 						]
-					}
+					},
+					"colPos": 3
+				},
+				{
+					"type": "kumano_list",
+					"fields": {
+						"tx_themekumanokodo_variant": "media",
+						"header": {
+							"en": "Ways to walk it",
+							"de": "Wege, ihn zu gehen",
+							"ja": "歩き方"
+						}
+					},
+					"items": {
+						"tx_themekumanokodo_entries": [
+							{
+								"image": "stone-path-walkers",
+								"title": {
+									"en": "Nakahechi",
+									"de": "Nakahechi",
+									"ja": "中辺路"
+								},
+								"meta": {
+									"en": "Four days on foot · this journal",
+									"de": "Vier Tage zu Fuß · dieses Tagebuch",
+									"ja": "徒歩四日間 · この日記"
+								},
+								"link": "page:route"
+							},
+							{
+								"image": "walker-in-mist",
+								"title": {
+									"en": "Day 3",
+									"de": "Tag 3",
+									"ja": "3日目"
+								},
+								"meta": {
+									"en": "Chikatsuyu → Hongu · the longest day",
+									"de": "Chikatsuyu → Hongu · der längste Tag",
+									"ja": "近露 → 本宮 · いちばん長い日"
+								},
+								"link": "page:day-3"
+							},
+							{
+								"image": "cedar-canopy",
+								"title": {
+									"en": "Kohechi",
+									"de": "Kohechi",
+									"ja": "小辺路"
+								},
+								"meta": {
+									"en": "Koyasan → Hongu · next time",
+									"de": "Koyasan → Hongu · beim nächsten Mal",
+									"ja": "高野山 → 本宮 · 次の機会に"
+								},
+								"link": "page:kohechi"
+							}
+						],
+						"tx_themekumanokodo_links": [
+							{
+								"title": {
+									"en": "All days and places",
+									"de": "Alle Tage und Orte",
+									"ja": "すべての日程と見どころ"
+								},
+								"link": "page:days"
+							}
+						]
+					},
+					"colPos": 4
 				},
 				{
 					"type": "kumano_facts",
@@ -2280,7 +2270,7 @@
 			"key": "day-1",
 			"parent": "days",
 			"slug": "/days/1",
-			"layout": "Default",
+			"layout": "Sidebar",
 			"navHide": false,
 			"title": {
 				"en": "Takijiri → Takahara",
@@ -2289,126 +2279,118 @@
 			},
 			"content": [
 				{
-					"type": "kumano_columns",
+					"type": "kumano_images",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
+						"tx_themekumanokodo_variant": "figure-plain"
 					},
-					"children": {
-						"201": [
+					"image": [
+						"trailhead-river"
+					],
+					"colPos": 1
+				},
+				{
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>At twenty to four we were at the river in Takijiri, a quarter of an hour later on the trail. The first hour does not pretend: steps, roots, then more steps.</p><p>On the trail at a quarter to four. 3.7 km, almost all of it uphill, to a village that sits above the valley.</p>",
+							"de": "<p>Um zwanzig vor vier standen wir am Fluss in Takijiri, eine Viertelstunde später auf dem Weg. Die erste Stunde macht keine Umstände: Stufen, Wurzeln, noch mehr Stufen.</p><p>Um Viertel vor vier auf dem Weg. 3,7 km, fast alles bergauf, zu einem Dorf über dem Tal.</p>",
+							"ja": "<p>15時40分に滝尻の川辺に着き、15分後には道の上にいた。最初の一時間は容赦がない。石段、木の根、また石段。</p><p>15時45分に歩き始めた。3.7 km、ほとんど登りで、谷を見下ろす集落へ。</p>"
+						}
+					},
+					"colPos": 1
+				},
+				{
+					"type": "kumano_facts",
+					"fields": {
+						"tx_themekumanokodo_variant": "pairs",
+						"header": {
+							"en": "The day in figures",
+							"de": "Der Tag in Zahlen",
+							"ja": "この日の数字"
+						}
+					},
+					"items": {
+						"tx_themekumanokodo_facts": [
 							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "figure-plain"
+								"label": {
+									"en": "Date",
+									"de": "Datum",
+									"ja": "日付"
 								},
-								"image": [
-									"trailhead-river"
-								]
-							},
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>At twenty to four we were at the river in Takijiri, a quarter of an hour later on the trail. The first hour does not pretend: steps, roots, then more steps.</p><p>On the trail at a quarter to four. 3.7 km, almost all of it uphill, to a village that sits above the valley.</p>",
-										"de": "<p>Um zwanzig vor vier standen wir am Fluss in Takijiri, eine Viertelstunde später auf dem Weg. Die erste Stunde macht keine Umstände: Stufen, Wurzeln, noch mehr Stufen.</p><p>Um Viertel vor vier auf dem Weg. 3,7 km, fast alles bergauf, zu einem Dorf über dem Tal.</p>",
-										"ja": "<p>15時40分に滝尻の川辺に着き、15分後には道の上にいた。最初の一時間は容赦がない。石段、木の根、また石段。</p><p>15時45分に歩き始めた。3.7 km、ほとんど登りで、谷を見下ろす集落へ。</p>"
-									}
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "kumano_facts",
-								"fields": {
-									"tx_themekumanokodo_variant": "pairs",
-									"header": {
-										"en": "The day in figures",
-										"de": "Der Tag in Zahlen",
-										"ja": "この日の数字"
-									}
-								},
-								"items": {
-									"tx_themekumanokodo_facts": [
-										{
-											"label": {
-												"en": "Date",
-												"de": "Datum",
-												"ja": "日付"
-											},
-											"value": {
-												"en": "Day 1 · 20 April",
-												"de": "Tag 1 · 20. April",
-												"ja": "1日目 · 4月20日"
-											}
-										},
-										{
-											"label": {
-												"en": "Route",
-												"de": "Route",
-												"ja": "ルート"
-											},
-											"value": {
-												"en": "Takijiri → Takahara",
-												"de": "Takijiri → Takahara",
-												"ja": "滝尻 → 高原"
-											}
-										},
-										{
-											"label": {
-												"en": "On foot",
-												"de": "Zu Fuß",
-												"ja": "徒歩"
-											},
-											"value": {
-												"en": "3.7 km",
-												"de": "3,7 km",
-												"ja": "3.7 km"
-											}
-										},
-										{
-											"label": {
-												"en": "Photos taken",
-												"de": "Fotos",
-												"ja": "撮影"
-											},
-											"value": {
-												"en": "from 15:40",
-												"de": "ab 15:40",
-												"ja": "15:40から"
-											}
-										}
-									]
+								"value": {
+									"en": "Day 1 · 20 April",
+									"de": "Tag 1 · 20. April",
+									"ja": "1日目 · 4月20日"
 								}
 							},
 							{
-								"type": "kumano_callout",
-								"fields": {
-									"tx_themekumanokodo_variant": "infobox",
-									"header": {
-										"en": "Tip for this day",
-										"de": "Tipp für diesen Tag",
-										"ja": "この日のヒント"
-									},
-									"bodytext": {
-										"en": "<p>Start early enough to reach Takahara in daylight; the first hour is steep and there is nothing in between.</p>",
-										"de": "<p>Früh genug losgehen, um Takahara bei Tageslicht zu erreichen; die erste Stunde ist steil, und dazwischen gibt es nichts.</p>",
-										"ja": "<p>明るいうちに高原に着けるよう早めに出発を。最初の一時間は急で、途中には何もない。</p>"
-									}
+								"label": {
+									"en": "Route",
+									"de": "Route",
+									"ja": "ルート"
 								},
-								"items": {
-									"tx_themekumanokodo_links": [
-										{
-											"title": {
-												"en": "Practical",
-												"de": "Praktisches",
-												"ja": "実用情報"
-											},
-											"link": "page:practical"
-										}
-									]
+								"value": {
+									"en": "Takijiri → Takahara",
+									"de": "Takijiri → Takahara",
+									"ja": "滝尻 → 高原"
+								}
+							},
+							{
+								"label": {
+									"en": "On foot",
+									"de": "Zu Fuß",
+									"ja": "徒歩"
+								},
+								"value": {
+									"en": "3.7 km",
+									"de": "3,7 km",
+									"ja": "3.7 km"
+								}
+							},
+							{
+								"label": {
+									"en": "Photos taken",
+									"de": "Fotos",
+									"ja": "撮影"
+								},
+								"value": {
+									"en": "from 15:40",
+									"de": "ab 15:40",
+									"ja": "15:40から"
 								}
 							}
 						]
-					}
+					},
+					"colPos": 2
+				},
+				{
+					"type": "kumano_callout",
+					"fields": {
+						"tx_themekumanokodo_variant": "infobox",
+						"header": {
+							"en": "Tip for this day",
+							"de": "Tipp für diesen Tag",
+							"ja": "この日のヒント"
+						},
+						"bodytext": {
+							"en": "<p>Start early enough to reach Takahara in daylight; the first hour is steep and there is nothing in between.</p>",
+							"de": "<p>Früh genug losgehen, um Takahara bei Tageslicht zu erreichen; die erste Stunde ist steil, und dazwischen gibt es nichts.</p>",
+							"ja": "<p>明るいうちに高原に着けるよう早めに出発を。最初の一時間は急で、途中には何もない。</p>"
+						}
+					},
+					"items": {
+						"tx_themekumanokodo_links": [
+							{
+								"title": {
+									"en": "Practical",
+									"de": "Praktisches",
+									"ja": "実用情報"
+								},
+								"link": "page:practical"
+							}
+						]
+					},
+					"colPos": 2
 				},
 				{
 					"type": "kumano_callout",
@@ -2658,7 +2640,7 @@
 			"key": "day-2",
 			"parent": "days",
 			"slug": "/days/2",
-			"layout": "Default",
+			"layout": "Sidebar",
 			"navHide": false,
 			"title": {
 				"en": "Takahara → Chikatsuyu",
@@ -2667,127 +2649,119 @@
 			},
 			"content": [
 				{
-					"type": "kumano_columns",
+					"type": "kumano_images",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
+						"tx_themekumanokodo_variant": "figure-plain"
 					},
-					"children": {
-						"201": [
+					"image": [
+						"video:trail",
+						"sea-of-clouds"
+					],
+					"colPos": 1
+				},
+				{
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>The morning began above the clouds and ended at a gate of paper lanterns. In between, stone paving that stays grippy when wet, a stream under the cedars and a bright orange crab that did not move for the camera.</p><p>Clouds lying in the valley at seven. Stone paving, a stream, a land crab at noon, the lantern gate of Chikatsuyu at 17:28.</p>",
+							"de": "<p>Der Morgen begann über den Wolken und endete an einem Tor aus Papierlaternen. Dazwischen Steinpflaster, das auch nass griffig bleibt, ein Bach unter den Zedern und eine leuchtend orange Krabbe, die für die Kamera stillhielt.</p><p>Um sieben Wolken im Tal. Steinpflaster, ein Bach, mittags eine Landkrabbe, um 17:28 das Laternentor von Chikatsuyu.</p>",
+							"ja": "<p>朝は雲の上で始まり、紙の提灯の門で終わった。その間に、濡れても滑りにくい石畳、杉林の沢、そしてカメラの前でじっとしていた鮮やかな橙色のカニ。</p><p>朝7時、谷に雲。石畳、沢、昼にカニ、17時28分に近露の提灯の門。</p>"
+						}
+					},
+					"colPos": 1
+				},
+				{
+					"type": "kumano_facts",
+					"fields": {
+						"tx_themekumanokodo_variant": "pairs",
+						"header": {
+							"en": "The day in figures",
+							"de": "Der Tag in Zahlen",
+							"ja": "この日の数字"
+						}
+					},
+					"items": {
+						"tx_themekumanokodo_facts": [
 							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "figure-plain"
+								"label": {
+									"en": "Date",
+									"de": "Datum",
+									"ja": "日付"
 								},
-								"image": [
-									"video:trail",
-									"sea-of-clouds"
-								]
-							},
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>The morning began above the clouds and ended at a gate of paper lanterns. In between, stone paving that stays grippy when wet, a stream under the cedars and a bright orange crab that did not move for the camera.</p><p>Clouds lying in the valley at seven. Stone paving, a stream, a land crab at noon, the lantern gate of Chikatsuyu at 17:28.</p>",
-										"de": "<p>Der Morgen begann über den Wolken und endete an einem Tor aus Papierlaternen. Dazwischen Steinpflaster, das auch nass griffig bleibt, ein Bach unter den Zedern und eine leuchtend orange Krabbe, die für die Kamera stillhielt.</p><p>Um sieben Wolken im Tal. Steinpflaster, ein Bach, mittags eine Landkrabbe, um 17:28 das Laternentor von Chikatsuyu.</p>",
-										"ja": "<p>朝は雲の上で始まり、紙の提灯の門で終わった。その間に、濡れても滑りにくい石畳、杉林の沢、そしてカメラの前でじっとしていた鮮やかな橙色のカニ。</p><p>朝7時、谷に雲。石畳、沢、昼にカニ、17時28分に近露の提灯の門。</p>"
-									}
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "kumano_facts",
-								"fields": {
-									"tx_themekumanokodo_variant": "pairs",
-									"header": {
-										"en": "The day in figures",
-										"de": "Der Tag in Zahlen",
-										"ja": "この日の数字"
-									}
-								},
-								"items": {
-									"tx_themekumanokodo_facts": [
-										{
-											"label": {
-												"en": "Date",
-												"de": "Datum",
-												"ja": "日付"
-											},
-											"value": {
-												"en": "Day 2 · 21 April",
-												"de": "Tag 2 · 21. April",
-												"ja": "2日目 · 4月21日"
-											}
-										},
-										{
-											"label": {
-												"en": "Route",
-												"de": "Route",
-												"ja": "ルート"
-											},
-											"value": {
-												"en": "Takahara → Chikatsuyu",
-												"de": "Takahara → Chikatsuyu",
-												"ja": "高原 → 近露"
-											}
-										},
-										{
-											"label": {
-												"en": "On foot",
-												"de": "Zu Fuß",
-												"ja": "徒歩"
-											},
-											"value": {
-												"en": "9.8 km",
-												"de": "9,8 km",
-												"ja": "9.8 km"
-											}
-										},
-										{
-											"label": {
-												"en": "Photos taken",
-												"de": "Fotos",
-												"ja": "撮影"
-											},
-											"value": {
-												"en": "07:02–17:28",
-												"de": "07:02–17:28",
-												"ja": "07:02–17:28"
-											}
-										}
-									]
+								"value": {
+									"en": "Day 2 · 21 April",
+									"de": "Tag 2 · 21. April",
+									"ja": "2日目 · 4月21日"
 								}
 							},
 							{
-								"type": "kumano_callout",
-								"fields": {
-									"tx_themekumanokodo_variant": "infobox",
-									"header": {
-										"en": "Tip for this day",
-										"de": "Tipp für diesen Tag",
-										"ja": "この日のヒント"
-									},
-									"bodytext": {
-										"en": "<p>The stone paving is safe in the wet, the roots between it are not. Walk on the stones.</p>",
-										"de": "<p>Das Steinpflaster ist bei Nässe sicher, die Wurzeln dazwischen nicht. Auf den Steinen gehen.</p>",
-										"ja": "<p>石畳は濡れても安全だが、その間の木の根は滑る。石の上を歩くこと。</p>"
-									}
+								"label": {
+									"en": "Route",
+									"de": "Route",
+									"ja": "ルート"
 								},
-								"items": {
-									"tx_themekumanokodo_links": [
-										{
-											"title": {
-												"en": "Practical",
-												"de": "Praktisches",
-												"ja": "実用情報"
-											},
-											"link": "page:practical"
-										}
-									]
+								"value": {
+									"en": "Takahara → Chikatsuyu",
+									"de": "Takahara → Chikatsuyu",
+									"ja": "高原 → 近露"
+								}
+							},
+							{
+								"label": {
+									"en": "On foot",
+									"de": "Zu Fuß",
+									"ja": "徒歩"
+								},
+								"value": {
+									"en": "9.8 km",
+									"de": "9,8 km",
+									"ja": "9.8 km"
+								}
+							},
+							{
+								"label": {
+									"en": "Photos taken",
+									"de": "Fotos",
+									"ja": "撮影"
+								},
+								"value": {
+									"en": "07:02–17:28",
+									"de": "07:02–17:28",
+									"ja": "07:02–17:28"
 								}
 							}
 						]
-					}
+					},
+					"colPos": 2
+				},
+				{
+					"type": "kumano_callout",
+					"fields": {
+						"tx_themekumanokodo_variant": "infobox",
+						"header": {
+							"en": "Tip for this day",
+							"de": "Tipp für diesen Tag",
+							"ja": "この日のヒント"
+						},
+						"bodytext": {
+							"en": "<p>The stone paving is safe in the wet, the roots between it are not. Walk on the stones.</p>",
+							"de": "<p>Das Steinpflaster ist bei Nässe sicher, die Wurzeln dazwischen nicht. Auf den Steinen gehen.</p>",
+							"ja": "<p>石畳は濡れても安全だが、その間の木の根は滑る。石の上を歩くこと。</p>"
+						}
+					},
+					"items": {
+						"tx_themekumanokodo_links": [
+							{
+								"title": {
+									"en": "Practical",
+									"de": "Praktisches",
+									"ja": "実用情報"
+								},
+								"link": "page:practical"
+							}
+						]
+					},
+					"colPos": 2
 				},
 				{
 					"type": "kumano_callout",
@@ -3052,7 +3026,7 @@
 			"key": "day-3",
 			"parent": "days",
 			"slug": "/days/3",
-			"layout": "Default",
+			"layout": "Sidebar",
 			"navHide": false,
 			"title": {
 				"en": "Chikatsuyu → Hongu → Yunomine",
@@ -3061,126 +3035,118 @@
 			},
 			"content": [
 				{
-					"type": "kumano_columns",
+					"type": "kumano_images",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
+						"tx_themekumanokodo_variant": "figure-plain"
 					},
-					"children": {
-						"201": [
+					"image": [
+						"morning-bus"
+					],
+					"colPos": 1
+				},
+				{
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>The longest day. From Chikatsuyu through the cedars and past a small oji shrine to Hongu, then on to Yunomine. By four we were sitting in a stone pool under a wooden roof.</p><p>The longest day, about 25 kilometres through the cedars to Hongu, and on to Yunomine. At four an outdoor bath.</p>",
+							"de": "<p>Der längste Tag. Von Chikatsuyu durch die Zedern und an einem kleinen Oji-Schrein vorbei nach Hongu, dann weiter nach Yunomine. Um vier saßen wir in einem Steinbecken unter einem Holzdach.</p><p>Der längste Tag, rund 25 Kilometer durch die Zedern nach Hongu und weiter nach Yunomine. Um vier ein Außenbad.</p>",
+							"ja": "<p>いちばん長い日。近露から杉林を抜け、小さな王子の社を過ぎて本宮へ、さらに湯の峰へ。4時には木の屋根の下の石の湯船に浸かっていた。</p><p>いちばん長い日。杉林を約25キロ歩いて本宮へ、さらに湯の峰へ。4時に露天風呂。</p>"
+						}
+					},
+					"colPos": 1
+				},
+				{
+					"type": "kumano_facts",
+					"fields": {
+						"tx_themekumanokodo_variant": "pairs",
+						"header": {
+							"en": "The day in figures",
+							"de": "Der Tag in Zahlen",
+							"ja": "この日の数字"
+						}
+					},
+					"items": {
+						"tx_themekumanokodo_facts": [
 							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "figure-plain"
+								"label": {
+									"en": "Date",
+									"de": "Datum",
+									"ja": "日付"
 								},
-								"image": [
-									"morning-bus"
-								]
-							},
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>The longest day. From Chikatsuyu through the cedars and past a small oji shrine to Hongu, then on to Yunomine. By four we were sitting in a stone pool under a wooden roof.</p><p>The longest day, about 25 kilometres through the cedars to Hongu, and on to Yunomine. At four an outdoor bath.</p>",
-										"de": "<p>Der längste Tag. Von Chikatsuyu durch die Zedern und an einem kleinen Oji-Schrein vorbei nach Hongu, dann weiter nach Yunomine. Um vier saßen wir in einem Steinbecken unter einem Holzdach.</p><p>Der längste Tag, rund 25 Kilometer durch die Zedern nach Hongu und weiter nach Yunomine. Um vier ein Außenbad.</p>",
-										"ja": "<p>いちばん長い日。近露から杉林を抜け、小さな王子の社を過ぎて本宮へ、さらに湯の峰へ。4時には木の屋根の下の石の湯船に浸かっていた。</p><p>いちばん長い日。杉林を約25キロ歩いて本宮へ、さらに湯の峰へ。4時に露天風呂。</p>"
-									}
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "kumano_facts",
-								"fields": {
-									"tx_themekumanokodo_variant": "pairs",
-									"header": {
-										"en": "The day in figures",
-										"de": "Der Tag in Zahlen",
-										"ja": "この日の数字"
-									}
-								},
-								"items": {
-									"tx_themekumanokodo_facts": [
-										{
-											"label": {
-												"en": "Date",
-												"de": "Datum",
-												"ja": "日付"
-											},
-											"value": {
-												"en": "Day 3 · 22 April",
-												"de": "Tag 3 · 22. April",
-												"ja": "3日目 · 4月22日"
-											}
-										},
-										{
-											"label": {
-												"en": "Route",
-												"de": "Route",
-												"ja": "ルート"
-											},
-											"value": {
-												"en": "Chikatsuyu → Hongu → Yunomine",
-												"de": "Chikatsuyu → Hongu → Yunomine",
-												"ja": "近露 → 本宮 → 湯の峰"
-											}
-										},
-										{
-											"label": {
-												"en": "On foot",
-												"de": "Zu Fuß",
-												"ja": "徒歩"
-											},
-											"value": {
-												"en": "about 25 km",
-												"de": "rund 25 km",
-												"ja": "約25 km"
-											}
-										},
-										{
-											"label": {
-												"en": "Photos taken",
-												"de": "Fotos",
-												"ja": "撮影"
-											},
-											"value": {
-												"en": "07:18–16:05",
-												"de": "07:18–16:05",
-												"ja": "07:18–16:05"
-											}
-										}
-									]
+								"value": {
+									"en": "Day 3 · 22 April",
+									"de": "Tag 3 · 22. April",
+									"ja": "3日目 · 4月22日"
 								}
 							},
 							{
-								"type": "kumano_callout",
-								"fields": {
-									"tx_themekumanokodo_variant": "infobox",
-									"header": {
-										"en": "Tip for this day",
-										"de": "Tipp für diesen Tag",
-										"ja": "この日のヒント"
-									},
-									"bodytext": {
-										"en": "<p>It is the longest day. The villages along the road have vending machines, not shops.</p>",
-										"de": "<p>Es ist der längste Tag. Die Orte an der Straße haben Automaten, keine Läden.</p>",
-										"ja": "<p>いちばん長い日。道路沿いの集落にあるのは店ではなく自販機。</p>"
-									}
+								"label": {
+									"en": "Route",
+									"de": "Route",
+									"ja": "ルート"
 								},
-								"items": {
-									"tx_themekumanokodo_links": [
-										{
-											"title": {
-												"en": "Practical",
-												"de": "Praktisches",
-												"ja": "実用情報"
-											},
-											"link": "page:practical"
-										}
-									]
+								"value": {
+									"en": "Chikatsuyu → Hongu → Yunomine",
+									"de": "Chikatsuyu → Hongu → Yunomine",
+									"ja": "近露 → 本宮 → 湯の峰"
+								}
+							},
+							{
+								"label": {
+									"en": "On foot",
+									"de": "Zu Fuß",
+									"ja": "徒歩"
+								},
+								"value": {
+									"en": "about 25 km",
+									"de": "rund 25 km",
+									"ja": "約25 km"
+								}
+							},
+							{
+								"label": {
+									"en": "Photos taken",
+									"de": "Fotos",
+									"ja": "撮影"
+								},
+								"value": {
+									"en": "07:18–16:05",
+									"de": "07:18–16:05",
+									"ja": "07:18–16:05"
 								}
 							}
 						]
-					}
+					},
+					"colPos": 2
+				},
+				{
+					"type": "kumano_callout",
+					"fields": {
+						"tx_themekumanokodo_variant": "infobox",
+						"header": {
+							"en": "Tip for this day",
+							"de": "Tipp für diesen Tag",
+							"ja": "この日のヒント"
+						},
+						"bodytext": {
+							"en": "<p>It is the longest day. The villages along the road have vending machines, not shops.</p>",
+							"de": "<p>Es ist der längste Tag. Die Orte an der Straße haben Automaten, keine Läden.</p>",
+							"ja": "<p>いちばん長い日。道路沿いの集落にあるのは店ではなく自販機。</p>"
+						}
+					},
+					"items": {
+						"tx_themekumanokodo_links": [
+							{
+								"title": {
+									"en": "Practical",
+									"de": "Praktisches",
+									"ja": "実用情報"
+								},
+								"link": "page:practical"
+							}
+						]
+					},
+					"colPos": 2
 				},
 				{
 					"type": "kumano_callout",
@@ -3449,7 +3415,7 @@
 			"key": "day-4",
 			"parent": "days",
 			"slug": "/days/4",
-			"layout": "Default",
+			"layout": "Sidebar",
 			"navHide": false,
 			"title": {
 				"en": "Yunomine → Nachi",
@@ -3458,126 +3424,118 @@
 			},
 			"content": [
 				{
-					"type": "kumano_columns",
+					"type": "kumano_images",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
+						"tx_themekumanokodo_variant": "figure-plain"
 					},
-					"children": {
-						"201": [
+					"image": [
+						"seaside-station"
+					],
+					"colPos": 1
+				},
+				{
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>Over the Kogumotori-goe and the Ogumotori-goe to Nachi, where the pagoda stands in front of the falls. In Katsuura a ferry took us across the harbour to a ryokan with a view of the water.</p><p>Over the Kogumotori-goe and the Ogumotori-goe to Nachi and the pagoda in front of the falls. In Katsuura a ferry to the ryokan.</p>",
+							"de": "<p>Über den Kogumotori-goe und den Ogumotori-goe nach Nachi, wo die Pagode vor dem Wasserfall steht. In Katsuura brachte uns eine Fähre über den Hafen zu einem Ryokan mit Blick aufs Wasser.</p><p>Über den Kogumotori-goe und den Ogumotori-goe nach Nachi zur Pagode vor dem Wasserfall. In Katsuura eine Fähre zum Ryokan.</p>",
+							"ja": "<p>小雲取越と大雲取越を越えて那智へ。滝の前に三重塔が立っている。勝浦では港を渡る船で、海の見える旅館へ向かった。</p><p>小雲取越と大雲取越を越えて那智へ、滝の前の三重塔。勝浦から船で旅館へ。</p>"
+						}
+					},
+					"colPos": 1
+				},
+				{
+					"type": "kumano_facts",
+					"fields": {
+						"tx_themekumanokodo_variant": "pairs",
+						"header": {
+							"en": "The day in figures",
+							"de": "Der Tag in Zahlen",
+							"ja": "この日の数字"
+						}
+					},
+					"items": {
+						"tx_themekumanokodo_facts": [
 							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "figure-plain"
+								"label": {
+									"en": "Date",
+									"de": "Datum",
+									"ja": "日付"
 								},
-								"image": [
-									"seaside-station"
-								]
-							},
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Over the Kogumotori-goe and the Ogumotori-goe to Nachi, where the pagoda stands in front of the falls. In Katsuura a ferry took us across the harbour to a ryokan with a view of the water.</p><p>Over the Kogumotori-goe and the Ogumotori-goe to Nachi and the pagoda in front of the falls. In Katsuura a ferry to the ryokan.</p>",
-										"de": "<p>Über den Kogumotori-goe und den Ogumotori-goe nach Nachi, wo die Pagode vor dem Wasserfall steht. In Katsuura brachte uns eine Fähre über den Hafen zu einem Ryokan mit Blick aufs Wasser.</p><p>Über den Kogumotori-goe und den Ogumotori-goe nach Nachi zur Pagode vor dem Wasserfall. In Katsuura eine Fähre zum Ryokan.</p>",
-										"ja": "<p>小雲取越と大雲取越を越えて那智へ。滝の前に三重塔が立っている。勝浦では港を渡る船で、海の見える旅館へ向かった。</p><p>小雲取越と大雲取越を越えて那智へ、滝の前の三重塔。勝浦から船で旅館へ。</p>"
-									}
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "kumano_facts",
-								"fields": {
-									"tx_themekumanokodo_variant": "pairs",
-									"header": {
-										"en": "The day in figures",
-										"de": "Der Tag in Zahlen",
-										"ja": "この日の数字"
-									}
-								},
-								"items": {
-									"tx_themekumanokodo_facts": [
-										{
-											"label": {
-												"en": "Date",
-												"de": "Datum",
-												"ja": "日付"
-											},
-											"value": {
-												"en": "Day 4 · 23 April",
-												"de": "Tag 4 · 23. April",
-												"ja": "4日目 · 4月23日"
-											}
-										},
-										{
-											"label": {
-												"en": "Route",
-												"de": "Route",
-												"ja": "ルート"
-											},
-											"value": {
-												"en": "Yunomine → Nachi",
-												"de": "Yunomine → Nachi",
-												"ja": "湯の峰 → 那智"
-											}
-										},
-										{
-											"label": {
-												"en": "On foot",
-												"de": "Zu Fuß",
-												"ja": "徒歩"
-											},
-											"value": {
-												"en": "about 27.5 km",
-												"de": "rund 27,5 km",
-												"ja": "約27.5 km"
-											}
-										},
-										{
-											"label": {
-												"en": "Photos taken",
-												"de": "Fotos",
-												"ja": "撮影"
-											},
-											"value": {
-												"en": "10:55–15:48",
-												"de": "10:55–15:48",
-												"ja": "10:55–15:48"
-											}
-										}
-									]
+								"value": {
+									"en": "Day 4 · 23 April",
+									"de": "Tag 4 · 23. April",
+									"ja": "4日目 · 4月23日"
 								}
 							},
 							{
-								"type": "kumano_callout",
-								"fields": {
-									"tx_themekumanokodo_variant": "infobox",
-									"header": {
-										"en": "Tip for this day",
-										"de": "Tipp für diesen Tag",
-										"ja": "この日のヒント"
-									},
-									"bodytext": {
-										"en": "<p>The two passes make a long day. Check the last bus from Nachi before you set out.</p>",
-										"de": "<p>Die beiden Pässe ergeben einen langen Tag. Vor dem Aufbruch den letzten Bus ab Nachi prüfen.</p>",
-										"ja": "<p>二つの峠で長い一日になる。出発前に那智発の最終バスを確認すること。</p>"
-									}
+								"label": {
+									"en": "Route",
+									"de": "Route",
+									"ja": "ルート"
 								},
-								"items": {
-									"tx_themekumanokodo_links": [
-										{
-											"title": {
-												"en": "Practical",
-												"de": "Praktisches",
-												"ja": "実用情報"
-											},
-											"link": "page:practical"
-										}
-									]
+								"value": {
+									"en": "Yunomine → Nachi",
+									"de": "Yunomine → Nachi",
+									"ja": "湯の峰 → 那智"
+								}
+							},
+							{
+								"label": {
+									"en": "On foot",
+									"de": "Zu Fuß",
+									"ja": "徒歩"
+								},
+								"value": {
+									"en": "about 27.5 km",
+									"de": "rund 27,5 km",
+									"ja": "約27.5 km"
+								}
+							},
+							{
+								"label": {
+									"en": "Photos taken",
+									"de": "Fotos",
+									"ja": "撮影"
+								},
+								"value": {
+									"en": "10:55–15:48",
+									"de": "10:55–15:48",
+									"ja": "10:55–15:48"
 								}
 							}
 						]
-					}
+					},
+					"colPos": 2
+				},
+				{
+					"type": "kumano_callout",
+					"fields": {
+						"tx_themekumanokodo_variant": "infobox",
+						"header": {
+							"en": "Tip for this day",
+							"de": "Tipp für diesen Tag",
+							"ja": "この日のヒント"
+						},
+						"bodytext": {
+							"en": "<p>The two passes make a long day. Check the last bus from Nachi before you set out.</p>",
+							"de": "<p>Die beiden Pässe ergeben einen langen Tag. Vor dem Aufbruch den letzten Bus ab Nachi prüfen.</p>",
+							"ja": "<p>二つの峠で長い一日になる。出発前に那智発の最終バスを確認すること。</p>"
+						}
+					},
+					"items": {
+						"tx_themekumanokodo_links": [
+							{
+								"title": {
+									"en": "Practical",
+									"de": "Praktisches",
+									"ja": "実用情報"
+								},
+								"link": "page:practical"
+							}
+						]
+					},
+					"colPos": 2
 				},
 				{
 					"type": "kumano_callout",
@@ -3847,35 +3805,25 @@
 					]
 				},
 				{
-					"type": "kumano_columns",
+					"type": "text",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
-					},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>A village along the river, halfway between Takijiri and Hongu. Most walkers sleep here after day two, and most minshuku stand along the river.</p><p>The lantern gate at the edge of the village is hard to miss. The middle lantern shows the three-legged crow, the messenger of the Kumano deities.</p>",
-										"de": "<p>Ein Dorf am Fluss, auf halbem Weg zwischen Takijiri und Hongu. Die meisten übernachten hier nach Tag zwei, und die meisten Minshuku stehen am Fluss.</p><p>Das Laternentor am Ortsrand ist kaum zu übersehen. Die mittlere Laterne zeigt die dreibeinige Krähe, die Botin der Kumano-Gottheiten.</p>",
-										"ja": "<p>滝尻と本宮のほぼ中間にある川沿いの集落。二日目の夜はほとんどの人がここに泊まり、民宿の多くは川沿いにある。</p><p>集落の入口の提灯の門は見逃しようがない。真ん中の提灯には熊野の神々の使い、三本足の烏が描かれている。</p>"
-									}
-								}
-							},
-							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "gallery"
-								},
-								"image": [
-									"chikatsuyu-gate",
-									"morning-bus"
-								]
-							}
-						],
-						"202": []
+						"bodytext": {
+							"en": "<p>A village along the river, halfway between Takijiri and Hongu. Most walkers sleep here after day two, and most minshuku stand along the river.</p><p>The lantern gate at the edge of the village is hard to miss. The middle lantern shows the three-legged crow, the messenger of the Kumano deities.</p>",
+							"de": "<p>Ein Dorf am Fluss, auf halbem Weg zwischen Takijiri und Hongu. Die meisten übernachten hier nach Tag zwei, und die meisten Minshuku stehen am Fluss.</p><p>Das Laternentor am Ortsrand ist kaum zu übersehen. Die mittlere Laterne zeigt die dreibeinige Krähe, die Botin der Kumano-Gottheiten.</p>",
+							"ja": "<p>滝尻と本宮のほぼ中間にある川沿いの集落。二日目の夜はほとんどの人がここに泊まり、民宿の多くは川沿いにある。</p><p>集落の入口の提灯の門は見逃しようがない。真ん中の提灯には熊野の神々の使い、三本足の烏が描かれている。</p>"
+						}
 					}
+				},
+				{
+					"type": "kumano_images",
+					"fields": {
+						"tx_themekumanokodo_variant": "gallery",
+						"tx_themekumanokodo_join": 1
+					},
+					"image": [
+						"chikatsuyu-gate",
+						"morning-bus"
+					]
 				},
 				{
 					"type": "kumano_list",
@@ -3935,35 +3883,25 @@
 					]
 				},
 				{
-					"type": "kumano_columns",
+					"type": "text",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
-					},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>One of the oldest hot springs in Japan, a short walk from Hongu. The bath houses stand along a stream in a narrow valley.</p><p>In late April carp streamers hung across the stream for Children’s Day. We sat in an outdoor bath under a wooden roof before dinner.</p>",
-										"de": "<p>Eine der ältesten heißen Quellen Japans, ein kurzes Stück von Hongu entfernt. Die Badehäuser stehen an einem Bach in einem engen Tal.</p><p>Ende April hingen zum Kindertag Karpfenfahnen quer über dem Bach. Vor dem Abendessen saßen wir in einem Außenbad unter einem Holzdach.</p>",
-										"ja": "<p>日本最古級の温泉のひとつで、本宮から少し歩いたところにある。狭い谷の沢沿いに湯屋が並ぶ。</p><p>4月の終わり、こどもの日を前に鯉のぼりが沢をまたいでいた。夕食の前に、木の屋根の下の露天風呂に浸かった。</p>"
-									}
-								}
-							},
-							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "gallery"
-								},
-								"image": [
-									"river-bridge",
-									"outdoor-bath"
-								]
-							}
-						],
-						"202": []
+						"bodytext": {
+							"en": "<p>One of the oldest hot springs in Japan, a short walk from Hongu. The bath houses stand along a stream in a narrow valley.</p><p>In late April carp streamers hung across the stream for Children’s Day. We sat in an outdoor bath under a wooden roof before dinner.</p>",
+							"de": "<p>Eine der ältesten heißen Quellen Japans, ein kurzes Stück von Hongu entfernt. Die Badehäuser stehen an einem Bach in einem engen Tal.</p><p>Ende April hingen zum Kindertag Karpfenfahnen quer über dem Bach. Vor dem Abendessen saßen wir in einem Außenbad unter einem Holzdach.</p>",
+							"ja": "<p>日本最古級の温泉のひとつで、本宮から少し歩いたところにある。狭い谷の沢沿いに湯屋が並ぶ。</p><p>4月の終わり、こどもの日を前に鯉のぼりが沢をまたいでいた。夕食の前に、木の屋根の下の露天風呂に浸かった。</p>"
+						}
 					}
+				},
+				{
+					"type": "kumano_images",
+					"fields": {
+						"tx_themekumanokodo_variant": "gallery",
+						"tx_themekumanokodo_join": 1
+					},
+					"image": [
+						"river-bridge",
+						"outdoor-bath"
+					]
 				},
 				{
 					"type": "kumano_list",
@@ -4023,35 +3961,25 @@
 					]
 				},
 				{
-					"type": "kumano_columns",
+					"type": "text",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
-					},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>The end of the walk: the three-storey pagoda of Seiganto-ji in front of Nachi falls, and next to it the shrine of Kumano Nachi Taisha.</p><p>From Nachi, buses run to the coast. In Katsuura a ferry crosses the harbour to the ryokan.</p>",
-										"de": "<p>Das Ende der Wanderung: die dreistöckige Pagode des Seiganto-ji vor dem Nachi-Fall, daneben der Schrein Kumano Nachi Taisha.</p><p>Von Nachi fahren Busse an die Küste. In Katsuura fährt eine Fähre über den Hafen zum Ryokan.</p>",
-										"ja": "<p>ウォークの終点。那智の滝の前に青岸渡寺の三重塔が立ち、その隣に熊野那智大社がある。</p><p>那智からは海沿いへバスが出ている。勝浦では港を渡る船で旅館へ向かう。</p>"
-									}
-								}
-							},
-							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "gallery"
-								},
-								"image": [
-									"harbour-ferry",
-									"ryokan-room"
-								]
-							}
-						],
-						"202": []
+						"bodytext": {
+							"en": "<p>The end of the walk: the three-storey pagoda of Seiganto-ji in front of Nachi falls, and next to it the shrine of Kumano Nachi Taisha.</p><p>From Nachi, buses run to the coast. In Katsuura a ferry crosses the harbour to the ryokan.</p>",
+							"de": "<p>Das Ende der Wanderung: die dreistöckige Pagode des Seiganto-ji vor dem Nachi-Fall, daneben der Schrein Kumano Nachi Taisha.</p><p>Von Nachi fahren Busse an die Küste. In Katsuura fährt eine Fähre über den Hafen zum Ryokan.</p>",
+							"ja": "<p>ウォークの終点。那智の滝の前に青岸渡寺の三重塔が立ち、その隣に熊野那智大社がある。</p><p>那智からは海沿いへバスが出ている。勝浦では港を渡る船で旅館へ向かう。</p>"
+						}
 					}
+				},
+				{
+					"type": "kumano_images",
+					"fields": {
+						"tx_themekumanokodo_variant": "gallery",
+						"tx_themekumanokodo_join": 1
+					},
+					"image": [
+						"harbour-ferry",
+						"ryokan-room"
+					]
 				},
 				{
 					"type": "kumano_list",
@@ -4102,41 +4030,34 @@
 			},
 			"content": [
 				{
-					"type": "kumano_section",
-					"fields": {},
-					"children": {
-						"201": [
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>The Kohechi is the mountain route from Koyasan to Hongu, shorter than the Nakahechi but with three high passes.</p><p>We have not walked it yet. It is the next route on the list, and it will be here when it is written up.</p>",
+							"de": "<p>Der Kohechi ist die Bergroute von Koyasan nach Hongu, kürzer als der Nakahechi, aber mit drei hohen Pässen.</p><p>Wir sind ihn noch nicht gegangen. Er ist die nächste Route auf der Liste und erscheint hier, sobald er beschrieben ist.</p>",
+							"ja": "<p>小辺路は高野山から本宮へ向かう山のルート。中辺路より短いが、高い峠が三つある。</p><p>まだ歩いていない。次に歩くルートで、書き上げたらここに載せる。</p>"
+						}
+					}
+				},
+				{
+					"type": "kumano_list",
+					"fields": {
+						"tx_themekumanokodo_variant": "links",
+						"tx_themekumanokodo_join": 1
+					},
+					"items": {
+						"tx_themekumanokodo_entries": [
 							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>The Kohechi is the mountain route from Koyasan to Hongu, shorter than the Nakahechi but with three high passes.</p><p>We have not walked it yet. It is the next route on the list, and it will be here when it is written up.</p>",
-										"de": "<p>Der Kohechi ist die Bergroute von Koyasan nach Hongu, kürzer als der Nakahechi, aber mit drei hohen Pässen.</p><p>Wir sind ihn noch nicht gegangen. Er ist die nächste Route auf der Liste und erscheint hier, sobald er beschrieben ist.</p>",
-										"ja": "<p>小辺路は高野山から本宮へ向かう山のルート。中辺路より短いが、高い峠が三つある。</p><p>まだ歩いていない。次に歩くルートで、書き上げたらここに載せる。</p>"
-									}
-								}
-							},
-							{
-								"type": "kumano_list",
-								"fields": {
-									"tx_themekumanokodo_variant": "links"
+								"title": {
+									"en": "The route",
+									"de": "Die Route",
+									"ja": "ルート"
 								},
-								"items": {
-									"tx_themekumanokodo_entries": [
-										{
-											"title": {
-												"en": "The route",
-												"de": "Die Route",
-												"ja": "ルート"
-											},
-											"link": "page:route",
-											"direction": "back"
-										}
-									],
-									"tx_themekumanokodo_links": []
-								}
+								"link": "page:route",
+								"direction": "back"
 							}
-						]
+						],
+						"tx_themekumanokodo_links": []
 					}
 				}
 			],
@@ -4218,85 +4139,68 @@
 					}
 				},
 				{
-					"type": "kumano_columns",
+					"type": "kumano_questions",
 					"fields": {
-						"tx_themekumanokodo_layout": "heading-content",
 						"frame_class": "sunk",
-						"tx_themekumanokodo_colour": "first"
+						"header": {
+							"en": "Questions we were asked afterwards",
+							"de": "Was man uns danach gefragt hat",
+							"ja": "帰ってから聞かれたこと"
+						}
 					},
-					"children": {
-						"201": [
+					"items": {
+						"tx_themekumanokodo_questions": [
 							{
-								"type": "header",
-								"fields": {
-									"header": {
-										"en": "Questions we were asked afterwards",
-										"de": "Was man uns danach gefragt hat",
-										"ja": "帰ってから聞かれたこと"
-									}
-								}
-							}
-						],
-						"202": [
+								"question": {
+									"en": "Do I need to book accommodation in advance?",
+									"de": "Muss ich die Unterkünfte im Voraus buchen?",
+									"ja": "宿は事前に予約が必要ですか？"
+								},
+								"answer": {
+									"en": "Yes, and early. Takahara and Chikatsuyu each have a handful of minshuku, and in spring and autumn they are full months ahead. The Tanabe tourism office reservation service books in English.",
+									"de": "Ja, und früh. Takahara und Chikatsuyu haben je eine Handvoll Minshuku, und im Frühling und Herbst sind sie Monate vorher voll. Der Reservierungsdienst des Tourismusbüros in Tanabe bucht auf Englisch.",
+									"ja": "はい、早めに。高原と近露には民宿が数軒ずつしかなく、春と秋は数か月前に満室になります。田辺市観光協会の予約サービスは英語でも対応しています。"
+								},
+								"open": 1
+							},
 							{
-								"type": "kumano_questions",
-								"fields": {},
-								"items": {
-									"tx_themekumanokodo_questions": [
-										{
-											"question": {
-												"en": "Do I need to book accommodation in advance?",
-												"de": "Muss ich die Unterkünfte im Voraus buchen?",
-												"ja": "宿は事前に予約が必要ですか？"
-											},
-											"answer": {
-												"en": "Yes, and early. Takahara and Chikatsuyu each have a handful of minshuku, and in spring and autumn they are full months ahead. The Tanabe tourism office reservation service books in English.",
-												"de": "Ja, und früh. Takahara und Chikatsuyu haben je eine Handvoll Minshuku, und im Frühling und Herbst sind sie Monate vorher voll. Der Reservierungsdienst des Tourismusbüros in Tanabe bucht auf Englisch.",
-												"ja": "はい、早めに。高原と近露には民宿が数軒ずつしかなく、春と秋は数か月前に満室になります。田辺市観光協会の予約サービスは英語でも対応しています。"
-											},
-											"open": 1
-										},
-										{
-											"question": {
-												"en": "How much rain should I expect?",
-												"de": "Mit wie viel Regen muss man rechnen?",
-												"ja": "雨はどのくらい降りますか？"
-											},
-											"answer": {
-												"en": "The Kii peninsula is one of the wettest regions of Japan. Waterproof boots and gaiters help less than you hope; a dry change of clothes in a sealed bag helps more.",
-												"de": "Die Kii-Halbinsel gehört zu den regenreichsten Gegenden Japans. Wasserdichte Schuhe und Gamaschen helfen weniger als erhofft; trockene Wechselkleidung in einem dichten Beutel hilft mehr.",
-												"ja": "紀伊半島は日本でも特に雨の多い地域です。防水の靴やスパッツは思ったほど役に立たず、密封袋に入れた乾いた着替えのほうが助かります。"
-											},
-											"open": 0
-										},
-										{
-											"question": {
-												"en": "Can you get around by bus?",
-												"de": "Kommt man mit dem Bus voran?",
-												"ja": "バスで移動できますか？"
-											},
-											"answer": {
-												"en": "Yes. Buses link the villages along the route several times a day, which makes it easy to shorten a day or to get back to the start.",
-												"de": "Ja. Busse verbinden die Orte entlang der Route mehrmals am Tag. So lässt sich ein Tag verkürzen oder man kommt zum Start zurück.",
-												"ja": "はい。ルート沿いの集落を一日に何本かバスが結んでいるので、一日を短くしたり出発地へ戻ったりしやすいです。"
-											},
-											"open": 0
-										},
-										{
-											"question": {
-												"en": "Is there a luggage transfer?",
-												"de": "Gibt es einen Gepäcktransport?",
-												"ja": "荷物の配送はありますか？"
-											},
-											"answer": {
-												"en": "Yes, between the main villages, booked through the Tanabe tourism office one day ahead.",
-												"de": "Ja, zwischen den größeren Orten, einen Tag vorher über das Tourismusbüro in Tanabe gebucht.",
-												"ja": "はい、主な集落の間で利用でき、前日までに田辺市観光協会で予約します。"
-											},
-											"open": 0
-										}
-									]
-								}
+								"question": {
+									"en": "How much rain should I expect?",
+									"de": "Mit wie viel Regen muss man rechnen?",
+									"ja": "雨はどのくらい降りますか？"
+								},
+								"answer": {
+									"en": "The Kii peninsula is one of the wettest regions of Japan. Waterproof boots and gaiters help less than you hope; a dry change of clothes in a sealed bag helps more.",
+									"de": "Die Kii-Halbinsel gehört zu den regenreichsten Gegenden Japans. Wasserdichte Schuhe und Gamaschen helfen weniger als erhofft; trockene Wechselkleidung in einem dichten Beutel hilft mehr.",
+									"ja": "紀伊半島は日本でも特に雨の多い地域です。防水の靴やスパッツは思ったほど役に立たず、密封袋に入れた乾いた着替えのほうが助かります。"
+								},
+								"open": 0
+							},
+							{
+								"question": {
+									"en": "Can you get around by bus?",
+									"de": "Kommt man mit dem Bus voran?",
+									"ja": "バスで移動できますか？"
+								},
+								"answer": {
+									"en": "Yes. Buses link the villages along the route several times a day, which makes it easy to shorten a day or to get back to the start.",
+									"de": "Ja. Busse verbinden die Orte entlang der Route mehrmals am Tag. So lässt sich ein Tag verkürzen oder man kommt zum Start zurück.",
+									"ja": "はい。ルート沿いの集落を一日に何本かバスが結んでいるので、一日を短くしたり出発地へ戻ったりしやすいです。"
+								},
+								"open": 0
+							},
+							{
+								"question": {
+									"en": "Is there a luggage transfer?",
+									"de": "Gibt es einen Gepäcktransport?",
+									"ja": "荷物の配送はありますか？"
+								},
+								"answer": {
+									"en": "Yes, between the main villages, booked through the Tanabe tourism office one day ahead.",
+									"de": "Ja, zwischen den größeren Orten, einen Tag vorher über das Tourismusbüro in Tanabe gebucht.",
+									"ja": "はい、主な集落の間で利用でき、前日までに田辺市観光協会で予約します。"
+								},
+								"open": 0
 							}
 						]
 					}
@@ -4398,7 +4302,7 @@
 			"key": "practical-getting-there",
 			"parent": "practical",
 			"slug": "/practical/getting-there",
-			"layout": "Default",
+			"layout": "Sidebar",
 			"navHide": false,
 			"title": {
 				"en": "Getting there and buses",
@@ -4407,74 +4311,64 @@
 			},
 			"content": [
 				{
-					"type": "kumano_columns",
+					"type": "text",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
+						"bodytext": {
+							"en": "<p>Takijiri is reached by bus from Kii-Tanabe station, which is on the JR line from Osaka. The ride takes about forty minutes.</p><p>Along the route, buses link the villages several times a day. They make it easy to shorten a day, and to get back to the coast from Hongu or Nachi.</p><p>Luggage can be sent ahead between the main villages. Book it through the Tanabe tourism office one day before.</p>",
+							"de": "<p>Takijiri erreicht man mit dem Bus ab dem Bahnhof Kii-Tanabe, der an der JR-Strecke von Osaka liegt. Die Fahrt dauert etwa vierzig Minuten.</p><p>Entlang der Route verbinden Busse die Orte mehrmals am Tag. So lässt sich ein Tag verkürzen, und man kommt von Hongu oder Nachi zurück an die Küste.</p><p>Gepäck lässt sich zwischen den größeren Orten vorausschicken. Gebucht wird es einen Tag vorher über das Tourismusbüro in Tanabe.</p>",
+							"ja": "<p>滝尻へは、大阪からのJR線にある紀伊田辺駅からバスで行く。所要時間は約40分。</p><p>ルート沿いの集落は一日に何本かのバスで結ばれている。一日を短くしたり、本宮や那智から海沿いへ戻ったりするのに便利。</p><p>主な集落の間では荷物を先に送れる。前日までに田辺市観光協会で予約する。</p>"
+						}
 					},
-					"children": {
-						"201": [
+					"colPos": 1
+				},
+				{
+					"type": "kumano_list",
+					"fields": {
+						"tx_themekumanokodo_variant": "subnav",
+						"header": {
+							"en": "Practical",
+							"de": "Praktisches",
+							"ja": "実用情報"
+						}
+					},
+					"items": {
+						"tx_themekumanokodo_entries": [
 							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Takijiri is reached by bus from Kii-Tanabe station, which is on the JR line from Osaka. The ride takes about forty minutes.</p><p>Along the route, buses link the villages several times a day. They make it easy to shorten a day, and to get back to the coast from Hongu or Nachi.</p><p>Luggage can be sent ahead between the main villages. Book it through the Tanabe tourism office one day before.</p>",
-										"de": "<p>Takijiri erreicht man mit dem Bus ab dem Bahnhof Kii-Tanabe, der an der JR-Strecke von Osaka liegt. Die Fahrt dauert etwa vierzig Minuten.</p><p>Entlang der Route verbinden Busse die Orte mehrmals am Tag. So lässt sich ein Tag verkürzen, und man kommt von Hongu oder Nachi zurück an die Küste.</p><p>Gepäck lässt sich zwischen den größeren Orten vorausschicken. Gebucht wird es einen Tag vorher über das Tourismusbüro in Tanabe.</p>",
-										"ja": "<p>滝尻へは、大阪からのJR線にある紀伊田辺駅からバスで行く。所要時間は約40分。</p><p>ルート沿いの集落は一日に何本かのバスで結ばれている。一日を短くしたり、本宮や那智から海沿いへ戻ったりするのに便利。</p><p>主な集落の間では荷物を先に送れる。前日までに田辺市観光協会で予約する。</p>"
-									}
-								}
+								"title": {
+									"en": "Getting there and buses",
+									"de": "Anreise und Busse",
+									"ja": "アクセスとバス"
+								},
+								"link": "page:practical-getting-there"
+							},
+							{
+								"title": {
+									"en": "Accommodation",
+									"de": "Unterkunft",
+									"ja": "宿泊"
+								},
+								"link": "page:practical-accommodation"
+							},
+							{
+								"title": {
+									"en": "Trail markers and safety",
+									"de": "Wegmarken und Sicherheit",
+									"ja": "道標と安全"
+								},
+								"link": "page:practical-trail-markers"
+							},
+							{
+								"title": {
+									"en": "Maps and timetables",
+									"de": "Karten und Fahrpläne",
+									"ja": "地図と時刻表"
+								},
+								"link": "page:practical-maps"
 							}
 						],
-						"202": [
-							{
-								"type": "kumano_list",
-								"fields": {
-									"tx_themekumanokodo_variant": "subnav",
-									"header": {
-										"en": "Practical",
-										"de": "Praktisches",
-										"ja": "実用情報"
-									}
-								},
-								"items": {
-									"tx_themekumanokodo_entries": [
-										{
-											"title": {
-												"en": "Getting there and buses",
-												"de": "Anreise und Busse",
-												"ja": "アクセスとバス"
-											},
-											"link": "page:practical-getting-there"
-										},
-										{
-											"title": {
-												"en": "Accommodation",
-												"de": "Unterkunft",
-												"ja": "宿泊"
-											},
-											"link": "page:practical-accommodation"
-										},
-										{
-											"title": {
-												"en": "Trail markers and safety",
-												"de": "Wegmarken und Sicherheit",
-												"ja": "道標と安全"
-											},
-											"link": "page:practical-trail-markers"
-										},
-										{
-											"title": {
-												"en": "Maps and timetables",
-												"de": "Karten und Fahrpläne",
-												"ja": "地図と時刻表"
-											},
-											"link": "page:practical-maps"
-										}
-									],
-									"tx_themekumanokodo_links": []
-								}
-							}
-						]
-					}
+						"tx_themekumanokodo_links": []
+					},
+					"colPos": 2
 				}
 			],
 			"description": {
@@ -4487,7 +4381,7 @@
 			"key": "practical-accommodation",
 			"parent": "practical",
 			"slug": "/practical/accommodation",
-			"layout": "Default",
+			"layout": "Sidebar",
 			"navHide": false,
 			"title": {
 				"en": "Accommodation",
@@ -4496,74 +4390,64 @@
 			},
 			"content": [
 				{
-					"type": "kumano_columns",
+					"type": "text",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
+						"bodytext": {
+							"en": "<p>Along the Nakahechi you sleep in minshuku, small family guest houses. Dinner and breakfast are usually included, and dinner is early.</p><p>Takahara and Chikatsuyu have only a handful of them. In spring and autumn they are full months ahead, so book the whole walk at once.</p><p>The Tanabe tourism office runs a reservation service in English that books the whole route.</p>",
+							"de": "<p>Am Nakahechi schläft man in Minshuku, kleinen Familienpensionen. Abendessen und Frühstück sind meist dabei, und das Abendessen ist früh.</p><p>Takahara und Chikatsuyu haben nur eine Handvoll davon. Im Frühling und Herbst sind sie Monate vorher voll, also am besten die ganze Wanderung auf einmal buchen.</p><p>Das Tourismusbüro in Tanabe betreibt einen Reservierungsdienst auf Englisch, der die ganze Route bucht.</p>",
+							"ja": "<p>中辺路では、家族経営の小さな宿、民宿に泊まる。夕食と朝食が付くことが多く、夕食は早い。</p><p>高原と近露には数軒しかない。春と秋は数か月前に満室になるので、全行程をまとめて予約するのがよい。</p><p>田辺市観光協会の予約サービスは英語で、ルート全体の宿を予約できる。</p>"
+						}
 					},
-					"children": {
-						"201": [
+					"colPos": 1
+				},
+				{
+					"type": "kumano_list",
+					"fields": {
+						"tx_themekumanokodo_variant": "subnav",
+						"header": {
+							"en": "Practical",
+							"de": "Praktisches",
+							"ja": "実用情報"
+						}
+					},
+					"items": {
+						"tx_themekumanokodo_entries": [
 							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Along the Nakahechi you sleep in minshuku, small family guest houses. Dinner and breakfast are usually included, and dinner is early.</p><p>Takahara and Chikatsuyu have only a handful of them. In spring and autumn they are full months ahead, so book the whole walk at once.</p><p>The Tanabe tourism office runs a reservation service in English that books the whole route.</p>",
-										"de": "<p>Am Nakahechi schläft man in Minshuku, kleinen Familienpensionen. Abendessen und Frühstück sind meist dabei, und das Abendessen ist früh.</p><p>Takahara und Chikatsuyu haben nur eine Handvoll davon. Im Frühling und Herbst sind sie Monate vorher voll, also am besten die ganze Wanderung auf einmal buchen.</p><p>Das Tourismusbüro in Tanabe betreibt einen Reservierungsdienst auf Englisch, der die ganze Route bucht.</p>",
-										"ja": "<p>中辺路では、家族経営の小さな宿、民宿に泊まる。夕食と朝食が付くことが多く、夕食は早い。</p><p>高原と近露には数軒しかない。春と秋は数か月前に満室になるので、全行程をまとめて予約するのがよい。</p><p>田辺市観光協会の予約サービスは英語で、ルート全体の宿を予約できる。</p>"
-									}
-								}
+								"title": {
+									"en": "Getting there and buses",
+									"de": "Anreise und Busse",
+									"ja": "アクセスとバス"
+								},
+								"link": "page:practical-getting-there"
+							},
+							{
+								"title": {
+									"en": "Accommodation",
+									"de": "Unterkunft",
+									"ja": "宿泊"
+								},
+								"link": "page:practical-accommodation"
+							},
+							{
+								"title": {
+									"en": "Trail markers and safety",
+									"de": "Wegmarken und Sicherheit",
+									"ja": "道標と安全"
+								},
+								"link": "page:practical-trail-markers"
+							},
+							{
+								"title": {
+									"en": "Maps and timetables",
+									"de": "Karten und Fahrpläne",
+									"ja": "地図と時刻表"
+								},
+								"link": "page:practical-maps"
 							}
 						],
-						"202": [
-							{
-								"type": "kumano_list",
-								"fields": {
-									"tx_themekumanokodo_variant": "subnav",
-									"header": {
-										"en": "Practical",
-										"de": "Praktisches",
-										"ja": "実用情報"
-									}
-								},
-								"items": {
-									"tx_themekumanokodo_entries": [
-										{
-											"title": {
-												"en": "Getting there and buses",
-												"de": "Anreise und Busse",
-												"ja": "アクセスとバス"
-											},
-											"link": "page:practical-getting-there"
-										},
-										{
-											"title": {
-												"en": "Accommodation",
-												"de": "Unterkunft",
-												"ja": "宿泊"
-											},
-											"link": "page:practical-accommodation"
-										},
-										{
-											"title": {
-												"en": "Trail markers and safety",
-												"de": "Wegmarken und Sicherheit",
-												"ja": "道標と安全"
-											},
-											"link": "page:practical-trail-markers"
-										},
-										{
-											"title": {
-												"en": "Maps and timetables",
-												"de": "Karten und Fahrpläne",
-												"ja": "地図と時刻表"
-											},
-											"link": "page:practical-maps"
-										}
-									],
-									"tx_themekumanokodo_links": []
-								}
-							}
-						]
-					}
+						"tx_themekumanokodo_links": []
+					},
+					"colPos": 2
 				}
 			],
 			"description": {
@@ -4576,7 +4460,7 @@
 			"key": "practical-trail-markers",
 			"parent": "practical",
 			"slug": "/practical/trail-markers",
-			"layout": "Default",
+			"layout": "Sidebar",
 			"navHide": false,
 			"title": {
 				"en": "Trail markers and safety",
@@ -4585,74 +4469,64 @@
 			},
 			"content": [
 				{
-					"type": "kumano_columns",
+					"type": "text",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
+						"bodytext": {
+							"en": "<p>The Nakahechi is marked with numbered wooden posts every few hundred metres. The numbers help if you ever need to tell someone where you are.</p><p>Carry water and something to eat for the whole day; between the villages there is nothing to buy.</p><p>After heavy rain parts of the trail can be closed. Check the tourism office notices before you set out.</p>",
+							"de": "<p>Der Nakahechi ist mit nummerierten Holzpfosten im Abstand von einigen hundert Metern markiert. Die Nummern helfen, wenn man jemandem sagen muss, wo man ist.</p><p>Wasser und Essen für den ganzen Tag mitnehmen; zwischen den Orten gibt es nichts zu kaufen.</p><p>Nach starkem Regen können Teile des Weges gesperrt sein. Vor dem Aufbruch die Hinweise des Tourismusbüros prüfen.</p>",
+							"ja": "<p>中辺路には数百メートルごとに番号付きの木の道標が立っている。自分の位置を誰かに伝えるときに番号が役に立つ。</p><p>一日分の水と食べ物を持っていくこと。集落の間では何も買えない。</p><p>大雨のあとは道の一部が通行止めになることがある。出発前に観光協会のお知らせを確認すること。</p>"
+						}
 					},
-					"children": {
-						"201": [
+					"colPos": 1
+				},
+				{
+					"type": "kumano_list",
+					"fields": {
+						"tx_themekumanokodo_variant": "subnav",
+						"header": {
+							"en": "Practical",
+							"de": "Praktisches",
+							"ja": "実用情報"
+						}
+					},
+					"items": {
+						"tx_themekumanokodo_entries": [
 							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>The Nakahechi is marked with numbered wooden posts every few hundred metres. The numbers help if you ever need to tell someone where you are.</p><p>Carry water and something to eat for the whole day; between the villages there is nothing to buy.</p><p>After heavy rain parts of the trail can be closed. Check the tourism office notices before you set out.</p>",
-										"de": "<p>Der Nakahechi ist mit nummerierten Holzpfosten im Abstand von einigen hundert Metern markiert. Die Nummern helfen, wenn man jemandem sagen muss, wo man ist.</p><p>Wasser und Essen für den ganzen Tag mitnehmen; zwischen den Orten gibt es nichts zu kaufen.</p><p>Nach starkem Regen können Teile des Weges gesperrt sein. Vor dem Aufbruch die Hinweise des Tourismusbüros prüfen.</p>",
-										"ja": "<p>中辺路には数百メートルごとに番号付きの木の道標が立っている。自分の位置を誰かに伝えるときに番号が役に立つ。</p><p>一日分の水と食べ物を持っていくこと。集落の間では何も買えない。</p><p>大雨のあとは道の一部が通行止めになることがある。出発前に観光協会のお知らせを確認すること。</p>"
-									}
-								}
+								"title": {
+									"en": "Getting there and buses",
+									"de": "Anreise und Busse",
+									"ja": "アクセスとバス"
+								},
+								"link": "page:practical-getting-there"
+							},
+							{
+								"title": {
+									"en": "Accommodation",
+									"de": "Unterkunft",
+									"ja": "宿泊"
+								},
+								"link": "page:practical-accommodation"
+							},
+							{
+								"title": {
+									"en": "Trail markers and safety",
+									"de": "Wegmarken und Sicherheit",
+									"ja": "道標と安全"
+								},
+								"link": "page:practical-trail-markers"
+							},
+							{
+								"title": {
+									"en": "Maps and timetables",
+									"de": "Karten und Fahrpläne",
+									"ja": "地図と時刻表"
+								},
+								"link": "page:practical-maps"
 							}
 						],
-						"202": [
-							{
-								"type": "kumano_list",
-								"fields": {
-									"tx_themekumanokodo_variant": "subnav",
-									"header": {
-										"en": "Practical",
-										"de": "Praktisches",
-										"ja": "実用情報"
-									}
-								},
-								"items": {
-									"tx_themekumanokodo_entries": [
-										{
-											"title": {
-												"en": "Getting there and buses",
-												"de": "Anreise und Busse",
-												"ja": "アクセスとバス"
-											},
-											"link": "page:practical-getting-there"
-										},
-										{
-											"title": {
-												"en": "Accommodation",
-												"de": "Unterkunft",
-												"ja": "宿泊"
-											},
-											"link": "page:practical-accommodation"
-										},
-										{
-											"title": {
-												"en": "Trail markers and safety",
-												"de": "Wegmarken und Sicherheit",
-												"ja": "道標と安全"
-											},
-											"link": "page:practical-trail-markers"
-										},
-										{
-											"title": {
-												"en": "Maps and timetables",
-												"de": "Karten und Fahrpläne",
-												"ja": "地図と時刻表"
-											},
-											"link": "page:practical-maps"
-										}
-									],
-									"tx_themekumanokodo_links": []
-								}
-							}
-						]
-					}
+						"tx_themekumanokodo_links": []
+					},
+					"colPos": 2
 				}
 			],
 			"description": {
@@ -4665,7 +4539,7 @@
 			"key": "practical-maps",
 			"parent": "practical",
 			"slug": "/practical/maps",
-			"layout": "Default",
+			"layout": "Sidebar",
 			"navHide": false,
 			"title": {
 				"en": "Maps and timetables",
@@ -4674,97 +4548,88 @@
 			},
 			"content": [
 				{
-					"type": "kumano_columns",
+					"type": "text",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
+						"bodytext": {
+							"en": "<p>For navigation, take the trail map of the tourism office. The map on this site is schematic.</p><p>Bus timetables change with the season. Check them for the day you walk, especially the last bus from Nachi.</p>",
+							"de": "<p>Zum Navigieren die Wegekarte des Tourismusbüros mitnehmen. Die Karte auf dieser Seite ist schematisch.</p><p>Die Busfahrpläne ändern sich mit der Saison. Für den Wandertag prüfen, besonders den letzten Bus ab Nachi.</p>",
+							"ja": "<p>道案内には観光協会のルートマップを持っていくこと。このサイトの地図は概略図。</p><p>バスの時刻表は季節で変わる。歩く日の時刻表を、特に那智発の最終バスを確認すること。</p>"
+						}
 					},
-					"children": {
-						"201": [
+					"colPos": 1
+				},
+				{
+					"type": "kumano_list",
+					"fields": {
+						"tx_themekumanokodo_variant": "downloads"
+					},
+					"media": {
+						"en": [
+							"stage-map-takahara-chikatsuyu-en",
+							"getting-there-and-buses-en",
+							"packing-list-for-rain-en"
+						],
+						"de": [
+							"stage-map-takahara-chikatsuyu-de",
+							"getting-there-and-buses-de",
+							"packing-list-for-rain-de"
+						],
+						"ja": [
+							"stage-map-takahara-chikatsuyu-ja",
+							"getting-there-and-buses-ja",
+							"packing-list-for-rain-ja"
+						]
+					},
+					"colPos": 1
+				},
+				{
+					"type": "kumano_list",
+					"fields": {
+						"tx_themekumanokodo_variant": "subnav",
+						"header": {
+							"en": "Practical",
+							"de": "Praktisches",
+							"ja": "実用情報"
+						}
+					},
+					"items": {
+						"tx_themekumanokodo_entries": [
 							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>For navigation, take the trail map of the tourism office. The map on this site is schematic.</p><p>Bus timetables change with the season. Check them for the day you walk, especially the last bus from Nachi.</p>",
-										"de": "<p>Zum Navigieren die Wegekarte des Tourismusbüros mitnehmen. Die Karte auf dieser Seite ist schematisch.</p><p>Die Busfahrpläne ändern sich mit der Saison. Für den Wandertag prüfen, besonders den letzten Bus ab Nachi.</p>",
-										"ja": "<p>道案内には観光協会のルートマップを持っていくこと。このサイトの地図は概略図。</p><p>バスの時刻表は季節で変わる。歩く日の時刻表を、特に那智発の最終バスを確認すること。</p>"
-									}
-								}
+								"title": {
+									"en": "Getting there and buses",
+									"de": "Anreise und Busse",
+									"ja": "アクセスとバス"
+								},
+								"link": "page:practical-getting-there"
 							},
 							{
-								"type": "kumano_list",
-								"fields": {
-									"tx_themekumanokodo_variant": "downloads"
+								"title": {
+									"en": "Accommodation",
+									"de": "Unterkunft",
+									"ja": "宿泊"
 								},
-								"media": {
-									"en": [
-										"stage-map-takahara-chikatsuyu-en",
-										"getting-there-and-buses-en",
-										"packing-list-for-rain-en"
-									],
-									"de": [
-										"stage-map-takahara-chikatsuyu-de",
-										"getting-there-and-buses-de",
-										"packing-list-for-rain-de"
-									],
-									"ja": [
-										"stage-map-takahara-chikatsuyu-ja",
-										"getting-there-and-buses-ja",
-										"packing-list-for-rain-ja"
-									]
-								}
+								"link": "page:practical-accommodation"
+							},
+							{
+								"title": {
+									"en": "Trail markers and safety",
+									"de": "Wegmarken und Sicherheit",
+									"ja": "道標と安全"
+								},
+								"link": "page:practical-trail-markers"
+							},
+							{
+								"title": {
+									"en": "Maps and timetables",
+									"de": "Karten und Fahrpläne",
+									"ja": "地図と時刻表"
+								},
+								"link": "page:practical-maps"
 							}
 						],
-						"202": [
-							{
-								"type": "kumano_list",
-								"fields": {
-									"tx_themekumanokodo_variant": "subnav",
-									"header": {
-										"en": "Practical",
-										"de": "Praktisches",
-										"ja": "実用情報"
-									}
-								},
-								"items": {
-									"tx_themekumanokodo_entries": [
-										{
-											"title": {
-												"en": "Getting there and buses",
-												"de": "Anreise und Busse",
-												"ja": "アクセスとバス"
-											},
-											"link": "page:practical-getting-there"
-										},
-										{
-											"title": {
-												"en": "Accommodation",
-												"de": "Unterkunft",
-												"ja": "宿泊"
-											},
-											"link": "page:practical-accommodation"
-										},
-										{
-											"title": {
-												"en": "Trail markers and safety",
-												"de": "Wegmarken und Sicherheit",
-												"ja": "道標と安全"
-											},
-											"link": "page:practical-trail-markers"
-										},
-										{
-											"title": {
-												"en": "Maps and timetables",
-												"de": "Karten und Fahrpläne",
-												"ja": "地図と時刻表"
-											},
-											"link": "page:practical-maps"
-										}
-									],
-									"tx_themekumanokodo_links": []
-								}
-							}
-						]
-					}
+						"tx_themekumanokodo_links": []
+					},
+					"colPos": 2
 				}
 			],
 			"description": {
@@ -5232,37 +5097,29 @@
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "kumano_images",
 					"fields": {
+						"tx_themekumanokodo_variant": "figure",
+						"bodytext": {
+							"en": "<p>Chikatsuyu, April 21, 16:58</p>",
+							"de": "<p>Chikatsuyu, 21. April, 16:58</p>",
+							"ja": "<p>近露, 4月21日, 16:58</p>"
+						},
 						"space_before_class": "flush-top"
 					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "figure",
-									"bodytext": {
-										"en": "<p>Chikatsuyu, April 21, 16:58</p>",
-										"de": "<p>Chikatsuyu, 21. April, 16:58</p>",
-										"ja": "<p>近露, 4月21日, 16:58</p>"
-									}
-								},
-								"image": [
-									"vending-machines"
-								]
-							},
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>The luggage service carried a bag from inn to inn, so we walked with day packs: rain jacket, a dry layer, water, cash and the bus timetable on paper.</p><p>What we did not need: the second pair of shoes. What we missed: a small towel for the onsen and coins for the vending machines.</p>",
-										"de": "<p>Der Gepäckservice brachte eine Tasche von Herberge zu Herberge, also gingen wir mit Tagesrucksäcken: Regenjacke, eine trockene Schicht, Wasser, Bargeld und den Busfahrplan auf Papier.</p><p>Nicht gebraucht: das zweite Paar Schuhe. Gefehlt: ein kleines Handtuch für das Onsen und Münzen für die Automaten.</p>",
-										"ja": "<p>荷物は宿から宿へ運んでもらえたので、デイパックで歩いた。雨具、乾いた着替え、水、現金、そして紙のバス時刻表。</p><p>要らなかったもの：2足目の靴。欲しかったもの：温泉用の小さなタオルと、自動販売機用の小銭。</p>"
-									}
-								}
-							}
-						]
+					"image": [
+						"vending-machines"
+					]
+				},
+				{
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>The luggage service carried a bag from inn to inn, so we walked with day packs: rain jacket, a dry layer, water, cash and the bus timetable on paper.</p><p>What we did not need: the second pair of shoes. What we missed: a small towel for the onsen and coins for the vending machines.</p>",
+							"de": "<p>Der Gepäckservice brachte eine Tasche von Herberge zu Herberge, also gingen wir mit Tagesrucksäcken: Regenjacke, eine trockene Schicht, Wasser, Bargeld und den Busfahrplan auf Papier.</p><p>Nicht gebraucht: das zweite Paar Schuhe. Gefehlt: ein kleines Handtuch für das Onsen und Münzen für die Automaten.</p>",
+							"ja": "<p>荷物は宿から宿へ運んでもらえたので、デイパックで歩いた。雨具、乾いた着替え、水、現金、そして紙のバス時刻表。</p><p>要らなかったもの：2足目の靴。欲しかったもの：温泉用の小さなタオルと、自動販売機用の小銭。</p>"
+						},
+						"tx_themekumanokodo_join": 1
 					}
 				},
 				{
@@ -5346,37 +5203,29 @@
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "kumano_images",
 					"fields": {
+						"tx_themekumanokodo_variant": "figure",
+						"bodytext": {
+							"en": "<p>April 23, 10:55</p>",
+							"de": "<p>23. April, 10:55</p>",
+							"ja": "<p>4月23日, 10:55</p>"
+						},
 						"space_before_class": "flush-top"
 					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "figure",
-									"bodytext": {
-										"en": "<p>April 23, 10:55</p>",
-										"de": "<p>23. April, 10:55</p>",
-										"ja": "<p>4月23日, 10:55</p>"
-									}
-								},
-								"image": [
-									"seaside-station"
-								]
-							},
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>After the two passes the path ends at the pagoda, and the falls are a short walk below. From there the buses run down to the coast, but not late.</p><p>Check the last departure before you set out in the morning, not when you arrive. From Kii-Katsuura the ferry crosses to the ryokan in a few minutes.</p>",
-										"de": "<p>Nach den zwei Pässen endet der Weg an der Pagode, der Wasserfall liegt ein kurzes Stück darunter. Von dort fahren Busse hinunter zur Küste, aber nicht spät.</p><p>Die letzte Abfahrt am Morgen prüfen, nicht erst bei der Ankunft. Von Kii-Katsuura setzt die Fähre in wenigen Minuten zum Ryokan über.</p>",
-										"ja": "<p>二つの峠を越えると道は塔で終わり、滝はその少し下にある。そこから海岸へバスが出ているが、遅い便はない。</p><p>最終便は到着してからではなく、朝出発する前に確かめること。紀伊勝浦からはフェリーで数分で旅館に渡れる。</p>"
-									}
-								}
-							}
-						]
+					"image": [
+						"seaside-station"
+					]
+				},
+				{
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>After the two passes the path ends at the pagoda, and the falls are a short walk below. From there the buses run down to the coast, but not late.</p><p>Check the last departure before you set out in the morning, not when you arrive. From Kii-Katsuura the ferry crosses to the ryokan in a few minutes.</p>",
+							"de": "<p>Nach den zwei Pässen endet der Weg an der Pagode, der Wasserfall liegt ein kurzes Stück darunter. Von dort fahren Busse hinunter zur Küste, aber nicht spät.</p><p>Die letzte Abfahrt am Morgen prüfen, nicht erst bei der Ankunft. Von Kii-Katsuura setzt die Fähre in wenigen Minuten zum Ryokan über.</p>",
+							"ja": "<p>二つの峠を越えると道は塔で終わり、滝はその少し下にある。そこから海岸へバスが出ているが、遅い便はない。</p><p>最終便は到着してからではなく、朝出発する前に確かめること。紀伊勝浦からはフェリーで数分で旅館に渡れる。</p>"
+						},
+						"tx_themekumanokodo_join": 1
 					}
 				},
 				{
@@ -5460,37 +5309,29 @@
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "kumano_images",
 					"fields": {
+						"tx_themekumanokodo_variant": "figure",
+						"bodytext": {
+							"en": "<p>Yunomine, April 22, 16:05</p>",
+							"de": "<p>Yunomine, 22. April, 16:05</p>",
+							"ja": "<p>湯の峰, 4月22日, 16:05</p>"
+						},
 						"space_before_class": "flush-top"
 					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "figure",
-									"bodytext": {
-										"en": "<p>Yunomine, April 22, 16:05</p>",
-										"de": "<p>Yunomine, 22. April, 16:05</p>",
-										"ja": "<p>湯の峰, 4月22日, 16:05</p>"
-									}
-								},
-								"image": [
-									"outdoor-bath"
-								]
-							},
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Steam rises from the river between the inns. Guests cook eggs in the spring at the bridge and wait their turn for the small bath hut beside it.</p><p>We arrived tired from the longest day and left the next morning later than planned, which made the walk to Nachi a long one.</p>",
-										"de": "<p>Zwischen den Herbergen steigt Dampf aus dem Fluss. Gäste kochen an der Brücke Eier in der Quelle und warten auf ihren Platz in der kleinen Badehütte daneben.</p><p>Wir kamen müde vom längsten Tag an und brachen am nächsten Morgen später auf als geplant. Der Weg nach Nachi wurde entsprechend lang.</p>",
-										"ja": "<p>宿の間の川から湯気が立ちのぼる。橋のたもとの源泉で卵をゆで、隣の小さな湯小屋の順番を待つ。</p><p>一番長い日を歩いて疲れて着き、翌朝は予定より遅く出発した。そのぶん那智までの道は長くなった。</p>"
-									}
-								}
-							}
-						]
+					"image": [
+						"outdoor-bath"
+					]
+				},
+				{
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>Steam rises from the river between the inns. Guests cook eggs in the spring at the bridge and wait their turn for the small bath hut beside it.</p><p>We arrived tired from the longest day and left the next morning later than planned, which made the walk to Nachi a long one.</p>",
+							"de": "<p>Zwischen den Herbergen steigt Dampf aus dem Fluss. Gäste kochen an der Brücke Eier in der Quelle und warten auf ihren Platz in der kleinen Badehütte daneben.</p><p>Wir kamen müde vom längsten Tag an und brachen am nächsten Morgen später auf als geplant. Der Weg nach Nachi wurde entsprechend lang.</p>",
+							"ja": "<p>宿の間の川から湯気が立ちのぼる。橋のたもとの源泉で卵をゆで、隣の小さな湯小屋の順番を待つ。</p><p>一番長い日を歩いて疲れて着き、翌朝は予定より遅く出発した。そのぶん那智までの道は長くなった。</p>"
+						},
+						"tx_themekumanokodo_join": 1
 					}
 				},
 				{
@@ -5574,37 +5415,29 @@
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "kumano_images",
 					"fields": {
+						"tx_themekumanokodo_variant": "figure",
+						"bodytext": {
+							"en": "<p>Nakahechi, April 21, 12:03</p>",
+							"de": "<p>Nakahechi, 21. April, 12:03</p>",
+							"ja": "<p>中辺路, 4月21日, 12:03</p>"
+						},
 						"space_before_class": "flush-top"
 					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "figure",
-									"bodytext": {
-										"en": "<p>Nakahechi, April 21, 12:03</p>",
-										"de": "<p>Nakahechi, 21. April, 12:03</p>",
-										"ja": "<p>中辺路, 4月21日, 12:03</p>"
-									}
-								},
-								"image": [
-									"land-crab"
-								]
-							},
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Between Takahara and Chikatsuyu the forest is quiet. Now and then a group passed us, then we were alone again with the stones and the ferns.</p><p>Shortly after noon a land crab sat in the middle of the path and did not move. We went around it.</p>",
-										"de": "<p>Zwischen Takahara und Chikatsuyu ist der Wald still. Hin und wieder überholte uns eine Gruppe, dann waren wir wieder allein mit den Steinen und den Farnen.</p><p>Kurz nach Mittag saß eine Landkrabbe mitten auf dem Weg und rührte sich nicht. Wir gingen um sie herum.</p>",
-										"ja": "<p>高原と近露の間の森は静かだ。ときどきグループに追い越され、また石とシダだけになる。</p><p>昼過ぎ、道の真ん中にカニがいて動かなかった。私たちはよけて通った。</p>"
-									}
-								}
-							}
-						]
+					"image": [
+						"land-crab"
+					]
+				},
+				{
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>Between Takahara and Chikatsuyu the forest is quiet. Now and then a group passed us, then we were alone again with the stones and the ferns.</p><p>Shortly after noon a land crab sat in the middle of the path and did not move. We went around it.</p>",
+							"de": "<p>Zwischen Takahara und Chikatsuyu ist der Wald still. Hin und wieder überholte uns eine Gruppe, dann waren wir wieder allein mit den Steinen und den Farnen.</p><p>Kurz nach Mittag saß eine Landkrabbe mitten auf dem Weg und rührte sich nicht. Wir gingen um sie herum.</p>",
+							"ja": "<p>高原と近露の間の森は静かだ。ときどきグループに追い越され、また石とシダだけになる。</p><p>昼過ぎ、道の真ん中にカニがいて動かなかった。私たちはよけて通った。</p>"
+						},
+						"tx_themekumanokodo_join": 1
 					}
 				},
 				{
@@ -5688,37 +5521,29 @@
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "kumano_images",
 					"fields": {
+						"tx_themekumanokodo_variant": "figure",
+						"bodytext": {
+							"en": "<p>Takahara, April 21, 07:02</p>",
+							"de": "<p>Takahara, 21. April, 07:02</p>",
+							"ja": "<p>高原, 4月21日, 07:02</p>"
+						},
 						"space_before_class": "flush-top"
 					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "figure",
-									"bodytext": {
-										"en": "<p>Takahara, April 21, 07:02</p>",
-										"de": "<p>Takahara, 21. April, 07:02</p>",
-										"ja": "<p>高原, 4月21日, 07:02</p>"
-									}
-								},
-								"image": [
-									"sea-of-clouds"
-								]
-							},
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>From Takahara the clouds lay below the village like a lake. Half an hour later we were in them, and the cedars stood in white.</p><p>The stone paving is safe in the wet, the roots between the stones are not. By ten the sun came through and the valley returned.</p>",
-										"de": "<p>Von Takahara aus lagen die Wolken wie ein See unter dem Dorf. Eine halbe Stunde später waren wir mittendrin, und die Zedern standen im Weiß.</p><p>Das Steinpflaster hält bei Nässe, die Wurzeln dazwischen nicht. Gegen zehn kam die Sonne durch und das Tal war wieder da.</p>",
-										"ja": "<p>高原からは雲が湖のように集落の下にたまっていた。30分後にはその中にいて、杉が白の中に立っていた。</p><p>石畳は濡れても滑りにくいが、その間の木の根は滑る。10時ごろ日が差し、谷が戻ってきた。</p>"
-									}
-								}
-							}
-						]
+					"image": [
+						"sea-of-clouds"
+					]
+				},
+				{
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>From Takahara the clouds lay below the village like a lake. Half an hour later we were in them, and the cedars stood in white.</p><p>The stone paving is safe in the wet, the roots between the stones are not. By ten the sun came through and the valley returned.</p>",
+							"de": "<p>Von Takahara aus lagen die Wolken wie ein See unter dem Dorf. Eine halbe Stunde später waren wir mittendrin, und die Zedern standen im Weiß.</p><p>Das Steinpflaster hält bei Nässe, die Wurzeln dazwischen nicht. Gegen zehn kam die Sonne durch und das Tal war wieder da.</p>",
+							"ja": "<p>高原からは雲が湖のように集落の下にたまっていた。30分後にはその中にいて、杉が白の中に立っていた。</p><p>石畳は濡れても滑りにくいが、その間の木の根は滑る。10時ごろ日が差し、谷が戻ってきた。</p>"
+						},
+						"tx_themekumanokodo_join": 1
 					}
 				},
 				{
@@ -5802,21 +5627,13 @@
 			},
 			"content": [
 				{
-					"type": "kumano_section",
-					"fields": {},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Sample text of the design system. The imprint of the real site goes here.</p>",
-										"de": "<p>Beispieltext des Designsystems. Hier steht das Impressum der echten Seite.</p>",
-										"ja": "<p>デザインシステムのサンプルテキストです。実際のサイトの運営者情報がここに入ります。</p>"
-									}
-								}
-							}
-						]
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>Sample text of the design system. The imprint of the real site goes here.</p>",
+							"de": "<p>Beispieltext des Designsystems. Hier steht das Impressum der echten Seite.</p>",
+							"ja": "<p>デザインシステムのサンプルテキストです。実際のサイトの運営者情報がここに入ります。</p>"
+						}
 					}
 				}
 			],
@@ -5839,21 +5656,13 @@
 			},
 			"content": [
 				{
-					"type": "kumano_section",
-					"fields": {},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Sample text of the design system. The privacy policy of the real site goes here.</p>",
-										"de": "<p>Beispieltext des Designsystems. Hier steht die Datenschutzerklärung der echten Seite.</p>",
-										"ja": "<p>デザインシステムのサンプルテキストです。実際のサイトのプライバシーポリシーがここに入ります。</p>"
-									}
-								}
-							}
-						]
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>Sample text of the design system. The privacy policy of the real site goes here.</p>",
+							"de": "<p>Beispieltext des Designsystems. Hier steht die Datenschutzerklärung der echten Seite.</p>",
+							"ja": "<p>デザインシステムのサンプルテキストです。実際のサイトのプライバシーポリシーがここに入ります。</p>"
+						}
 					}
 				},
 				{
@@ -5891,21 +5700,13 @@
 			},
 			"content": [
 				{
-					"type": "kumano_section",
-					"fields": {},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Sample text of the design system. The accessibility statement of the real site goes here.</p>",
-										"de": "<p>Beispieltext des Designsystems. Hier steht die Erklärung zur Barrierefreiheit der echten Seite.</p>",
-										"ja": "<p>デザインシステムのサンプルテキストです。実際のサイトのアクセシビリティ方針がここに入ります。</p>"
-									}
-								}
-							}
-						]
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>Sample text of the design system. The accessibility statement of the real site goes here.</p>",
+							"de": "<p>Beispieltext des Designsystems. Hier steht die Erklärung zur Barrierefreiheit der echten Seite.</p>",
+							"ja": "<p>デザインシステムのサンプルテキストです。実際のサイトのアクセシビリティ方針がここに入ります。</p>"
+						}
 					}
 				}
 			],
@@ -5938,7 +5739,7 @@
 			"key": "login",
 			"parent": "home",
 			"slug": "/login",
-			"layout": "Default",
+			"layout": "Sidebar",
 			"navHide": true,
 			"title": {
 				"en": "Log in",
@@ -5947,39 +5748,29 @@
 			},
 			"content": [
 				{
-					"type": "kumano_columns",
+					"type": "felogin_login",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
+						"pi_flexform": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><T3FlexForms><data><sheet index=\"sDEF\"><language index=\"lDEF\"><field index=\"settings.pages\"><value index=\"vDEF\">page:walkers</value></field></language></sheet><sheet index=\"s_redirect\"><language index=\"lDEF\"><field index=\"settings.redirectMode\"><value index=\"vDEF\">login</value></field><field index=\"settings.redirectPageLogin\"><value index=\"vDEF\">page:papers</value></field></language></sheet></data></T3FlexForms>"
 					},
-					"children": {
-						"201": [
-							{
-								"type": "felogin_login",
-								"fields": {
-									"pi_flexform": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><T3FlexForms><data><sheet index=\"sDEF\"><language index=\"lDEF\"><field index=\"settings.pages\"><value index=\"vDEF\">page:walkers</value></field></language></sheet><sheet index=\"s_redirect\"><language index=\"lDEF\"><field index=\"settings.redirectMode\"><value index=\"vDEF\">login</value></field><field index=\"settings.redirectPageLogin\"><value index=\"vDEF\">page:papers</value></field></language></sheet></data></T3FlexForms>"
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "kumano_callout",
-								"fields": {
-									"tx_themekumanokodo_variant": "infobox",
-									"header": {
-										"en": "Demo access",
-										"de": "Demo-Zugang",
-										"ja": "デモ用アカウント"
-									},
-									"bodytext": {
-										"en": "<p>Username pilgrim · password Kumano-Kodo-2024</p>",
-										"de": "<p>Benutzername pilgrim · Passwort Kumano-Kodo-2024</p>",
-										"ja": "<p>ユーザー名 pilgrim・パスワード Kumano-Kodo-2024</p>"
-									},
-									"fe_group": "-1"
-								}
-							}
-						]
-					}
+					"colPos": 1
+				},
+				{
+					"type": "kumano_callout",
+					"fields": {
+						"tx_themekumanokodo_variant": "infobox",
+						"header": {
+							"en": "Demo access",
+							"de": "Demo-Zugang",
+							"ja": "デモ用アカウント"
+						},
+						"bodytext": {
+							"en": "<p>Username pilgrim · password Kumano-Kodo-2024</p>",
+							"de": "<p>Benutzername pilgrim · Passwort Kumano-Kodo-2024</p>",
+							"ja": "<p>ユーザー名 pilgrim・パスワード Kumano-Kodo-2024</p>"
+						},
+						"fe_group": "-1"
+					},
+					"colPos": 2
 				}
 			],
 			"noIndex": true
@@ -5988,7 +5779,7 @@
 			"key": "papers",
 			"parent": "home",
 			"slug": "/travel-papers",
-			"layout": "Default",
+			"layout": "Sidebar",
 			"navHide": true,
 			"title": {
 				"en": "Travel papers",
@@ -5997,55 +5788,46 @@
 			},
 			"content": [
 				{
-					"type": "kumano_columns",
+					"type": "text",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
+						"bodytext": {
+							"en": "<p>Welcome back. Here are the papers from our walk: the stage map, how we got there, and what to pack for rain. The days below lead back to each stage.</p>",
+							"de": "<p>Willkommen zurück. Hier liegen die Unterlagen unserer Wanderung: die Etappenkarte, die Anreise und die Packliste für Regen. Die Tage darunter führen zurück zu jeder Etappe.</p>",
+							"ja": "<p>おかえりなさい。私たちの旅の資料はこちらです。区間地図、アクセス、雨の日の持ち物リスト。下の各日から、それぞれの行程に戻れます。</p>"
+						}
 					},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Welcome back. Here are the papers from our walk: the stage map, how we got there, and what to pack for rain. The days below lead back to each stage.</p>",
-										"de": "<p>Willkommen zurück. Hier liegen die Unterlagen unserer Wanderung: die Etappenkarte, die Anreise und die Packliste für Regen. Die Tage darunter führen zurück zu jeder Etappe.</p>",
-										"ja": "<p>おかえりなさい。私たちの旅の資料はこちらです。区間地図、アクセス、雨の日の持ち物リスト。下の各日から、それぞれの行程に戻れます。</p>"
-									}
-								}
-							},
-							{
-								"type": "kumano_list",
-								"fields": {
-									"tx_themekumanokodo_variant": "downloads"
-								},
-								"media": {
-									"en": [
-										"stage-map-takahara-chikatsuyu-en",
-										"getting-there-and-buses-en",
-										"packing-list-for-rain-en"
-									],
-									"de": [
-										"stage-map-takahara-chikatsuyu-de",
-										"getting-there-and-buses-de",
-										"packing-list-for-rain-de"
-									],
-									"ja": [
-										"stage-map-takahara-chikatsuyu-ja",
-										"getting-there-and-buses-ja",
-										"packing-list-for-rain-ja"
-									]
-								}
-							}
+					"colPos": 1
+				},
+				{
+					"type": "kumano_list",
+					"fields": {
+						"tx_themekumanokodo_variant": "downloads"
+					},
+					"media": {
+						"en": [
+							"stage-map-takahara-chikatsuyu-en",
+							"getting-there-and-buses-en",
+							"packing-list-for-rain-en"
 						],
-						"202": [
-							{
-								"type": "felogin_login",
-								"fields": {
-									"pi_flexform": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><T3FlexForms><data><sheet index=\"sDEF\"><language index=\"lDEF\"><field index=\"settings.pages\"><value index=\"vDEF\">page:walkers</value></field></language></sheet><sheet index=\"s_redirect\"><language index=\"lDEF\"><field index=\"settings.redirectMode\"><value index=\"vDEF\">logout</value></field><field index=\"settings.redirectPageLogout\"><value index=\"vDEF\">page:login</value></field></language></sheet></data></T3FlexForms>"
-								}
-							}
+						"de": [
+							"stage-map-takahara-chikatsuyu-de",
+							"getting-there-and-buses-de",
+							"packing-list-for-rain-de"
+						],
+						"ja": [
+							"stage-map-takahara-chikatsuyu-ja",
+							"getting-there-and-buses-ja",
+							"packing-list-for-rain-ja"
 						]
-					}
+					},
+					"colPos": 1
+				},
+				{
+					"type": "felogin_login",
+					"fields": {
+						"pi_flexform": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><T3FlexForms><data><sheet index=\"sDEF\"><language index=\"lDEF\"><field index=\"settings.pages\"><value index=\"vDEF\">page:walkers</value></field></language></sheet><sheet index=\"s_redirect\"><language index=\"lDEF\"><field index=\"settings.redirectMode\"><value index=\"vDEF\">logout</value></field><field index=\"settings.redirectPageLogout\"><value index=\"vDEF\">page:login</value></field></language></sheet></data></T3FlexForms>"
+					},
+					"colPos": 2
 				},
 				{
 					"type": "kumano_cards",
@@ -6155,56 +5937,49 @@
 			},
 			"content": [
 				{
-					"type": "kumano_section",
-					"fields": {},
-					"children": {
-						"201": [
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>This path is not on the map: the page may have moved, or the address has a typo. Search the journal above, or start again from here.</p>",
+							"de": "<p>Dieser Weg steht auf keiner Karte: Die Seite ist umgezogen, oder in der Adresse steckt ein Tippfehler. Durchsuchen Sie das Tagebuch oben, oder beginnen Sie hier neu.</p>",
+							"ja": "<p>この道は地図に載っていません。ページが移動したか、アドレスが間違っている可能性があります。上の検索を使うか、ここからもう一度始めてください。</p>"
+						}
+					}
+				},
+				{
+					"type": "kumano_list",
+					"fields": {
+						"tx_themekumanokodo_variant": "links-stacked",
+						"tx_themekumanokodo_join": 1
+					},
+					"items": {
+						"tx_themekumanokodo_entries": [
 							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>This path is not on the map: the page may have moved, or the address has a typo. Search the journal above, or start again from here.</p>",
-										"de": "<p>Dieser Weg steht auf keiner Karte: Die Seite ist umgezogen, oder in der Adresse steckt ein Tippfehler. Durchsuchen Sie das Tagebuch oben, oder beginnen Sie hier neu.</p>",
-										"ja": "<p>この道は地図に載っていません。ページが移動したか、アドレスが間違っている可能性があります。上の検索を使うか、ここからもう一度始めてください。</p>"
-									}
-								}
+								"title": {
+									"en": "Home",
+									"de": "Start",
+									"ja": "ホーム"
+								},
+								"link": "page:home"
 							},
 							{
-								"type": "kumano_list",
-								"fields": {
-									"tx_themekumanokodo_variant": "links-stacked"
+								"title": {
+									"en": "The route",
+									"de": "Die Route",
+									"ja": "ルート"
 								},
-								"items": {
-									"tx_themekumanokodo_entries": [
-										{
-											"title": {
-												"en": "Home",
-												"de": "Start",
-												"ja": "ホーム"
-											},
-											"link": "page:home"
-										},
-										{
-											"title": {
-												"en": "The route",
-												"de": "Die Route",
-												"ja": "ルート"
-											},
-											"link": "page:route"
-										},
-										{
-											"title": {
-												"en": "Practical",
-												"de": "Praktisches",
-												"ja": "実用情報"
-											},
-											"link": "page:practical"
-										}
-									],
-									"tx_themekumanokodo_links": []
-								}
+								"link": "page:route"
+							},
+							{
+								"title": {
+									"en": "Practical",
+									"de": "Praktisches",
+									"ja": "実用情報"
+								},
+								"link": "page:practical"
 							}
-						]
+						],
+						"tx_themekumanokodo_links": []
 					}
 				}
 			],
@@ -6228,7 +6003,7 @@
 			"key": "contact",
 			"parent": "home",
 			"slug": "/contact",
-			"layout": "Default",
+			"layout": "Sidebar",
 			"navHide": true,
 			"title": {
 				"en": "Contact",
@@ -6237,32 +6012,22 @@
 			},
 			"content": [
 				{
-					"type": "kumano_columns",
+					"type": "form_formframework",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
+						"pi_flexform": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><T3FlexForms><data><sheet index=\"sDEF\"><language index=\"lDEF\"><field index=\"settings.persistenceIdentifier\"><value index=\"vDEF\">EXT:theme_kumano_kodo_demo/Resources/Private/Forms/contact.form.yaml</value></field><field index=\"settings.overrideFinishers\"><value index=\"vDEF\">0</value></field></language></sheet></data></T3FlexForms>"
 					},
-					"children": {
-						"201": [
-							{
-								"type": "form_formframework",
-								"fields": {
-									"pi_flexform": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><T3FlexForms><data><sheet index=\"sDEF\"><language index=\"lDEF\"><field index=\"settings.persistenceIdentifier\"><value index=\"vDEF\">EXT:theme_kumano_kodo_demo/Resources/Private/Forms/contact.form.yaml</value></field><field index=\"settings.overrideFinishers\"><value index=\"vDEF\">0</value></field></language></sheet></data></T3FlexForms>"
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Usually answered within a week</p>",
-										"de": "<p>Antwort meist innerhalb einer Woche</p>",
-										"ja": "<p>通常一週間以内に返信します</p>"
-									}
-								}
-							}
-						]
-					}
+					"colPos": 1
+				},
+				{
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>Usually answered within a week</p>",
+							"de": "<p>Antwort meist innerhalb einer Woche</p>",
+							"ja": "<p>通常一週間以内に返信します</p>"
+						}
+					},
+					"colPos": 2
 				}
 			],
 			"description": {
@@ -6428,9 +6193,8 @@
 					}
 				},
 				{
-					"type": "kumano_columns",
+					"type": "header",
 					"fields": {
-						"tx_themekumanokodo_layout": "text-media",
 						"header": {
 							"en": "A path in use for a thousand years",
 							"de": "Ein Pfad, der seit tausend Jahren begangen wird",
@@ -6441,37 +6205,33 @@
 							"de": "Warum dieser Weg",
 							"ja": "この道を選ぶ理由"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Between Takijiri and Hongu the trail crosses passes barely higher than 700 metres, and still it feels remote. The forests are planted sugi cedars, set close together; when the mist settles between them you cannot see twenty metres ahead.</p><p>Along the way you pass the oji, small roadside shrines where pilgrims once stopped to pray. Most are a clearing, a stone and a wooden torii, easy to walk past if you are looking at your feet.</p>",
-										"de": "<p>Zwischen Takijiri und Hongu quert der Weg Pässe, die kaum höher als 700 Meter sind, und trotzdem wirkt er abgelegen. Die Wälder sind gepflanzte Sugi-Zedern, dicht an dicht; wenn sich Nebel zwischen sie legt, sieht man keine zwanzig Meter weit.</p><p>Unterwegs kommt man an den Oji vorbei, kleinen Schreinen am Weg, an denen Pilger früher beteten. Meist sind es eine Lichtung, ein Stein und ein hölzernes Torii, leicht zu übersehen, wenn man auf die Füße schaut.</p>",
-										"ja": "<p>滝尻から本宮まで、道は標高700メートルにも満たない峠を越えていくのに、どこか人里離れた感じがする。森は植林された杉が密に並び、霧が立ち込めると二十メートル先も見えない。</p><p>道中では王子を通り過ぎる。かつて参詣者が祈った道端の小さな社だ。たいていは空き地と石と木の鳥居だけで、足元ばかり見ていると見落としてしまう。</p>"
-									}
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "figure",
-									"bodytext": {
-										"en": "<p>Nakahechi, April 21, 11:47</p>",
-										"de": "<p>Nakahechi, 21. April, 11:47</p>",
-										"ja": "<p>中辺路, 4月21日, 11:47</p>"
-									}
-								},
-								"image": [
-									"forest-stream"
-								]
-							}
-						]
 					}
+				},
+				{
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>Between Takijiri and Hongu the trail crosses passes barely higher than 700 metres, and still it feels remote. The forests are planted sugi cedars, set close together; when the mist settles between them you cannot see twenty metres ahead.</p><p>Along the way you pass the oji, small roadside shrines where pilgrims once stopped to pray. Most are a clearing, a stone and a wooden torii, easy to walk past if you are looking at your feet.</p>",
+							"de": "<p>Zwischen Takijiri und Hongu quert der Weg Pässe, die kaum höher als 700 Meter sind, und trotzdem wirkt er abgelegen. Die Wälder sind gepflanzte Sugi-Zedern, dicht an dicht; wenn sich Nebel zwischen sie legt, sieht man keine zwanzig Meter weit.</p><p>Unterwegs kommt man an den Oji vorbei, kleinen Schreinen am Weg, an denen Pilger früher beteten. Meist sind es eine Lichtung, ein Stein und ein hölzernes Torii, leicht zu übersehen, wenn man auf die Füße schaut.</p>",
+							"ja": "<p>滝尻から本宮まで、道は標高700メートルにも満たない峠を越えていくのに、どこか人里離れた感じがする。森は植林された杉が密に並び、霧が立ち込めると二十メートル先も見えない。</p><p>道中では王子を通り過ぎる。かつて参詣者が祈った道端の小さな社だ。たいていは空き地と石と木の鳥居だけで、足元ばかり見ていると見落としてしまう。</p>"
+						},
+						"tx_themekumanokodo_join": 1
+					}
+				},
+				{
+					"type": "kumano_images",
+					"fields": {
+						"tx_themekumanokodo_variant": "figure",
+						"bodytext": {
+							"en": "<p>Nakahechi, April 21, 11:47</p>",
+							"de": "<p>Nakahechi, 21. April, 11:47</p>",
+							"ja": "<p>中辺路, 4月21日, 11:47</p>"
+						},
+						"tx_themekumanokodo_join": 1
+					},
+					"image": [
+						"forest-stream"
+					]
 				},
 				{
 					"type": "kumano_callout",
@@ -6513,180 +6273,172 @@
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "kumano_facts",
 					"fields": {
+						"tx_themekumanokodo_variant": "figures",
 						"space_before_class": "flush-top"
 					},
-					"children": {
-						"201": [
+					"items": {
+						"tx_themekumanokodo_facts": [
 							{
-								"type": "kumano_facts",
-								"fields": {
-									"tx_themekumanokodo_variant": "figures"
+								"value": {
+									"en": "68",
+									"de": "68",
+									"ja": "68"
 								},
-								"items": {
-									"tx_themekumanokodo_facts": [
-										{
-											"value": {
-												"en": "68",
-												"de": "68",
-												"ja": "68"
-											},
-											"label": {
-												"en": "kilometres on foot",
-												"de": "Kilometer zu Fuß",
-												"ja": "歩いたキロ数"
-											}
-										},
-										{
-											"value": {
-												"en": "4",
-												"de": "4",
-												"ja": "4"
-											},
-											"label": {
-												"en": "days, Takijiri to Nachi",
-												"de": "Tage, Takijiri bis Nachi",
-												"ja": "日間、滝尻から那智まで"
-											}
-										},
-										{
-											"value": {
-												"en": "27",
-												"de": "27",
-												"ja": "27"
-											},
-											"label": {
-												"en": "photos",
-												"de": "Fotos",
-												"ja": "枚の写真"
-											}
-										},
-										{
-											"value": {
-												"en": "1",
-												"de": "1",
-												"ja": "1"
-											},
-											"label": {
-												"en": "land crab on the path",
-												"de": "Landkrabbe auf dem Weg",
-												"ja": "道で出会ったカニ"
-											}
-										}
-									]
+								"label": {
+									"en": "kilometres on foot",
+									"de": "Kilometer zu Fuß",
+									"ja": "歩いたキロ数"
 								}
 							},
 							{
-								"type": "kumano_list",
-								"fields": {
-									"tx_themekumanokodo_variant": "days",
-									"header": {
-										"en": "How the four days went",
-										"de": "Wie die vier Tage verliefen",
-										"ja": "四日間の記録"
-									},
-									"tx_themekumanokodo_aside": {
-										"en": "Times from the photos, not from a plan.",
-										"de": "Uhrzeiten aus den Fotos, nicht aus einem Plan.",
-										"ja": "時刻は計画ではなく、写真から。"
-									}
+								"value": {
+									"en": "4",
+									"de": "4",
+									"ja": "4"
 								},
-								"items": {
-									"tx_themekumanokodo_entries": [
-										{
-											"label": {
-												"en": "Day 1 · 20 April",
-												"de": "Tag 1 · 20. April",
-												"ja": "1日目 · 4月20日"
-											},
-											"title": {
-												"en": "Takijiri → Takahara",
-												"de": "Takijiri → Takahara",
-												"ja": "滝尻 → 高原"
-											},
-											"text": {
-												"en": "On the trail at a quarter to four. 3.7 km, almost all of it uphill, to a village that sits above the valley.",
-												"de": "Um Viertel vor vier auf dem Weg. 3,7 km, fast alles bergauf, zu einem Dorf über dem Tal.",
-												"ja": "15時45分に歩き始めた。3.7 km、ほとんど登りで、谷を見下ろす集落へ。"
-											},
-											"meta": {
-												"en": "from 15:40",
-												"de": "ab 15:40",
-												"ja": "15:40から"
-											}
-										},
-										{
-											"label": {
-												"en": "Day 2 · 21 April",
-												"de": "Tag 2 · 21. April",
-												"ja": "2日目 · 4月21日"
-											},
-											"title": {
-												"en": "Takahara → Chikatsuyu",
-												"de": "Takahara → Chikatsuyu",
-												"ja": "高原 → 近露"
-											},
-											"text": {
-												"en": "Clouds lying in the valley at seven. Stone paving, a stream, a land crab at noon, the lantern gate of Chikatsuyu at 17:28.",
-												"de": "Um sieben Wolken im Tal. Steinpflaster, ein Bach, mittags eine Landkrabbe, um 17:28 das Laternentor von Chikatsuyu.",
-												"ja": "朝7時、谷に雲。石畳、沢、昼にカニ、17時28分に近露の提灯の門。"
-											},
-											"meta": {
-												"en": "07:02–17:28",
-												"de": "07:02–17:28",
-												"ja": "07:02–17:28"
-											}
-										},
-										{
-											"label": {
-												"en": "Day 3 · 22 April",
-												"de": "Tag 3 · 22. April",
-												"ja": "3日目 · 4月22日"
-											},
-											"title": {
-												"en": "Chikatsuyu → Hongu → Yunomine",
-												"de": "Chikatsuyu → Hongu → Yunomine",
-												"ja": "近露 → 本宮 → 湯の峰"
-											},
-											"text": {
-												"en": "The longest day, about 25 kilometres through the cedars to Hongu, and on to Yunomine. At four an outdoor bath.",
-												"de": "Der längste Tag, rund 25 Kilometer durch die Zedern nach Hongu und weiter nach Yunomine. Um vier ein Außenbad.",
-												"ja": "いちばん長い日。杉林を約25キロ歩いて本宮へ、さらに湯の峰へ。4時に露天風呂。"
-											},
-											"meta": {
-												"en": "07:18–16:05",
-												"de": "07:18–16:05",
-												"ja": "07:18–16:05"
-											}
-										},
-										{
-											"label": {
-												"en": "Day 4 · 23 April",
-												"de": "Tag 4 · 23. April",
-												"ja": "4日目 · 4月23日"
-											},
-											"title": {
-												"en": "Yunomine → Nachi",
-												"de": "Yunomine → Nachi",
-												"ja": "湯の峰 → 那智"
-											},
-											"text": {
-												"en": "Over the Kogumotori-goe and the Ogumotori-goe to Nachi and the pagoda in front of the falls. In Katsuura a ferry to the ryokan.",
-												"de": "Über den Kogumotori-goe und den Ogumotori-goe nach Nachi zur Pagode vor dem Wasserfall. In Katsuura eine Fähre zum Ryokan.",
-												"ja": "小雲取越と大雲取越を越えて那智へ、滝の前の三重塔。勝浦から船で旅館へ。"
-											},
-											"meta": {
-												"en": "10:55–15:48",
-												"de": "10:55–15:48",
-												"ja": "10:55–15:48"
-											}
-										}
-									],
-									"tx_themekumanokodo_links": []
+								"label": {
+									"en": "days, Takijiri to Nachi",
+									"de": "Tage, Takijiri bis Nachi",
+									"ja": "日間、滝尻から那智まで"
+								}
+							},
+							{
+								"value": {
+									"en": "27",
+									"de": "27",
+									"ja": "27"
+								},
+								"label": {
+									"en": "photos",
+									"de": "Fotos",
+									"ja": "枚の写真"
+								}
+							},
+							{
+								"value": {
+									"en": "1",
+									"de": "1",
+									"ja": "1"
+								},
+								"label": {
+									"en": "land crab on the path",
+									"de": "Landkrabbe auf dem Weg",
+									"ja": "道で出会ったカニ"
 								}
 							}
 						]
+					}
+				},
+				{
+					"type": "kumano_list",
+					"fields": {
+						"tx_themekumanokodo_variant": "days",
+						"header": {
+							"en": "How the four days went",
+							"de": "Wie die vier Tage verliefen",
+							"ja": "四日間の記録"
+						},
+						"tx_themekumanokodo_aside": {
+							"en": "Times from the photos, not from a plan.",
+							"de": "Uhrzeiten aus den Fotos, nicht aus einem Plan.",
+							"ja": "時刻は計画ではなく、写真から。"
+						},
+						"tx_themekumanokodo_join": 1
+					},
+					"items": {
+						"tx_themekumanokodo_entries": [
+							{
+								"label": {
+									"en": "Day 1 · 20 April",
+									"de": "Tag 1 · 20. April",
+									"ja": "1日目 · 4月20日"
+								},
+								"title": {
+									"en": "Takijiri → Takahara",
+									"de": "Takijiri → Takahara",
+									"ja": "滝尻 → 高原"
+								},
+								"text": {
+									"en": "On the trail at a quarter to four. 3.7 km, almost all of it uphill, to a village that sits above the valley.",
+									"de": "Um Viertel vor vier auf dem Weg. 3,7 km, fast alles bergauf, zu einem Dorf über dem Tal.",
+									"ja": "15時45分に歩き始めた。3.7 km、ほとんど登りで、谷を見下ろす集落へ。"
+								},
+								"meta": {
+									"en": "from 15:40",
+									"de": "ab 15:40",
+									"ja": "15:40から"
+								}
+							},
+							{
+								"label": {
+									"en": "Day 2 · 21 April",
+									"de": "Tag 2 · 21. April",
+									"ja": "2日目 · 4月21日"
+								},
+								"title": {
+									"en": "Takahara → Chikatsuyu",
+									"de": "Takahara → Chikatsuyu",
+									"ja": "高原 → 近露"
+								},
+								"text": {
+									"en": "Clouds lying in the valley at seven. Stone paving, a stream, a land crab at noon, the lantern gate of Chikatsuyu at 17:28.",
+									"de": "Um sieben Wolken im Tal. Steinpflaster, ein Bach, mittags eine Landkrabbe, um 17:28 das Laternentor von Chikatsuyu.",
+									"ja": "朝7時、谷に雲。石畳、沢、昼にカニ、17時28分に近露の提灯の門。"
+								},
+								"meta": {
+									"en": "07:02–17:28",
+									"de": "07:02–17:28",
+									"ja": "07:02–17:28"
+								}
+							},
+							{
+								"label": {
+									"en": "Day 3 · 22 April",
+									"de": "Tag 3 · 22. April",
+									"ja": "3日目 · 4月22日"
+								},
+								"title": {
+									"en": "Chikatsuyu → Hongu → Yunomine",
+									"de": "Chikatsuyu → Hongu → Yunomine",
+									"ja": "近露 → 本宮 → 湯の峰"
+								},
+								"text": {
+									"en": "The longest day, about 25 kilometres through the cedars to Hongu, and on to Yunomine. At four an outdoor bath.",
+									"de": "Der längste Tag, rund 25 Kilometer durch die Zedern nach Hongu und weiter nach Yunomine. Um vier ein Außenbad.",
+									"ja": "いちばん長い日。杉林を約25キロ歩いて本宮へ、さらに湯の峰へ。4時に露天風呂。"
+								},
+								"meta": {
+									"en": "07:18–16:05",
+									"de": "07:18–16:05",
+									"ja": "07:18–16:05"
+								}
+							},
+							{
+								"label": {
+									"en": "Day 4 · 23 April",
+									"de": "Tag 4 · 23. April",
+									"ja": "4日目 · 4月23日"
+								},
+								"title": {
+									"en": "Yunomine → Nachi",
+									"de": "Yunomine → Nachi",
+									"ja": "湯の峰 → 那智"
+								},
+								"text": {
+									"en": "Over the Kogumotori-goe and the Ogumotori-goe to Nachi and the pagoda in front of the falls. In Katsuura a ferry to the ryokan.",
+									"de": "Über den Kogumotori-goe und den Ogumotori-goe nach Nachi zur Pagode vor dem Wasserfall. In Katsuura eine Fähre zum Ryokan.",
+									"ja": "小雲取越と大雲取越を越えて那智へ、滝の前の三重塔。勝浦から船で旅館へ。"
+								},
+								"meta": {
+									"en": "10:55–15:48",
+									"de": "10:55–15:48",
+									"ja": "10:55–15:48"
+								}
+							}
+						],
+						"tx_themekumanokodo_links": []
 					}
 				},
 				{
@@ -6994,7 +6746,7 @@
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "header",
 					"fields": {
 						"space_before_class": "flush-top",
 						"header": {
@@ -7007,125 +6759,77 @@
 							"de": "Am Weg",
 							"ja": "道中"
 						}
+					}
+				},
+				{
+					"type": "kumano_cards",
+					"fields": {
+						"tx_themekumanokodo_variant": "place",
+						"tx_themekumanokodo_columns": "3",
+						"tx_themekumanokodo_join": 1
 					},
-					"children": {
-						"201": [
+					"items": {
+						"tx_themekumanokodo_entries": [
 							{
-								"type": "kumano_columns",
-								"fields": {
-									"tx_themekumanokodo_layout": "wide-narrow"
+								"image": "nachi-pagoda",
+								"title": {
+									"en": "Seiganto-ji and Nachi falls",
+									"de": "Seiganto-ji und Nachi-Fall",
+									"ja": "青岸渡寺と那智の滝"
 								},
-								"children": {
-									"201": [
-										{
-											"type": "kumano_cards",
-											"fields": {
-												"tx_themekumanokodo_variant": "place",
-												"tx_themekumanokodo_columns": "2"
-											},
-											"items": {
-												"tx_themekumanokodo_entries": [
-													{
-														"image": "nachi-pagoda",
-														"title": {
-															"en": "Seiganto-ji and Nachi falls",
-															"de": "Seiganto-ji und Nachi-Fall",
-															"ja": "青岸渡寺と那智の滝"
-														},
-														"text": {
-															"en": "The three-storey pagoda in front of the falls, the end of the walk. It rained, and the falls disappeared in the mist every few minutes.",
-															"de": "Die dreistöckige Pagode vor dem Wasserfall, das Ende der Wanderung. Es regnete, und der Fall verschwand alle paar Minuten im Nebel.",
-															"ja": "滝の前に立つ三重塔、この旅の終点。雨が降り、滝は数分ごとに霧に消えた。"
-														},
-														"emphasis": "featured"
-													}
-												]
-											}
-										}
-									],
-									"202": [
-										{
-											"type": "kumano_cards",
-											"fields": {
-												"tx_themekumanokodo_variant": "place",
-												"tx_themekumanokodo_columns": "2"
-											},
-											"items": {
-												"tx_themekumanokodo_entries": [
-													{
-														"image": "yunomine-street",
-														"title": {
-															"en": "Yunomine Onsen",
-															"de": "Yunomine Onsen",
-															"ja": "湯の峰温泉"
-														},
-														"text": {
-															"en": "A narrow valley with the bath houses along the stream. Carp streamers hung across it for Children’s Day.",
-															"de": "Ein enges Tal, die Badehäuser am Bach entlang. Zum Kindertag hingen Karpfenfahnen quer darüber.",
-															"ja": "狭い谷の沢沿いに湯屋が並ぶ。こどもの日を前に、鯉のぼりが川をまたいで泳いでいた。"
-														},
-														"emphasis": "default"
-													}
-												]
-											}
-										}
-									]
-								}
+								"text": {
+									"en": "The three-storey pagoda in front of the falls, the end of the walk. It rained, and the falls disappeared in the mist every few minutes.",
+									"de": "Die dreistöckige Pagode vor dem Wasserfall, das Ende der Wanderung. Es regnete, und der Fall verschwand alle paar Minuten im Nebel.",
+									"ja": "滝の前に立つ三重塔、この旅の終点。雨が降り、滝は数分ごとに霧に消えた。"
+								},
+								"emphasis": "featured"
 							},
 							{
-								"type": "kumano_columns",
-								"fields": {
-									"tx_themekumanokodo_layout": "narrow-wide"
+								"image": "yunomine-street",
+								"title": {
+									"en": "Yunomine Onsen",
+									"de": "Yunomine Onsen",
+									"ja": "湯の峰温泉"
 								},
-								"children": {
-									"201": [
-										{
-											"type": "kumano_cards",
-											"fields": {
-												"tx_themekumanokodo_variant": "place",
-												"tx_themekumanokodo_columns": "2"
-											},
-											"items": {
-												"tx_themekumanokodo_entries": [
-													{
-														"image": "chikatsuyu-gate",
-														"title": {
-															"en": "Chikatsuyu",
-															"de": "Chikatsuyu",
-															"ja": "近露"
-														},
-														"text": {
-															"en": "The lantern gate at the edge of the village, with the three-legged crow on the middle lantern. The end of day two.",
-															"de": "Das Laternentor am Ortsrand, auf der mittleren Laterne die dreibeinige Krähe. Das Ende von Tag zwei.",
-															"ja": "集落の入口にある提灯の門。真ん中の提灯には三本足の烏。二日目の終わり。"
-														},
-														"emphasis": "ruled"
-													}
-												]
-											}
-										}
-									],
-									"202": [
-										{
-											"type": "kumano_images",
-											"fields": {
-												"tx_themekumanokodo_variant": "figure",
-												"bodytext": {
-													"en": "<p>Nakahechi, April 21, 12:03 · Nakahechi, April 22, 08:26</p>",
-													"de": "<p>Nakahechi, 21. April, 12:03 · Nakahechi, 22. April, 08:26</p>",
-													"ja": "<p>中辺路, 4月21日, 12:03 · 中辺路, 4月22日, 08:26</p>"
-												}
-											},
-											"image": [
-												"land-crab",
-												"cedar-canopy"
-											]
-										}
-									]
-								}
+								"text": {
+									"en": "A narrow valley with the bath houses along the stream. Carp streamers hung across it for Children’s Day.",
+									"de": "Ein enges Tal, die Badehäuser am Bach entlang. Zum Kindertag hingen Karpfenfahnen quer darüber.",
+									"ja": "狭い谷の沢沿いに湯屋が並ぶ。こどもの日を前に、鯉のぼりが川をまたいで泳いでいた。"
+								},
+								"emphasis": "default"
+							},
+							{
+								"image": "chikatsuyu-gate",
+								"title": {
+									"en": "Chikatsuyu",
+									"de": "Chikatsuyu",
+									"ja": "近露"
+								},
+								"text": {
+									"en": "The lantern gate at the edge of the village, with the three-legged crow on the middle lantern. The end of day two.",
+									"de": "Das Laternentor am Ortsrand, auf der mittleren Laterne die dreibeinige Krähe. Das Ende von Tag zwei.",
+									"ja": "集落の入口にある提灯の門。真ん中の提灯には三本足の烏。二日目の終わり。"
+								},
+								"emphasis": "ruled"
 							}
 						]
 					}
+				},
+				{
+					"type": "kumano_images",
+					"fields": {
+						"tx_themekumanokodo_variant": "figure",
+						"bodytext": {
+							"en": "<p>Nakahechi, April 21, 12:03 · Nakahechi, April 22, 08:26</p>",
+							"de": "<p>Nakahechi, 21. April, 12:03 · Nakahechi, 22. April, 08:26</p>",
+							"ja": "<p>中辺路, 4月21日, 12:03 · 中辺路, 4月22日, 08:26</p>"
+						},
+						"tx_themekumanokodo_join": 1
+					},
+					"image": [
+						"land-crab",
+						"cedar-canopy"
+					]
 				},
 				{
 					"type": "kumano_questions",
@@ -7271,108 +6975,97 @@
 					}
 				},
 				{
-					"type": "kumano_columns",
+					"type": "kumano_list",
 					"fields": {
-						"tx_themekumanokodo_layout": "even"
+						"tx_themekumanokodo_variant": "media",
+						"header": {
+							"en": "Ways to walk it",
+							"de": "Wege, ihn zu gehen",
+							"ja": "歩き方"
+						}
 					},
-					"children": {
-						"201": [
+					"items": {
+						"tx_themekumanokodo_entries": [
 							{
-								"type": "kumano_list",
-								"fields": {
-									"tx_themekumanokodo_variant": "media",
-									"header": {
-										"en": "Ways to walk it",
-										"de": "Wege, ihn zu gehen",
-										"ja": "歩き方"
-									}
+								"image": "stone-path-walkers",
+								"title": {
+									"en": "Nakahechi",
+									"de": "Nakahechi",
+									"ja": "中辺路"
 								},
-								"items": {
-									"tx_themekumanokodo_entries": [
-										{
-											"image": "stone-path-walkers",
-											"title": {
-												"en": "Nakahechi",
-												"de": "Nakahechi",
-												"ja": "中辺路"
-											},
-											"meta": {
-												"en": "Four days on foot · this journal",
-												"de": "Vier Tage zu Fuß · dieses Tagebuch",
-												"ja": "徒歩四日間 · この日記"
-											},
-											"link": "page:route"
-										},
-										{
-											"image": "walker-in-mist",
-											"title": {
-												"en": "Day 3",
-												"de": "Tag 3",
-												"ja": "3日目"
-											},
-											"meta": {
-												"en": "Chikatsuyu → Hongu · the longest day",
-												"de": "Chikatsuyu → Hongu · der längste Tag",
-												"ja": "近露 → 本宮 · いちばん長い日"
-											},
-											"link": "page:day-3"
-										},
-										{
-											"image": "cedar-canopy",
-											"title": {
-												"en": "Kohechi",
-												"de": "Kohechi",
-												"ja": "小辺路"
-											},
-											"meta": {
-												"en": "Koyasan → Hongu · next time",
-												"de": "Koyasan → Hongu · beim nächsten Mal",
-												"ja": "高野山 → 本宮 · 次の機会に"
-											},
-											"link": "page:kohechi"
-										}
-									],
-									"tx_themekumanokodo_links": [
-										{
-											"title": {
-												"en": "All days and places",
-												"de": "Alle Tage und Orte",
-												"ja": "すべての日程と見どころ"
-											},
-											"link": "page:days"
-										}
-									]
-								}
+								"meta": {
+									"en": "Four days on foot · this journal",
+									"de": "Vier Tage zu Fuß · dieses Tagebuch",
+									"ja": "徒歩四日間 · この日記"
+								},
+								"link": "page:route"
+							},
+							{
+								"image": "walker-in-mist",
+								"title": {
+									"en": "Day 3",
+									"de": "Tag 3",
+									"ja": "3日目"
+								},
+								"meta": {
+									"en": "Chikatsuyu → Hongu · the longest day",
+									"de": "Chikatsuyu → Hongu · der längste Tag",
+									"ja": "近露 → 本宮 · いちばん長い日"
+								},
+								"link": "page:day-3"
+							},
+							{
+								"image": "cedar-canopy",
+								"title": {
+									"en": "Kohechi",
+									"de": "Kohechi",
+									"ja": "小辺路"
+								},
+								"meta": {
+									"en": "Koyasan → Hongu · next time",
+									"de": "Koyasan → Hongu · beim nächsten Mal",
+									"ja": "高野山 → 本宮 · 次の機会に"
+								},
+								"link": "page:kohechi"
 							}
 						],
-						"202": [
+						"tx_themekumanokodo_links": [
 							{
-								"type": "kumano_cards",
-								"fields": {
-									"tx_themekumanokodo_variant": "person",
-									"tx_themekumanokodo_columns": "2"
+								"title": {
+									"en": "All days and places",
+									"de": "Alle Tage und Orte",
+									"ja": "すべての日程と見どころ"
 								},
-								"items": {
-									"tx_themekumanokodo_entries": [
-										{
-											"image": "ryokan-room",
-											"title": {
-												"en": "Ryokan in Katsuura",
-												"de": "Ryokan in Katsuura",
-												"ja": "勝浦の旅館"
-											},
-											"meta": {
-												"en": "The night after Nachi",
-												"de": "Die Nacht nach Nachi",
-												"ja": "那智のあとの夜"
-											},
-											"text": {
-												"en": "“Dinner is at six.”",
-												"de": "„Abendessen gibt es um sechs.“",
-												"ja": "「夕食は六時です。」"
-											}
-										}
-									]
+								"link": "page:days"
+							}
+						]
+					}
+				},
+				{
+					"type": "kumano_cards",
+					"fields": {
+						"tx_themekumanokodo_variant": "person",
+						"tx_themekumanokodo_columns": "2",
+						"tx_themekumanokodo_join": 1
+					},
+					"items": {
+						"tx_themekumanokodo_entries": [
+							{
+								"image": "ryokan-room",
+								"title": {
+									"en": "Ryokan in Katsuura",
+									"de": "Ryokan in Katsuura",
+									"ja": "勝浦の旅館"
+								},
+								"meta": {
+									"en": "The night after Nachi",
+									"de": "Die Nacht nach Nachi",
+									"ja": "那智のあとの夜"
+								},
+								"text": {
+									"en": "“Dinner is at six.”",
+									"de": "„Abendessen gibt es um sechs.“",
+									"ja": "「夕食は六時です。」"
 								}
 							}
 						]
@@ -7883,97 +7576,6 @@
 							},
 							{
 								"label": {
-									"en": "Columns",
-									"de": "Spalten",
-									"ja": "カラム"
-								},
-								"title": {
-									"en": "Even",
-									"de": "Gleich breit",
-									"ja": "均等"
-								},
-								"link": "#showcase-columns-even"
-							},
-							{
-								"label": {
-									"en": "Columns",
-									"de": "Spalten",
-									"ja": "カラム"
-								},
-								"title": {
-									"en": "Content and sidebar",
-									"de": "Inhalt und Seitenleiste",
-									"ja": "本文とサイドバー"
-								},
-								"link": "#showcase-columns-content-sidebar"
-							},
-							{
-								"label": {
-									"en": "Columns",
-									"de": "Spalten",
-									"ja": "カラム"
-								},
-								"title": {
-									"en": "Text and media",
-									"de": "Text und Medien",
-									"ja": "テキストとメディア"
-								},
-								"link": "#showcase-columns-text-media"
-							},
-							{
-								"label": {
-									"en": "Columns",
-									"de": "Spalten",
-									"ja": "カラム"
-								},
-								"title": {
-									"en": "Heading and content",
-									"de": "Überschrift und Inhalt",
-									"ja": "見出しと本文"
-								},
-								"link": "#showcase-columns-heading-content"
-							},
-							{
-								"label": {
-									"en": "Columns",
-									"de": "Spalten",
-									"ja": "カラム"
-								},
-								"title": {
-									"en": "Wide and narrow",
-									"de": "Breit und schmal",
-									"ja": "広いと狭い"
-								},
-								"link": "#showcase-columns-wide-narrow"
-							},
-							{
-								"label": {
-									"en": "Columns",
-									"de": "Spalten",
-									"ja": "カラム"
-								},
-								"title": {
-									"en": "Narrow and wide",
-									"de": "Schmal und breit",
-									"ja": "狭いと広い"
-								},
-								"link": "#showcase-columns-narrow-wide"
-							},
-							{
-								"label": {
-									"en": "Columns",
-									"de": "Spalten",
-									"ja": "カラム"
-								},
-								"title": {
-									"en": "Colour column",
-									"de": "Farbspalte",
-									"ja": "カラーカラム"
-								},
-								"link": "#showcase-columns-colour"
-							},
-							{
-								"label": {
 									"en": "Section",
 									"de": "Abschnitt",
 									"ja": "セクション"
@@ -8395,7 +7997,7 @@
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-image-left",
 						"subheader": {
@@ -8408,45 +8010,42 @@
 							"de": "Bild links",
 							"ja": "画像が左"
 						}
+					}
+				},
+				{
+					"type": "kumano_text_image",
+					"fields": {
+						"header": {
+							"en": "Yunomine Onsen",
+							"de": "Yunomine Onsen",
+							"ja": "湯の峰温泉"
+						},
+						"bodytext": {
+							"en": "<p>A narrow valley with the bath houses along the stream. Carp streamers hung across it for Children’s Day.</p>",
+							"de": "<p>Ein enges Tal, die Badehäuser am Bach entlang. Zum Kindertag hingen Karpfenfahnen quer darüber.</p>",
+							"ja": "<p>狭い谷の沢沿いに湯屋が並ぶ。こどもの日を前に、鯉のぼりが川をまたいで泳いでいた。</p>"
+						},
+						"imageorient": 26,
+						"tx_themekumanokodo_join": 1
 					},
-					"children": {
-						"201": [
+					"image": [
+						"yunomine-street"
+					],
+					"items": {
+						"tx_themekumanokodo_links": [
 							{
-								"type": "kumano_text_image",
-								"fields": {
-									"header": {
-										"en": "Yunomine Onsen",
-										"de": "Yunomine Onsen",
-										"ja": "湯の峰温泉"
-									},
-									"bodytext": {
-										"en": "<p>A narrow valley with the bath houses along the stream. Carp streamers hung across it for Children’s Day.</p>",
-										"de": "<p>Ein enges Tal, die Badehäuser am Bach entlang. Zum Kindertag hingen Karpfenfahnen quer darüber.</p>",
-										"ja": "<p>狭い谷の沢沿いに湯屋が並ぶ。こどもの日を前に、鯉のぼりが川をまたいで泳いでいた。</p>"
-									},
-									"imageorient": 26
+								"title": {
+									"en": "Read more",
+									"de": "Weiterlesen",
+									"ja": "続きを読む"
 								},
-								"image": [
-									"yunomine-street"
-								],
-								"items": {
-									"tx_themekumanokodo_links": [
-										{
-											"title": {
-												"en": "Read more",
-												"de": "Weiterlesen",
-												"ja": "続きを読む"
-											},
-											"link": "page:place-yunomine"
-										}
-									]
-								}
+								"link": "page:place-yunomine"
 							}
 						]
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-image-right",
 						"subheader": {
@@ -8459,45 +8058,42 @@
 							"de": "Bild rechts",
 							"ja": "画像が右"
 						}
+					}
+				},
+				{
+					"type": "kumano_text_image",
+					"fields": {
+						"header": {
+							"en": "Chikatsuyu",
+							"de": "Chikatsuyu",
+							"ja": "近露"
+						},
+						"bodytext": {
+							"en": "<p>The lantern gate at the edge of the village, with the three-legged crow on the middle lantern. The end of day two.</p>",
+							"de": "<p>Das Laternentor am Ortsrand, auf der mittleren Laterne die dreibeinige Krähe. Das Ende von Tag zwei.</p>",
+							"ja": "<p>集落の入口にある提灯の門。真ん中の提灯には三本足の烏。二日目の終わり。</p>"
+						},
+						"imageorient": 25,
+						"tx_themekumanokodo_join": 1
 					},
-					"children": {
-						"201": [
+					"image": [
+						"chikatsuyu-gate"
+					],
+					"items": {
+						"tx_themekumanokodo_links": [
 							{
-								"type": "kumano_text_image",
-								"fields": {
-									"header": {
-										"en": "Chikatsuyu",
-										"de": "Chikatsuyu",
-										"ja": "近露"
-									},
-									"bodytext": {
-										"en": "<p>The lantern gate at the edge of the village, with the three-legged crow on the middle lantern. The end of day two.</p>",
-										"de": "<p>Das Laternentor am Ortsrand, auf der mittleren Laterne die dreibeinige Krähe. Das Ende von Tag zwei.</p>",
-										"ja": "<p>集落の入口にある提灯の門。真ん中の提灯には三本足の烏。二日目の終わり。</p>"
-									},
-									"imageorient": 25
+								"title": {
+									"en": "Read more",
+									"de": "Weiterlesen",
+									"ja": "続きを読む"
 								},
-								"image": [
-									"chikatsuyu-gate"
-								],
-								"items": {
-									"tx_themekumanokodo_links": [
-										{
-											"title": {
-												"en": "Read more",
-												"de": "Weiterlesen",
-												"ja": "続きを読む"
-											},
-											"link": "page:place-chikatsuyu"
-										}
-									]
-								}
+								"link": "page:place-chikatsuyu"
 							}
 						]
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-long-text",
 						"subheader": {
@@ -8510,33 +8106,30 @@
 							"de": "Langer Text",
 							"ja": "長いテキスト"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_text_image",
-								"fields": {
-									"header": {
-										"en": "A path in use for a thousand years",
-										"de": "Ein Pfad, der seit tausend Jahren begangen wird",
-										"ja": "千年歩かれてきた道"
-									},
-									"bodytext": {
-										"en": "<p>Between Takijiri and Hongu the trail crosses passes barely higher than 700 metres, and still it feels remote. The forests are planted sugi cedars, set close together; when the mist settles between them you cannot see twenty metres ahead. Along the way you pass the oji, small roadside shrines where pilgrims once stopped to pray. Most are a clearing, a stone and a wooden torii, easy to walk past if you are looking at your feet.</p>",
-										"de": "<p>Zwischen Takijiri und Hongu quert der Weg Pässe, die kaum höher als 700 Meter sind, und trotzdem wirkt er abgelegen. Die Wälder sind gepflanzte Sugi-Zedern, dicht an dicht; wenn sich Nebel zwischen sie legt, sieht man keine zwanzig Meter weit. Unterwegs kommt man an den Oji vorbei, kleinen Schreinen am Weg, an denen Pilger früher beteten. Meist sind es eine Lichtung, ein Stein und ein hölzernes Torii, leicht zu übersehen, wenn man auf die Füße schaut.</p>",
-										"ja": "<p>滝尻から本宮まで、道は標高700メートルにも満たない峠を越えていくのに、どこか人里離れた感じがする。森は植林された杉が密に並び、霧が立ち込めると二十メートル先も見えない。 道中では王子を通り過ぎる。かつて参詣者が祈った道端の小さな社だ。たいていは空き地と石と木の鳥居だけで、足元ばかり見ていると見落としてしまう。</p>"
-									},
-									"imageorient": 26
-								},
-								"image": [
-									"cedar-canopy"
-								]
-							}
-						]
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "kumano_text_image",
+					"fields": {
+						"header": {
+							"en": "A path in use for a thousand years",
+							"de": "Ein Pfad, der seit tausend Jahren begangen wird",
+							"ja": "千年歩かれてきた道"
+						},
+						"bodytext": {
+							"en": "<p>Between Takijiri and Hongu the trail crosses passes barely higher than 700 metres, and still it feels remote. The forests are planted sugi cedars, set close together; when the mist settles between them you cannot see twenty metres ahead. Along the way you pass the oji, small roadside shrines where pilgrims once stopped to pray. Most are a clearing, a stone and a wooden torii, easy to walk past if you are looking at your feet.</p>",
+							"de": "<p>Zwischen Takijiri und Hongu quert der Weg Pässe, die kaum höher als 700 Meter sind, und trotzdem wirkt er abgelegen. Die Wälder sind gepflanzte Sugi-Zedern, dicht an dicht; wenn sich Nebel zwischen sie legt, sieht man keine zwanzig Meter weit. Unterwegs kommt man an den Oji vorbei, kleinen Schreinen am Weg, an denen Pilger früher beteten. Meist sind es eine Lichtung, ein Stein und ein hölzernes Torii, leicht zu übersehen, wenn man auf die Füße schaut.</p>",
+							"ja": "<p>滝尻から本宮まで、道は標高700メートルにも満たない峠を越えていくのに、どこか人里離れた感じがする。森は植林された杉が密に並び、霧が立ち込めると二十メートル先も見えない。 道中では王子を通り過ぎる。かつて参詣者が祈った道端の小さな社だ。たいていは空き地と石と木の鳥居だけで、足元ばかり見ていると見落としてしまう。</p>"
+						},
+						"imageorient": 26,
+						"tx_themekumanokodo_join": 1
+					},
+					"image": [
+						"cedar-canopy"
+					]
+				},
+				{
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-video",
 						"subheader": {
@@ -8549,34 +8142,31 @@
 							"de": "Video an Stelle des Bildes",
 							"ja": "画像の代わりの動画"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_text_image",
-								"fields": {
-									"header": {
-										"en": "Takahara → Chikatsuyu",
-										"de": "Takahara → Chikatsuyu",
-										"ja": "高原 → 近露"
-									},
-									"bodytext": {
-										"en": "<p>Clouds lying in the valley at seven. Stone paving, a stream, a land crab at noon, the lantern gate of Chikatsuyu at 17:28.</p>",
-										"de": "<p>Um sieben Wolken im Tal. Steinpflaster, ein Bach, mittags eine Landkrabbe, um 17:28 das Laternentor von Chikatsuyu.</p>",
-										"ja": "<p>朝7時、谷に雲。石畳、沢、昼にカニ、17時28分に近露の提灯の門。</p>"
-									},
-									"imageorient": 26
-								},
-								"image": [
-									"video:trail",
-									"sea-of-clouds"
-								]
-							}
-						]
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "kumano_text_image",
+					"fields": {
+						"header": {
+							"en": "Takahara → Chikatsuyu",
+							"de": "Takahara → Chikatsuyu",
+							"ja": "高原 → 近露"
+						},
+						"bodytext": {
+							"en": "<p>Clouds lying in the valley at seven. Stone paving, a stream, a land crab at noon, the lantern gate of Chikatsuyu at 17:28.</p>",
+							"de": "<p>Um sieben Wolken im Tal. Steinpflaster, ein Bach, mittags eine Landkrabbe, um 17:28 das Laternentor von Chikatsuyu.</p>",
+							"ja": "<p>朝7時、谷に雲。石畳、沢、昼にカニ、17時28分に近露の提灯の門。</p>"
+						},
+						"imageorient": 26,
+						"tx_themekumanokodo_join": 1
+					},
+					"image": [
+						"video:trail",
+						"sea-of-clouds"
+					]
+				},
+				{
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-figure",
 						"subheader": {
@@ -8589,28 +8179,25 @@
 							"de": "Abbildung",
 							"ja": "図"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "figure",
-									"bodytext": {
-										"en": "<p>Nakahechi, April 21, 11:47</p>",
-										"de": "<p>Nakahechi, 21. April, 11:47</p>",
-										"ja": "<p>中辺路, 4月21日, 11:47</p>"
-									}
-								},
-								"image": [
-									"forest-stream"
-								]
-							}
-						]
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "kumano_images",
+					"fields": {
+						"tx_themekumanokodo_variant": "figure",
+						"bodytext": {
+							"en": "<p>Nakahechi, April 21, 11:47</p>",
+							"de": "<p>Nakahechi, 21. April, 11:47</p>",
+							"ja": "<p>中辺路, 4月21日, 11:47</p>"
+						},
+						"tx_themekumanokodo_join": 1
+					},
+					"image": [
+						"forest-stream"
+					]
+				},
+				{
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-figure-plain",
 						"subheader": {
@@ -8623,21 +8210,18 @@
 							"de": "Abbildung ohne Linie",
 							"ja": "線なしの図"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_images",
-								"fields": {
-									"tx_themekumanokodo_variant": "figure-plain"
-								},
-								"image": [
-									"misty-valley",
-									"root-path"
-								]
-							}
-						]
 					}
+				},
+				{
+					"type": "kumano_images",
+					"fields": {
+						"tx_themekumanokodo_variant": "figure-plain",
+						"tx_themekumanokodo_join": 1
+					},
+					"image": [
+						"misty-valley",
+						"root-path"
+					]
 				},
 				{
 					"type": "kumano_images",
@@ -8890,7 +8474,7 @@
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-place",
 						"subheader": {
@@ -8903,70 +8487,44 @@
 							"de": "Ort",
 							"ja": "場所"
 						}
+					}
+				},
+				{
+					"type": "kumano_cards",
+					"fields": {
+						"tx_themekumanokodo_variant": "place",
+						"tx_themekumanokodo_columns": "2",
+						"tx_themekumanokodo_join": 1
 					},
-					"children": {
-						"201": [
+					"items": {
+						"tx_themekumanokodo_entries": [
 							{
-								"type": "kumano_columns",
-								"fields": {
-									"tx_themekumanokodo_layout": "wide-narrow"
+								"image": "nachi-pagoda",
+								"title": {
+									"en": "Seiganto-ji and Nachi falls",
+									"de": "Seiganto-ji und Nachi-Fall",
+									"ja": "青岸渡寺と那智の滝"
 								},
-								"children": {
-									"201": [
-										{
-											"type": "kumano_cards",
-											"fields": {
-												"tx_themekumanokodo_variant": "place",
-												"tx_themekumanokodo_columns": "2"
-											},
-											"items": {
-												"tx_themekumanokodo_entries": [
-													{
-														"image": "nachi-pagoda",
-														"title": {
-															"en": "Seiganto-ji and Nachi falls",
-															"de": "Seiganto-ji und Nachi-Fall",
-															"ja": "青岸渡寺と那智の滝"
-														},
-														"text": {
-															"en": "The three-storey pagoda in front of the falls, the end of the walk. It rained, and the falls disappeared in the mist every few minutes.",
-															"de": "Die dreistöckige Pagode vor dem Wasserfall, das Ende der Wanderung. Es regnete, und der Fall verschwand alle paar Minuten im Nebel.",
-															"ja": "滝の前に立つ三重塔、この旅の終点。雨が降り、滝は数分ごとに霧に消えた。"
-														},
-														"emphasis": "featured"
-													}
-												]
-											}
-										}
-									],
-									"202": [
-										{
-											"type": "kumano_cards",
-											"fields": {
-												"tx_themekumanokodo_variant": "place",
-												"tx_themekumanokodo_columns": "2"
-											},
-											"items": {
-												"tx_themekumanokodo_entries": [
-													{
-														"image": "yunomine-street",
-														"title": {
-															"en": "Yunomine Onsen",
-															"de": "Yunomine Onsen",
-															"ja": "湯の峰温泉"
-														},
-														"text": {
-															"en": "A narrow valley with the bath houses along the stream. Carp streamers hung across it for Children’s Day.",
-															"de": "Ein enges Tal, die Badehäuser am Bach entlang. Zum Kindertag hingen Karpfenfahnen quer darüber.",
-															"ja": "狭い谷の沢沿いに湯屋が並ぶ。こどもの日を前に、鯉のぼりが川をまたいで泳いでいた。"
-														},
-														"emphasis": "default"
-													}
-												]
-											}
-										}
-									]
-								}
+								"text": {
+									"en": "The three-storey pagoda in front of the falls, the end of the walk. It rained, and the falls disappeared in the mist every few minutes.",
+									"de": "Die dreistöckige Pagode vor dem Wasserfall, das Ende der Wanderung. Es regnete, und der Fall verschwand alle paar Minuten im Nebel.",
+									"ja": "滝の前に立つ三重塔、この旅の終点。雨が降り、滝は数分ごとに霧に消えた。"
+								},
+								"emphasis": "featured"
+							},
+							{
+								"image": "yunomine-street",
+								"title": {
+									"en": "Yunomine Onsen",
+									"de": "Yunomine Onsen",
+									"ja": "湯の峰温泉"
+								},
+								"text": {
+									"en": "A narrow valley with the bath houses along the stream. Carp streamers hung across it for Children’s Day.",
+									"de": "Ein enges Tal, die Badehäuser am Bach entlang. Zum Kindertag hingen Karpfenfahnen quer darüber.",
+									"ja": "狭い谷の沢沿いに湯屋が並ぶ。こどもの日を前に、鯉のぼりが川をまたいで泳いでいた。"
+								},
+								"emphasis": "default"
 							}
 						]
 					}
@@ -9431,7 +8989,7 @@
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-media",
 						"subheader": {
@@ -9444,75 +9002,72 @@
 							"de": "Medien",
 							"ja": "メディア"
 						}
+					}
+				},
+				{
+					"type": "kumano_list",
+					"fields": {
+						"tx_themekumanokodo_variant": "media",
+						"header": {
+							"en": "Ways to walk it",
+							"de": "Wege, ihn zu gehen",
+							"ja": "歩き方"
+						},
+						"tx_themekumanokodo_join": 1
 					},
-					"children": {
-						"201": [
+					"items": {
+						"tx_themekumanokodo_entries": [
 							{
-								"type": "kumano_list",
-								"fields": {
-									"tx_themekumanokodo_variant": "media",
-									"header": {
-										"en": "Ways to walk it",
-										"de": "Wege, ihn zu gehen",
-										"ja": "歩き方"
-									}
+								"image": "stone-path-walkers",
+								"title": {
+									"en": "Nakahechi",
+									"de": "Nakahechi",
+									"ja": "中辺路"
 								},
-								"items": {
-									"tx_themekumanokodo_entries": [
-										{
-											"image": "stone-path-walkers",
-											"title": {
-												"en": "Nakahechi",
-												"de": "Nakahechi",
-												"ja": "中辺路"
-											},
-											"meta": {
-												"en": "Four days on foot · this journal",
-												"de": "Vier Tage zu Fuß · dieses Tagebuch",
-												"ja": "徒歩四日間 · この日記"
-											},
-											"link": "page:route"
-										},
-										{
-											"image": "walker-in-mist",
-											"title": {
-												"en": "Day 3",
-												"de": "Tag 3",
-												"ja": "3日目"
-											},
-											"meta": {
-												"en": "Chikatsuyu → Hongu · the longest day",
-												"de": "Chikatsuyu → Hongu · der längste Tag",
-												"ja": "近露 → 本宮 · いちばん長い日"
-											},
-											"link": "page:day-3"
-										},
-										{
-											"image": "cedar-canopy",
-											"title": {
-												"en": "Kohechi",
-												"de": "Kohechi",
-												"ja": "小辺路"
-											},
-											"meta": {
-												"en": "Koyasan → Hongu · next time",
-												"de": "Koyasan → Hongu · beim nächsten Mal",
-												"ja": "高野山 → 本宮 · 次の機会に"
-											},
-											"link": "page:kohechi"
-										}
-									],
-									"tx_themekumanokodo_links": [
-										{
-											"title": {
-												"en": "All days and places",
-												"de": "Alle Tage und Orte",
-												"ja": "すべての日程と見どころ"
-											},
-											"link": "page:days"
-										}
-									]
-								}
+								"meta": {
+									"en": "Four days on foot · this journal",
+									"de": "Vier Tage zu Fuß · dieses Tagebuch",
+									"ja": "徒歩四日間 · この日記"
+								},
+								"link": "page:route"
+							},
+							{
+								"image": "walker-in-mist",
+								"title": {
+									"en": "Day 3",
+									"de": "Tag 3",
+									"ja": "3日目"
+								},
+								"meta": {
+									"en": "Chikatsuyu → Hongu · the longest day",
+									"de": "Chikatsuyu → Hongu · der längste Tag",
+									"ja": "近露 → 本宮 · いちばん長い日"
+								},
+								"link": "page:day-3"
+							},
+							{
+								"image": "cedar-canopy",
+								"title": {
+									"en": "Kohechi",
+									"de": "Kohechi",
+									"ja": "小辺路"
+								},
+								"meta": {
+									"en": "Koyasan → Hongu · next time",
+									"de": "Koyasan → Hongu · beim nächsten Mal",
+									"ja": "高野山 → 本宮 · 次の機会に"
+								},
+								"link": "page:kohechi"
+							}
+						],
+						"tx_themekumanokodo_links": [
+							{
+								"title": {
+									"en": "All days and places",
+									"de": "Alle Tage und Orte",
+									"ja": "すべての日程と見どころ"
+								},
+								"link": "page:days"
 							}
 						]
 					}
@@ -9770,7 +9325,7 @@
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-subnav",
 						"subheader": {
@@ -9783,58 +9338,55 @@
 							"de": "Unternavigation",
 							"ja": "サブナビゲーション"
 						}
+					}
+				},
+				{
+					"type": "kumano_list",
+					"fields": {
+						"tx_themekumanokodo_variant": "subnav",
+						"header": {
+							"en": "Practical",
+							"de": "Praktisches",
+							"ja": "実用情報"
+						},
+						"tx_themekumanokodo_join": 1
 					},
-					"children": {
-						"201": [
+					"items": {
+						"tx_themekumanokodo_entries": [
 							{
-								"type": "kumano_list",
-								"fields": {
-									"tx_themekumanokodo_variant": "subnav",
-									"header": {
-										"en": "Practical",
-										"de": "Praktisches",
-										"ja": "実用情報"
-									}
+								"title": {
+									"en": "Getting there and buses",
+									"de": "Anreise und Busse",
+									"ja": "アクセスとバス"
 								},
-								"items": {
-									"tx_themekumanokodo_entries": [
-										{
-											"title": {
-												"en": "Getting there and buses",
-												"de": "Anreise und Busse",
-												"ja": "アクセスとバス"
-											},
-											"link": "page:practical-getting-there"
-										},
-										{
-											"title": {
-												"en": "Accommodation",
-												"de": "Unterkunft",
-												"ja": "宿泊"
-											},
-											"link": "page:practical-accommodation"
-										},
-										{
-											"title": {
-												"en": "Trail markers and safety",
-												"de": "Wegmarken und Sicherheit",
-												"ja": "道標と安全"
-											},
-											"link": "page:practical-trail-markers"
-										},
-										{
-											"title": {
-												"en": "Maps and timetables",
-												"de": "Karten und Fahrpläne",
-												"ja": "地図と時刻表"
-											},
-											"link": "page:practical-maps"
-										}
-									],
-									"tx_themekumanokodo_links": []
-								}
+								"link": "page:practical-getting-there"
+							},
+							{
+								"title": {
+									"en": "Accommodation",
+									"de": "Unterkunft",
+									"ja": "宿泊"
+								},
+								"link": "page:practical-accommodation"
+							},
+							{
+								"title": {
+									"en": "Trail markers and safety",
+									"de": "Wegmarken und Sicherheit",
+									"ja": "道標と安全"
+								},
+								"link": "page:practical-trail-markers"
+							},
+							{
+								"title": {
+									"en": "Maps and timetables",
+									"de": "Karten und Fahrpläne",
+									"ja": "地図と時刻表"
+								},
+								"link": "page:practical-maps"
 							}
-						]
+						],
+						"tx_themekumanokodo_links": []
 					}
 				},
 				{
@@ -10001,7 +9553,7 @@
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-pairs",
 						"subheader": {
@@ -10014,72 +9566,69 @@
 							"de": "Paare",
 							"ja": "項目と値"
 						}
+					}
+				},
+				{
+					"type": "kumano_facts",
+					"fields": {
+						"tx_themekumanokodo_variant": "pairs",
+						"tx_themekumanokodo_join": 1
 					},
-					"children": {
-						"201": [
+					"items": {
+						"tx_themekumanokodo_facts": [
 							{
-								"type": "kumano_facts",
-								"fields": {
-									"tx_themekumanokodo_variant": "pairs"
+								"label": {
+									"en": "Day 1 · 20 April",
+									"de": "Tag 1 · 20. April",
+									"ja": "1日目 · 4月20日"
 								},
-								"items": {
-									"tx_themekumanokodo_facts": [
-										{
-											"label": {
-												"en": "Day 1 · 20 April",
-												"de": "Tag 1 · 20. April",
-												"ja": "1日目 · 4月20日"
-											},
-											"value": {
-												"en": "Takijiri → Takahara",
-												"de": "Takijiri → Takahara",
-												"ja": "滝尻 → 高原"
-											}
-										},
-										{
-											"label": {
-												"en": "Day 2 · 21 April",
-												"de": "Tag 2 · 21. April",
-												"ja": "2日目 · 4月21日"
-											},
-											"value": {
-												"en": "Takahara → Chikatsuyu",
-												"de": "Takahara → Chikatsuyu",
-												"ja": "高原 → 近露"
-											}
-										},
-										{
-											"label": {
-												"en": "Day 3 · 22 April",
-												"de": "Tag 3 · 22. April",
-												"ja": "3日目 · 4月22日"
-											},
-											"value": {
-												"en": "Chikatsuyu → Hongu → Yunomine",
-												"de": "Chikatsuyu → Hongu → Yunomine",
-												"ja": "近露 → 本宮 → 湯の峰"
-											}
-										},
-										{
-											"label": {
-												"en": "Day 4 · 23 April",
-												"de": "Tag 4 · 23. April",
-												"ja": "4日目 · 4月23日"
-											},
-											"value": {
-												"en": "Yunomine → Nachi",
-												"de": "Yunomine → Nachi",
-												"ja": "湯の峰 → 那智"
-											}
-										}
-									]
+								"value": {
+									"en": "Takijiri → Takahara",
+									"de": "Takijiri → Takahara",
+									"ja": "滝尻 → 高原"
+								}
+							},
+							{
+								"label": {
+									"en": "Day 2 · 21 April",
+									"de": "Tag 2 · 21. April",
+									"ja": "2日目 · 4月21日"
+								},
+								"value": {
+									"en": "Takahara → Chikatsuyu",
+									"de": "Takahara → Chikatsuyu",
+									"ja": "高原 → 近露"
+								}
+							},
+							{
+								"label": {
+									"en": "Day 3 · 22 April",
+									"de": "Tag 3 · 22. April",
+									"ja": "3日目 · 4月22日"
+								},
+								"value": {
+									"en": "Chikatsuyu → Hongu → Yunomine",
+									"de": "Chikatsuyu → Hongu → Yunomine",
+									"ja": "近露 → 本宮 → 湯の峰"
+								}
+							},
+							{
+								"label": {
+									"en": "Day 4 · 23 April",
+									"de": "Tag 4 · 23. April",
+									"ja": "4日目 · 4月23日"
+								},
+								"value": {
+									"en": "Yunomine → Nachi",
+									"de": "Yunomine → Nachi",
+									"ja": "湯の峰 → 那智"
 								}
 							}
 						]
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-highlight",
 						"subheader": {
@@ -10092,36 +9641,33 @@
 							"de": "Hervorhebung",
 							"ja": "ハイライト"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_callout",
-								"fields": {
-									"tx_themekumanokodo_variant": "highlight",
-									"frame_class": "sunk",
-									"subheader": {
-										"en": "Yatagarasu",
-										"de": "Yatagarasu",
-										"ja": "八咫烏"
-									},
-									"header": {
-										"en": "The three-legged crow",
-										"de": "Die dreibeinige Krähe",
-										"ja": "三本足の烏"
-									},
-									"bodytext": {
-										"en": "<p>The bird in the logo is the Yatagarasu, messenger of the Kumano deities. According to the old chronicles it guided Emperor Jimmu through the mountains from Kumano to Yamato. Its three legs are often read as heaven, earth and humankind. On the trail you meet it on shrine banners and on the goōhōin talismans, and on the middle lantern of the gate in Chikatsuyu.</p>",
-										"de": "<p>Der Vogel im Logo ist die Yatagarasu, Botin der Kumano-Gottheiten. Den alten Chroniken nach führte sie Kaiser Jimmu durch die Berge von Kumano nach Yamato. Ihre drei Beine werden oft als Himmel, Erde und Mensch gedeutet. Am Weg begegnet man ihr auf Schreinfahnen, den Goōhōin-Amuletten und auf der mittleren Laterne des Tors in Chikatsuyu.</p>",
-										"ja": "<p>ロゴの鳥は八咫烏、熊野の神々の使いです。古い記録によれば、神武天皇を熊野から大和へと山中で導いたとされます。三本の足は天・地・人を表すとよく言われます。道中では神社の幟や熊野牛王宝印の護符に、そして近露の門の真ん中の提灯にも姿を見せます。</p>"
-									}
-								}
-							}
-						]
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "kumano_callout",
+					"fields": {
+						"tx_themekumanokodo_variant": "highlight",
+						"frame_class": "sunk",
+						"subheader": {
+							"en": "Yatagarasu",
+							"de": "Yatagarasu",
+							"ja": "八咫烏"
+						},
+						"header": {
+							"en": "The three-legged crow",
+							"de": "Die dreibeinige Krähe",
+							"ja": "三本足の烏"
+						},
+						"bodytext": {
+							"en": "<p>The bird in the logo is the Yatagarasu, messenger of the Kumano deities. According to the old chronicles it guided Emperor Jimmu through the mountains from Kumano to Yamato. Its three legs are often read as heaven, earth and humankind. On the trail you meet it on shrine banners and on the goōhōin talismans, and on the middle lantern of the gate in Chikatsuyu.</p>",
+							"de": "<p>Der Vogel im Logo ist die Yatagarasu, Botin der Kumano-Gottheiten. Den alten Chroniken nach führte sie Kaiser Jimmu durch die Berge von Kumano nach Yamato. Ihre drei Beine werden oft als Himmel, Erde und Mensch gedeutet. Am Weg begegnet man ihr auf Schreinfahnen, den Goōhōin-Amuletten und auf der mittleren Laterne des Tors in Chikatsuyu.</p>",
+							"ja": "<p>ロゴの鳥は八咫烏、熊野の神々の使いです。古い記録によれば、神武天皇を熊野から大和へと山中で導いたとされます。三本の足は天・地・人を表すとよく言われます。道中では神社の幟や熊野牛王宝印の護符に、そして近露の門の真ん中の提灯にも姿を見せます。</p>"
+						},
+						"tx_themekumanokodo_join": 1
+					}
+				},
+				{
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-infobox",
 						"subheader": {
@@ -10134,42 +9680,39 @@
 							"de": "Infobox",
 							"ja": "情報ボックス"
 						}
+					}
+				},
+				{
+					"type": "kumano_callout",
+					"fields": {
+						"tx_themekumanokodo_variant": "infobox",
+						"header": {
+							"en": "Tip for this day",
+							"de": "Tipp für diesen Tag",
+							"ja": "この日のヒント"
+						},
+						"bodytext": {
+							"en": "<p>The stone paving is safe in the wet, the roots between it are not. Walk on the stones.</p>",
+							"de": "<p>Das Steinpflaster ist bei Nässe sicher, die Wurzeln dazwischen nicht. Auf den Steinen gehen.</p>",
+							"ja": "<p>石畳は濡れても安全だが、その間の木の根は滑る。石の上を歩くこと。</p>"
+						},
+						"tx_themekumanokodo_join": 1
 					},
-					"children": {
-						"201": [
+					"items": {
+						"tx_themekumanokodo_links": [
 							{
-								"type": "kumano_callout",
-								"fields": {
-									"tx_themekumanokodo_variant": "infobox",
-									"header": {
-										"en": "Tip for this day",
-										"de": "Tipp für diesen Tag",
-										"ja": "この日のヒント"
-									},
-									"bodytext": {
-										"en": "<p>The stone paving is safe in the wet, the roots between it are not. Walk on the stones.</p>",
-										"de": "<p>Das Steinpflaster ist bei Nässe sicher, die Wurzeln dazwischen nicht. Auf den Steinen gehen.</p>",
-										"ja": "<p>石畳は濡れても安全だが、その間の木の根は滑る。石の上を歩くこと。</p>"
-									}
+								"title": {
+									"en": "Practical",
+									"de": "Praktisches",
+									"ja": "実用情報"
 								},
-								"items": {
-									"tx_themekumanokodo_links": [
-										{
-											"title": {
-												"en": "Practical",
-												"de": "Praktisches",
-												"ja": "実用情報"
-											},
-											"link": "page:practical"
-										}
-									]
-								}
+								"link": "page:practical"
 							}
 						]
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-notice",
 						"subheader": {
@@ -10182,30 +9725,27 @@
 							"de": "Hinweis",
 							"ja": "お知らせ"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_callout",
-								"fields": {
-									"tx_themekumanokodo_variant": "notice",
-									"header": {
-										"en": "Trail conditions:",
-										"de": "Wegzustand:",
-										"ja": "道の状況："
-									},
-									"bodytext": {
-										"en": "<p>After heavy rain, check the tourism office notices before you set out.</p>",
-										"de": "<p>Nach starkem Regen vor dem Aufbruch die Hinweise des Tourismusbüros prüfen.</p>",
-										"ja": "<p>大雨のあとは、出発前に観光協会のお知らせを確認してください。</p>"
-									}
-								}
-							}
-						]
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "kumano_callout",
+					"fields": {
+						"tx_themekumanokodo_variant": "notice",
+						"header": {
+							"en": "Trail conditions:",
+							"de": "Wegzustand:",
+							"ja": "道の状況："
+						},
+						"bodytext": {
+							"en": "<p>After heavy rain, check the tourism office notices before you set out.</p>",
+							"de": "<p>Nach starkem Regen vor dem Aufbruch die Hinweise des Tourismusbüros prüfen.</p>",
+							"ja": "<p>大雨のあとは、出発前に観光協会のお知らせを確認してください。</p>"
+						},
+						"tx_themekumanokodo_join": 1
+					}
+				},
+				{
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-quote",
 						"subheader": {
@@ -10218,26 +9758,23 @@
 							"de": "Zitat",
 							"ja": "引用"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_callout",
-								"fields": {
-									"tx_themekumanokodo_variant": "quote",
-									"bodytext": {
-										"en": "<p>“Dinner is at six. The bath is open until eleven.”</p>",
-										"de": "<p>„Abendessen gibt es um sechs. Das Bad ist bis elf offen.“</p>",
-										"ja": "<p>「夕食は六時です。お風呂は十一時まで。」</p>"
-									},
-									"header": {
-										"en": "Ryokan in Katsuura, 23 April",
-										"de": "Ryokan in Katsuura, 23. April",
-										"ja": "勝浦の旅館、4月23日"
-									}
-								}
-							}
-						]
+					}
+				},
+				{
+					"type": "kumano_callout",
+					"fields": {
+						"tx_themekumanokodo_variant": "quote",
+						"bodytext": {
+							"en": "<p>“Dinner is at six. The bath is open until eleven.”</p>",
+							"de": "<p>„Abendessen gibt es um sechs. Das Bad ist bis elf offen.“</p>",
+							"ja": "<p>「夕食は六時です。お風呂は十一時まで。」</p>"
+						},
+						"header": {
+							"en": "Ryokan in Katsuura, 23 April",
+							"de": "Ryokan in Katsuura, 23. April",
+							"ja": "勝浦の旅館、4月23日"
+						},
+						"tx_themekumanokodo_join": 1
 					}
 				},
 				{
@@ -10313,364 +9850,7 @@
 					}
 				},
 				{
-					"type": "kumano_columns",
-					"fields": {
-						"tx_themekumanokodo_layout": "even",
-						"tx_themekumanokodo_anchor": "showcase-columns-even",
-						"subheader": {
-							"en": "Columns",
-							"de": "Spalten",
-							"ja": "カラム"
-						},
-						"header": {
-							"en": "Even",
-							"de": "Gleich breit",
-							"ja": "均等"
-						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Between Takijiri and Hongu the trail crosses passes barely higher than 700 metres, and still it feels remote. The forests are planted sugi cedars, set close together; when the mist settles between them you cannot see twenty metres ahead.</p>",
-										"de": "<p>Zwischen Takijiri und Hongu quert der Weg Pässe, die kaum höher als 700 Meter sind, und trotzdem wirkt er abgelegen. Die Wälder sind gepflanzte Sugi-Zedern, dicht an dicht; wenn sich Nebel zwischen sie legt, sieht man keine zwanzig Meter weit.</p>",
-										"ja": "<p>滝尻から本宮まで、道は標高700メートルにも満たない峠を越えていくのに、どこか人里離れた感じがする。森は植林された杉が密に並び、霧が立ち込めると二十メートル先も見えない。</p>"
-									}
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Along the way you pass the oji, small roadside shrines where pilgrims once stopped to pray. Most are a clearing, a stone and a wooden torii, easy to walk past if you are looking at your feet.</p>",
-										"de": "<p>Unterwegs kommt man an den Oji vorbei, kleinen Schreinen am Weg, an denen Pilger früher beteten. Meist sind es eine Lichtung, ein Stein und ein hölzernes Torii, leicht zu übersehen, wenn man auf die Füße schaut.</p>",
-										"ja": "<p>道中では王子を通り過ぎる。かつて参詣者が祈った道端の小さな社だ。たいていは空き地と石と木の鳥居だけで、足元ばかり見ていると見落としてしまう。</p>"
-									}
-								}
-							}
-						]
-					}
-				},
-				{
-					"type": "kumano_columns",
-					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar",
-						"tx_themekumanokodo_anchor": "showcase-columns-content-sidebar",
-						"subheader": {
-							"en": "Columns",
-							"de": "Spalten",
-							"ja": "カラム"
-						},
-						"header": {
-							"en": "Content and sidebar",
-							"de": "Inhalt und Seitenleiste",
-							"ja": "本文とサイドバー"
-						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Between Takijiri and Hongu the trail crosses passes barely higher than 700 metres, and still it feels remote. The forests are planted sugi cedars, set close together; when the mist settles between them you cannot see twenty metres ahead.</p>",
-										"de": "<p>Zwischen Takijiri und Hongu quert der Weg Pässe, die kaum höher als 700 Meter sind, und trotzdem wirkt er abgelegen. Die Wälder sind gepflanzte Sugi-Zedern, dicht an dicht; wenn sich Nebel zwischen sie legt, sieht man keine zwanzig Meter weit.</p>",
-										"ja": "<p>滝尻から本宮まで、道は標高700メートルにも満たない峠を越えていくのに、どこか人里離れた感じがする。森は植林された杉が密に並び、霧が立ち込めると二十メートル先も見えない。</p>"
-									}
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Along the way you pass the oji, small roadside shrines where pilgrims once stopped to pray. Most are a clearing, a stone and a wooden torii, easy to walk past if you are looking at your feet.</p>",
-										"de": "<p>Unterwegs kommt man an den Oji vorbei, kleinen Schreinen am Weg, an denen Pilger früher beteten. Meist sind es eine Lichtung, ein Stein und ein hölzernes Torii, leicht zu übersehen, wenn man auf die Füße schaut.</p>",
-										"ja": "<p>道中では王子を通り過ぎる。かつて参詣者が祈った道端の小さな社だ。たいていは空き地と石と木の鳥居だけで、足元ばかり見ていると見落としてしまう。</p>"
-									}
-								}
-							}
-						]
-					}
-				},
-				{
-					"type": "kumano_columns",
-					"fields": {
-						"tx_themekumanokodo_layout": "text-media",
-						"tx_themekumanokodo_anchor": "showcase-columns-text-media",
-						"subheader": {
-							"en": "Columns",
-							"de": "Spalten",
-							"ja": "カラム"
-						},
-						"header": {
-							"en": "Text and media",
-							"de": "Text und Medien",
-							"ja": "テキストとメディア"
-						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Between Takijiri and Hongu the trail crosses passes barely higher than 700 metres, and still it feels remote. The forests are planted sugi cedars, set close together; when the mist settles between them you cannot see twenty metres ahead.</p>",
-										"de": "<p>Zwischen Takijiri und Hongu quert der Weg Pässe, die kaum höher als 700 Meter sind, und trotzdem wirkt er abgelegen. Die Wälder sind gepflanzte Sugi-Zedern, dicht an dicht; wenn sich Nebel zwischen sie legt, sieht man keine zwanzig Meter weit.</p>",
-										"ja": "<p>滝尻から本宮まで、道は標高700メートルにも満たない峠を越えていくのに、どこか人里離れた感じがする。森は植林された杉が密に並び、霧が立ち込めると二十メートル先も見えない。</p>"
-									}
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Along the way you pass the oji, small roadside shrines where pilgrims once stopped to pray. Most are a clearing, a stone and a wooden torii, easy to walk past if you are looking at your feet.</p>",
-										"de": "<p>Unterwegs kommt man an den Oji vorbei, kleinen Schreinen am Weg, an denen Pilger früher beteten. Meist sind es eine Lichtung, ein Stein und ein hölzernes Torii, leicht zu übersehen, wenn man auf die Füße schaut.</p>",
-										"ja": "<p>道中では王子を通り過ぎる。かつて参詣者が祈った道端の小さな社だ。たいていは空き地と石と木の鳥居だけで、足元ばかり見ていると見落としてしまう。</p>"
-									}
-								}
-							}
-						]
-					}
-				},
-				{
-					"type": "kumano_columns",
-					"fields": {
-						"tx_themekumanokodo_layout": "heading-content",
-						"tx_themekumanokodo_anchor": "showcase-columns-heading-content",
-						"subheader": {
-							"en": "Columns",
-							"de": "Spalten",
-							"ja": "カラム"
-						},
-						"header": {
-							"en": "Heading and content",
-							"de": "Überschrift und Inhalt",
-							"ja": "見出しと本文"
-						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Between Takijiri and Hongu the trail crosses passes barely higher than 700 metres, and still it feels remote. The forests are planted sugi cedars, set close together; when the mist settles between them you cannot see twenty metres ahead.</p>",
-										"de": "<p>Zwischen Takijiri und Hongu quert der Weg Pässe, die kaum höher als 700 Meter sind, und trotzdem wirkt er abgelegen. Die Wälder sind gepflanzte Sugi-Zedern, dicht an dicht; wenn sich Nebel zwischen sie legt, sieht man keine zwanzig Meter weit.</p>",
-										"ja": "<p>滝尻から本宮まで、道は標高700メートルにも満たない峠を越えていくのに、どこか人里離れた感じがする。森は植林された杉が密に並び、霧が立ち込めると二十メートル先も見えない。</p>"
-									}
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Along the way you pass the oji, small roadside shrines where pilgrims once stopped to pray. Most are a clearing, a stone and a wooden torii, easy to walk past if you are looking at your feet.</p>",
-										"de": "<p>Unterwegs kommt man an den Oji vorbei, kleinen Schreinen am Weg, an denen Pilger früher beteten. Meist sind es eine Lichtung, ein Stein und ein hölzernes Torii, leicht zu übersehen, wenn man auf die Füße schaut.</p>",
-										"ja": "<p>道中では王子を通り過ぎる。かつて参詣者が祈った道端の小さな社だ。たいていは空き地と石と木の鳥居だけで、足元ばかり見ていると見落としてしまう。</p>"
-									}
-								}
-							}
-						]
-					}
-				},
-				{
-					"type": "kumano_columns",
-					"fields": {
-						"tx_themekumanokodo_layout": "wide-narrow",
-						"tx_themekumanokodo_anchor": "showcase-columns-wide-narrow",
-						"subheader": {
-							"en": "Columns",
-							"de": "Spalten",
-							"ja": "カラム"
-						},
-						"header": {
-							"en": "Wide and narrow",
-							"de": "Breit und schmal",
-							"ja": "広いと狭い"
-						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Between Takijiri and Hongu the trail crosses passes barely higher than 700 metres, and still it feels remote. The forests are planted sugi cedars, set close together; when the mist settles between them you cannot see twenty metres ahead.</p>",
-										"de": "<p>Zwischen Takijiri und Hongu quert der Weg Pässe, die kaum höher als 700 Meter sind, und trotzdem wirkt er abgelegen. Die Wälder sind gepflanzte Sugi-Zedern, dicht an dicht; wenn sich Nebel zwischen sie legt, sieht man keine zwanzig Meter weit.</p>",
-										"ja": "<p>滝尻から本宮まで、道は標高700メートルにも満たない峠を越えていくのに、どこか人里離れた感じがする。森は植林された杉が密に並び、霧が立ち込めると二十メートル先も見えない。</p>"
-									}
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Along the way you pass the oji, small roadside shrines where pilgrims once stopped to pray. Most are a clearing, a stone and a wooden torii, easy to walk past if you are looking at your feet.</p>",
-										"de": "<p>Unterwegs kommt man an den Oji vorbei, kleinen Schreinen am Weg, an denen Pilger früher beteten. Meist sind es eine Lichtung, ein Stein und ein hölzernes Torii, leicht zu übersehen, wenn man auf die Füße schaut.</p>",
-										"ja": "<p>道中では王子を通り過ぎる。かつて参詣者が祈った道端の小さな社だ。たいていは空き地と石と木の鳥居だけで、足元ばかり見ていると見落としてしまう。</p>"
-									}
-								}
-							}
-						]
-					}
-				},
-				{
-					"type": "kumano_columns",
-					"fields": {
-						"tx_themekumanokodo_layout": "narrow-wide",
-						"tx_themekumanokodo_anchor": "showcase-columns-narrow-wide",
-						"subheader": {
-							"en": "Columns",
-							"de": "Spalten",
-							"ja": "カラム"
-						},
-						"header": {
-							"en": "Narrow and wide",
-							"de": "Schmal und breit",
-							"ja": "狭いと広い"
-						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Between Takijiri and Hongu the trail crosses passes barely higher than 700 metres, and still it feels remote. The forests are planted sugi cedars, set close together; when the mist settles between them you cannot see twenty metres ahead.</p>",
-										"de": "<p>Zwischen Takijiri und Hongu quert der Weg Pässe, die kaum höher als 700 Meter sind, und trotzdem wirkt er abgelegen. Die Wälder sind gepflanzte Sugi-Zedern, dicht an dicht; wenn sich Nebel zwischen sie legt, sieht man keine zwanzig Meter weit.</p>",
-										"ja": "<p>滝尻から本宮まで、道は標高700メートルにも満たない峠を越えていくのに、どこか人里離れた感じがする。森は植林された杉が密に並び、霧が立ち込めると二十メートル先も見えない。</p>"
-									}
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Along the way you pass the oji, small roadside shrines where pilgrims once stopped to pray. Most are a clearing, a stone and a wooden torii, easy to walk past if you are looking at your feet.</p>",
-										"de": "<p>Unterwegs kommt man an den Oji vorbei, kleinen Schreinen am Weg, an denen Pilger früher beteten. Meist sind es eine Lichtung, ein Stein und ein hölzernes Torii, leicht zu übersehen, wenn man auf die Füße schaut.</p>",
-										"ja": "<p>道中では王子を通り過ぎる。かつて参詣者が祈った道端の小さな社だ。たいていは空き地と石と木の鳥居だけで、足元ばかり見ていると見落としてしまう。</p>"
-									}
-								}
-							}
-						]
-					}
-				},
-				{
-					"type": "kumano_columns",
-					"fields": {
-						"tx_themekumanokodo_layout": "heading-content",
-						"tx_themekumanokodo_anchor": "showcase-columns-colour",
-						"subheader": {
-							"en": "Columns",
-							"de": "Spalten",
-							"ja": "カラム"
-						},
-						"header": {
-							"en": "Colour column",
-							"de": "Farbspalte",
-							"ja": "カラーカラム"
-						},
-						"tx_themekumanokodo_colour": "first"
-					},
-					"children": {
-						"201": [
-							{
-								"type": "header",
-								"fields": {
-									"subheader": {
-										"en": "Practical",
-										"de": "Praktisches",
-										"ja": "実用情報"
-									},
-									"header": {
-										"en": "Questions we were asked afterwards",
-										"de": "Was man uns danach gefragt hat",
-										"ja": "帰ってから聞かれたこと"
-									}
-								}
-							}
-						],
-						"202": [
-							{
-								"type": "kumano_questions",
-								"fields": {},
-								"items": {
-									"tx_themekumanokodo_questions": [
-										{
-											"question": {
-												"en": "Do I need to book accommodation in advance?",
-												"de": "Muss ich die Unterkünfte im Voraus buchen?",
-												"ja": "宿は事前に予約が必要ですか？"
-											},
-											"answer": {
-												"en": "Yes, and early. Takahara and Chikatsuyu each have a handful of minshuku, and in spring and autumn they are full months ahead. The Tanabe tourism office reservation service books in English.",
-												"de": "Ja, und früh. Takahara und Chikatsuyu haben je eine Handvoll Minshuku, und im Frühling und Herbst sind sie Monate vorher voll. Der Reservierungsdienst des Tourismusbüros in Tanabe bucht auf Englisch.",
-												"ja": "はい、早めに。高原と近露には民宿が数軒ずつしかなく、春と秋は数か月前に満室になります。田辺市観光協会の予約サービスは英語でも対応しています。"
-											},
-											"open": 1
-										},
-										{
-											"question": {
-												"en": "How much rain should I expect?",
-												"de": "Mit wie viel Regen muss man rechnen?",
-												"ja": "雨はどのくらい降りますか？"
-											},
-											"answer": {
-												"en": "The Kii peninsula is one of the wettest regions of Japan. Waterproof boots and gaiters help less than you hope; a dry change of clothes in a sealed bag helps more.",
-												"de": "Die Kii-Halbinsel gehört zu den regenreichsten Gegenden Japans. Wasserdichte Schuhe und Gamaschen helfen weniger als erhofft; trockene Wechselkleidung in einem dichten Beutel hilft mehr.",
-												"ja": "紀伊半島は日本でも特に雨の多い地域です。防水の靴やスパッツは思ったほど役に立たず、密封袋に入れた乾いた着替えのほうが助かります。"
-											},
-											"open": 0
-										},
-										{
-											"question": {
-												"en": "Can you get around by bus?",
-												"de": "Kommt man mit dem Bus voran?",
-												"ja": "バスで移動できますか？"
-											},
-											"answer": {
-												"en": "Yes. Buses link the villages along the route several times a day, which makes it easy to shorten a day or to get back to the start.",
-												"de": "Ja. Busse verbinden die Orte entlang der Route mehrmals am Tag. So lässt sich ein Tag verkürzen oder man kommt zum Start zurück.",
-												"ja": "はい。ルート沿いの集落を一日に何本かバスが結んでいるので、一日を短くしたり出発地へ戻ったりしやすいです。"
-											},
-											"open": 0
-										},
-										{
-											"question": {
-												"en": "Is there a luggage transfer?",
-												"de": "Gibt es einen Gepäcktransport?",
-												"ja": "荷物の配送はありますか？"
-											},
-											"answer": {
-												"en": "Yes, between the main villages, booked through the Tanabe tourism office one day ahead.",
-												"de": "Ja, zwischen den größeren Orten, einen Tag vorher über das Tourismusbüro in Tanabe gebucht.",
-												"ja": "はい、主な集落の間で利用でき、前日までに田辺市観光協会で予約します。"
-											},
-											"open": 0
-										}
-									]
-								}
-							}
-						]
-					}
-				},
-				{
-					"type": "kumano_section",
+					"type": "header",
 					"fields": {
 						"frame_class": "sunk",
 						"tx_themekumanokodo_anchor": "showcase-section-sunk",
@@ -10684,24 +9864,21 @@
 							"de": "Auf vertieftem Grund",
 							"ja": "沈んだ地"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "text",
-								"fields": {
-									"bodytext": {
-										"en": "<p>The four days in order, then the places we stopped at and where we slept.</p>",
-										"de": "<p>Die vier Tage der Reihe nach, dann die Orte, an denen wir Halt gemacht und übernachtet haben.</p>",
-										"ja": "<p>四日間を順番に、そのあと立ち寄った場所と泊まった場所。</p>"
-									}
-								}
-							}
-						]
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "text",
+					"fields": {
+						"bodytext": {
+							"en": "<p>The four days in order, then the places we stopped at and where we slept.</p>",
+							"de": "<p>Die vier Tage der Reihe nach, dann die Orte, an denen wir Halt gemacht und übernachtet haben.</p>",
+							"ja": "<p>四日間を順番に、そのあと立ち寄った場所と泊まった場所。</p>"
+						},
+						"tx_themekumanokodo_join": 1
+					}
+				},
+				{
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-newsletter",
 						"subheader": {
@@ -10714,24 +9891,21 @@
 							"de": "Zwei E-Mails im Jahr, immer wenn eine neue Route beschrieben ist",
 							"ja": "新しいルートを書いたときだけ、年に二通のメール"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_newsletter",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Next time the Kohechi, the mountain path from Koyasan to Hongu. No marketing, no sharing of your address.</p>",
-										"de": "<p>Beim nächsten Mal der Kohechi, der Bergpfad von Koyasan nach Hongu. Keine Werbung, keine Weitergabe Ihrer Adresse.</p>",
-										"ja": "<p>次は高野山から本宮へ向かう山道、小辺路です。広告なし、アドレスの共有なし。</p>"
-									}
-								}
-							}
-						]
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "kumano_newsletter",
+					"fields": {
+						"bodytext": {
+							"en": "<p>Next time the Kohechi, the mountain path from Koyasan to Hongu. No marketing, no sharing of your address.</p>",
+							"de": "<p>Beim nächsten Mal der Kohechi, der Bergpfad von Koyasan nach Hongu. Keine Werbung, keine Weitergabe Ihrer Adresse.</p>",
+							"ja": "<p>次は高野山から本宮へ向かう山道、小辺路です。広告なし、アドレスの共有なし。</p>"
+						},
+						"tx_themekumanokodo_join": 1
+					}
+				},
+				{
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-external-videos",
 						"subheader": {
@@ -10744,20 +9918,17 @@
 							"de": "Externe Videos",
 							"ja": "外部の動画"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_media_consent",
-								"fields": {
-									"bodytext": {
-										"en": "<p>Videos from YouTube or Vimeo load only when you ask for them. Tick the box to load them straight away on this device.</p>",
-										"de": "<p>Videos von YouTube oder Vimeo laden erst, wenn Sie es möchten. Mit dem Häkchen laden sie auf diesem Gerät sofort.</p>",
-										"ja": "<p>YouTubeやVimeoの動画は、ご希望の場合にのみ読み込まれます。チェックを入れると、この端末ではすぐに読み込まれます。</p>"
-									}
-								}
-							}
-						]
+					}
+				},
+				{
+					"type": "kumano_media_consent",
+					"fields": {
+						"bodytext": {
+							"en": "<p>Videos from YouTube or Vimeo load only when you ask for them. Tick the box to load them straight away on this device.</p>",
+							"de": "<p>Videos von YouTube oder Vimeo laden erst, wenn Sie es möchten. Mit dem Häkchen laden sie auf diesem Gerät sofort.</p>",
+							"ja": "<p>YouTubeやVimeoの動画は、ご希望の場合にのみ読み込まれます。チェックを入れると、この端末ではすぐに読み込まれます。</p>"
+						},
+						"tx_themekumanokodo_join": 1
 					}
 				},
 				{
@@ -10918,7 +10089,7 @@
 					}
 				},
 				{
-					"type": "kumano_section",
+					"type": "header",
 					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-chapter",
 						"subheader": {
@@ -10931,74 +10102,70 @@
 							"de": "Kapitel",
 							"ja": "章"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "kumano_chapter",
-								"fields": {
-									"tx_themekumanokodo_anchor": "showcase-chapter-day-2",
-									"subheader": {
-										"en": "Day 2 · 21 April · 07:02–17:28",
-										"de": "Tag 2 · 21. April · 07:02–17:28",
-										"ja": "2日目 · 4月21日 · 07:02–17:28"
-									},
-									"header": {
-										"en": "Takahara → Chikatsuyu",
-										"de": "Takahara → Chikatsuyu",
-										"ja": "高原 → 近露"
-									},
-									"bodytext": {
-										"en": "<p>The morning began above the clouds and ended at a gate of paper lanterns. In between, stone paving that stays grippy when wet, a stream under the cedars and a bright orange crab that did not move for the camera.</p>",
-										"de": "<p>Der Morgen begann über den Wolken und endete an einem Tor aus Papierlaternen. Dazwischen Steinpflaster, das auch nass griffig bleibt, ein Bach unter den Zedern und eine leuchtend orange Krabbe, die für die Kamera stillhielt.</p>",
-										"ja": "<p>朝は雲の上で始まり、紙の提灯の門で終わった。その間に、濡れても滑りにくい石畳、杉林の沢、そしてカメラの前でじっとしていた鮮やかな橙色のカニ。</p>"
-									}
-								},
-								"image": [
-									{
-										"photo": "misty-valley",
-										"tx_themekumanokodo_span": 4,
-										"tx_themekumanokodo_shift": 0
-									},
-									{
-										"photo": "roadside-markers",
-										"tx_themekumanokodo_span": 3,
-										"tx_themekumanokodo_shift": 2
-									},
-									{
-										"photo": "stone-path-walkers",
-										"tx_themekumanokodo_span": 5,
-										"tx_themekumanokodo_shift": 1
-									},
-									{
-										"photo": "forest-stream",
-										"tx_themekumanokodo_span": 5,
-										"tx_themekumanokodo_shift": 0
-									},
-									{
-										"photo": "land-crab",
-										"tx_themekumanokodo_span": 4,
-										"tx_themekumanokodo_shift": 2
-									},
-									{
-										"photo": "vending-machines",
-										"tx_themekumanokodo_span": 3,
-										"tx_themekumanokodo_shift": 1
-									},
-									{
-										"photo": "chikatsuyu-gate",
-										"tx_themekumanokodo_span": 12,
-										"tx_themekumanokodo_shift": 0
-									}
-								]
-							}
-						]
 					}
 				},
 				{
-					"type": "kumano_columns",
+					"type": "kumano_chapter",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar",
+						"tx_themekumanokodo_anchor": "showcase-chapter-day-2",
+						"subheader": {
+							"en": "Day 2 · 21 April · 07:02–17:28",
+							"de": "Tag 2 · 21. April · 07:02–17:28",
+							"ja": "2日目 · 4月21日 · 07:02–17:28"
+						},
+						"header": {
+							"en": "Takahara → Chikatsuyu",
+							"de": "Takahara → Chikatsuyu",
+							"ja": "高原 → 近露"
+						},
+						"bodytext": {
+							"en": "<p>The morning began above the clouds and ended at a gate of paper lanterns. In between, stone paving that stays grippy when wet, a stream under the cedars and a bright orange crab that did not move for the camera.</p>",
+							"de": "<p>Der Morgen begann über den Wolken und endete an einem Tor aus Papierlaternen. Dazwischen Steinpflaster, das auch nass griffig bleibt, ein Bach unter den Zedern und eine leuchtend orange Krabbe, die für die Kamera stillhielt.</p>",
+							"ja": "<p>朝は雲の上で始まり、紙の提灯の門で終わった。その間に、濡れても滑りにくい石畳、杉林の沢、そしてカメラの前でじっとしていた鮮やかな橙色のカニ。</p>"
+						},
+						"tx_themekumanokodo_join": 1
+					},
+					"image": [
+						{
+							"photo": "misty-valley",
+							"tx_themekumanokodo_span": 4,
+							"tx_themekumanokodo_shift": 0
+						},
+						{
+							"photo": "roadside-markers",
+							"tx_themekumanokodo_span": 3,
+							"tx_themekumanokodo_shift": 2
+						},
+						{
+							"photo": "stone-path-walkers",
+							"tx_themekumanokodo_span": 5,
+							"tx_themekumanokodo_shift": 1
+						},
+						{
+							"photo": "forest-stream",
+							"tx_themekumanokodo_span": 5,
+							"tx_themekumanokodo_shift": 0
+						},
+						{
+							"photo": "land-crab",
+							"tx_themekumanokodo_span": 4,
+							"tx_themekumanokodo_shift": 2
+						},
+						{
+							"photo": "vending-machines",
+							"tx_themekumanokodo_span": 3,
+							"tx_themekumanokodo_shift": 1
+						},
+						{
+							"photo": "chikatsuyu-gate",
+							"tx_themekumanokodo_span": 12,
+							"tx_themekumanokodo_shift": 0
+						}
+					]
+				},
+				{
+					"type": "header",
+					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-form",
 						"subheader": {
 							"en": "Plugins",
@@ -11010,23 +10177,18 @@
 							"de": "Formular",
 							"ja": "フォーム"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "form_formframework",
-								"fields": {
-									"pi_flexform": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><T3FlexForms><data><sheet index=\"sDEF\"><language index=\"lDEF\"><field index=\"settings.persistenceIdentifier\"><value index=\"vDEF\">EXT:theme_kumano_kodo_demo/Resources/Private/Forms/contact.form.yaml</value></field><field index=\"settings.overrideFinishers\"><value index=\"vDEF\">0</value></field></language></sheet></data></T3FlexForms>"
-								}
-							}
-						],
-						"202": []
 					}
 				},
 				{
-					"type": "kumano_columns",
+					"type": "form_formframework",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar",
+						"pi_flexform": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><T3FlexForms><data><sheet index=\"sDEF\"><language index=\"lDEF\"><field index=\"settings.persistenceIdentifier\"><value index=\"vDEF\">EXT:theme_kumano_kodo_demo/Resources/Private/Forms/contact.form.yaml</value></field><field index=\"settings.overrideFinishers\"><value index=\"vDEF\">0</value></field></language></sheet></data></T3FlexForms>",
+						"tx_themekumanokodo_join": 1
+					}
+				},
+				{
+					"type": "header",
+					"fields": {
 						"tx_themekumanokodo_anchor": "showcase-login",
 						"subheader": {
 							"en": "Plugins",
@@ -11038,17 +10200,13 @@
 							"de": "Anmeldung",
 							"ja": "ログイン"
 						}
-					},
-					"children": {
-						"201": [
-							{
-								"type": "felogin_login",
-								"fields": {
-									"pi_flexform": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><T3FlexForms><data><sheet index=\"sDEF\"><language index=\"lDEF\"><field index=\"settings.pages\"><value index=\"vDEF\">page:walkers</value></field></language></sheet><sheet index=\"s_redirect\"><language index=\"lDEF\"><field index=\"settings.redirectMode\"><value index=\"vDEF\">login</value></field><field index=\"settings.redirectPageLogin\"><value index=\"vDEF\">page:papers</value></field></language></sheet></data></T3FlexForms>"
-								}
-							}
-						],
-						"202": []
+					}
+				},
+				{
+					"type": "felogin_login",
+					"fields": {
+						"pi_flexform": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><T3FlexForms><data><sheet index=\"sDEF\"><language index=\"lDEF\"><field index=\"settings.pages\"><value index=\"vDEF\">page:walkers</value></field></language></sheet><sheet index=\"s_redirect\"><language index=\"lDEF\"><field index=\"settings.redirectMode\"><value index=\"vDEF\">login</value></field><field index=\"settings.redirectPageLogin\"><value index=\"vDEF\">page:papers</value></field></language></sheet></data></T3FlexForms>",
+						"tx_themekumanokodo_join": 1
 					}
 				},
 				{
@@ -11082,7 +10240,7 @@
 			"key": "register",
 			"parent": "practical",
 			"slug": "/register",
-			"layout": "Default",
+			"layout": "Sidebar",
 			"navHide": true,
 			"title": {
 				"en": "Register a walk",
@@ -11091,21 +10249,11 @@
 			},
 			"content": [
 				{
-					"type": "kumano_columns",
+					"type": "form_formframework",
 					"fields": {
-						"tx_themekumanokodo_layout": "content-sidebar"
+						"pi_flexform": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><T3FlexForms><data><sheet index=\"sDEF\"><language index=\"lDEF\"><field index=\"settings.persistenceIdentifier\"><value index=\"vDEF\">form:walk</value></field><field index=\"settings.overrideFinishers\"><value index=\"vDEF\">0</value></field></language></sheet></data></T3FlexForms>"
 					},
-					"children": {
-						"201": [
-							{
-								"type": "form_formframework",
-								"fields": {
-									"pi_flexform": "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\" ?><T3FlexForms><data><sheet index=\"sDEF\"><language index=\"lDEF\"><field index=\"settings.persistenceIdentifier\"><value index=\"vDEF\">form:walk</value></field><field index=\"settings.overrideFinishers\"><value index=\"vDEF\">0</value></field></language></sheet></data></T3FlexForms>"
-								}
-							}
-						],
-						"202": []
-					}
+					"colPos": 1
 				}
 			],
 			"description": {

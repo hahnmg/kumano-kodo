@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="backend_fields" product-name="kumano_kodo_extras">
+    <body>
+      <trans-unit id="tt_content.CType.kumano_columns">
+        <source>Columns</source>
+      </trans-unit>
+      <trans-unit id="tt_content.CType.kumano_columns.description">
+        <source>Two columns side by side in one of the design's arrangements.</source>
+      </trans-unit>
+      <trans-unit id="tt_content.CType.kumano_section">
+        <source>Section</source>
+      </trans-unit>
+      <trans-unit id="tt_content.CType.kumano_section.description">
+        <source>A section of the page holding elements one below the other.</source>
+      </trans-unit>
+      <trans-unit id="tt_content.group.kumano_layout">
+        <source>Layout</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

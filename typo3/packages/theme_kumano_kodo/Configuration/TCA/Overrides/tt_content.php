@@ -6,7 +6,6 @@ use TYPO3\CMS\Core\Utility\ExtensionManagementUtility;
 
 defined('TYPO3') or die();
 
-ExtensionManagementUtility::addTcaSelectItemGroup('tt_content', 'CType', 'kumano_layout', 'theme_kumano_kodo.backend_fields:tt_content.group.kumano_layout', 'after:default');
 ExtensionManagementUtility::addTcaSelectItemGroup('tt_content', 'CType', 'kumano_text', 'theme_kumano_kodo.backend_fields:tt_content.group.kumano_text', 'after:default');
 ExtensionManagementUtility::addTcaSelectItemGroup('tt_content', 'CType', 'kumano_lists', 'theme_kumano_kodo.backend_fields:tt_content.group.kumano_lists', 'after:default');
 
@@ -78,43 +77,13 @@ ExtensionManagementUtility::addTCAcolumns('tt_content', [
             'max' => 255,
         ],
     ],
-    'tx_themekumanokodo_layout' => [
-        'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_layout',
-        'onChange' => 'reload',
+    'tx_themekumanokodo_join' => [
+        'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_join',
+        'description' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_join.description',
         'config' => [
-            'type' => 'select',
-            'renderType' => 'selectSingle',
-            'items' => [
-                [
-                    'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_layout.even',
-                    'value' => 'even',
-                ],
-                [
-                    'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_layout.content-sidebar',
-                    'value' => 'content-sidebar',
-                ],
-                [
-                    'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_layout.text-media',
-                    'value' => 'text-media',
-                ],
-                [
-                    'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_layout.heading-content',
-                    'value' => 'heading-content',
-                ],
-                [
-                    'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_layout.wide-narrow',
-                    'value' => 'wide-narrow',
-                ],
-                [
-                    'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_layout.narrow-wide',
-                    'value' => 'narrow-wide',
-                ],
-                [
-                    'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_layout.hero',
-                    'value' => 'hero',
-                ],
-            ],
-            'default' => 'even',
+            'type' => 'check',
+            'renderType' => 'checkboxToggle',
+            'default' => 0,
         ],
     ],
     'tx_themekumanokodo_edge' => [
@@ -124,50 +93,6 @@ ExtensionManagementUtility::addTCAcolumns('tt_content', [
             'type' => 'check',
             'renderType' => 'checkboxToggle',
             'default' => 0,
-        ],
-    ],
-    'tx_themekumanokodo_colour' => [
-        'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_colour',
-        'config' => [
-            'type' => 'select',
-            'renderType' => 'selectSingle',
-            'items' => [
-                [
-                    'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_colour.none',
-                    'value' => '',
-                ],
-                [
-                    'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_colour.first',
-                    'value' => 'first',
-                ],
-                [
-                    'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_colour.second',
-                    'value' => 'second',
-                ],
-            ],
-            'default' => '',
-        ],
-    ],
-    'tx_themekumanokodo_align' => [
-        'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_align',
-        'config' => [
-            'type' => 'select',
-            'renderType' => 'selectSingle',
-            'items' => [
-                [
-                    'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_align.start',
-                    'value' => 'start',
-                ],
-                [
-                    'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_align.center',
-                    'value' => 'center',
-                ],
-                [
-                    'label' => 'theme_kumano_kodo.backend_fields:tt_content.tx_themekumanokodo_align.end',
-                    'value' => 'end',
-                ],
-            ],
-            'default' => 'start',
         ],
     ],
     'tx_themekumanokodo_entries' => [
@@ -264,3 +189,5 @@ $GLOBALS['TCA']['tt_content']['palettes']['kumanoHeading_full'] = ['showitem' =>
 $GLOBALS['TCA']['tt_content']['palettes']['kumanoHeading_eyebrow'] = ['showitem' => 'subheader, --linebreak--, header, header_layout'];
 $GLOBALS['TCA']['tt_content']['palettes']['kumanoHeading_plain'] = ['showitem' => 'header, header_layout'];
 ExtensionManagementUtility::addFieldsToPalette('tt_content', 'frames', '--linebreak--, tx_themekumanokodo_anchor', 'after:space_after_class');
+// Every element can join the section above, plugins included.
+ExtensionManagementUtility::addFieldsToPalette('tt_content', 'frames', '--linebreak--, tx_themekumanokodo_join', 'after:tx_themekumanokodo_anchor');

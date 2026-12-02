@@ -13,6 +13,7 @@ lib.contentElement {
   }
 
   dataProcessing.10 = record-transformation
+  dataProcessing.15 = kumano-placement
 
   # Site settings the elements need; content templates do not see the page's settings.
   settings.newsletterTarget = {$kumanoKodo.newsletter.target}
@@ -22,13 +23,6 @@ lib.contentElement {
 tt_content = CASE
 tt_content.key.field = CType
 tt_content.default =< lib.contentElement
-
-# Containers get their columns as content areas (EXT:container), rendered like the page's own areas.
-tt_content.kumano_section < lib.contentElement
-tt_content.kumano_section.dataProcessing.20 = container-content-area
-tt_content.kumano_section.dataProcessing.20.as = columns
-
-tt_content.kumano_columns < tt_content.kumano_section
 
 # The core plugins render with the theme's markup.
 plugin.tx_indexedsearch.view {

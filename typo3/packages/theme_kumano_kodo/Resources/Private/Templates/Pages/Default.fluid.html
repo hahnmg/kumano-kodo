@@ -5,7 +5,7 @@
         <f:render partial="Page/PageHeader" arguments="{_all}"/>
         <!--TYPO3SEARCH_begin-->
         <f:if condition="{content.main}">
-            <f:render.contentArea contentArea="{content.main}"/>
+            <f:render partial="Page/Sections" arguments="{blocks: sections.main}"/>
         </f:if>
         <!--TYPO3SEARCH_end-->
     </main>

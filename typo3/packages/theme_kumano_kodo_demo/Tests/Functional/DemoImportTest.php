@@ -20,7 +20,7 @@ final class DemoImportTest extends FunctionalTestCase
 {
     protected array $coreExtensionsToLoad = ['impexp', 'form', 'felogin', 'indexed_search', 'rte_ckeditor', 'seo'];
 
-    protected array $testExtensionsToLoad = ['b13/container', 'typo3/theme-kumano-kodo', 'typo3/theme-kumano-kodo-demo'];
+    protected array $testExtensionsToLoad = ['typo3/theme-kumano-kodo', 'typo3/theme-kumano-kodo-demo'];
 
     private array $site;
 

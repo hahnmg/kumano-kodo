@@ -13,7 +13,7 @@ final class TextRenderingTest extends FunctionalTestCase
 {
     protected array $coreExtensionsToLoad = ['rte_ckeditor'];
 
-    protected array $testExtensionsToLoad = ['b13/container', 'typo3/theme-kumano-kodo'];
+    protected array $testExtensionsToLoad = ['typo3/theme-kumano-kodo'];
 
     protected function setUp(): void
     {

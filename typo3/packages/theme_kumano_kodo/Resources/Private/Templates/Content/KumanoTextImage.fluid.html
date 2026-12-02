@@ -16,6 +16,6 @@
             {record -> f:render.text(field: 'bodytext')}
         </kk:textMedia>
     </f:variable>
-    <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 0, bleed: 0, body: body}"/>
+    <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 0, bleed: 0, body: body}"/>
 </f:section>
 </html>

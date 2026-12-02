@@ -21,3 +21,13 @@ services:
     tags:
       - name: data.processor
         identifier: kumano-chapter-number
+
+  TYPO3\CMS\ThemeKumanoKodo\DataProcessing\SectionsProcessor:
+    tags:
+      - name: data.processor
+        identifier: kumano-sections
+
+  TYPO3\CMS\ThemeKumanoKodo\DataProcessing\PlacementProcessor:
+    tags:
+      - name: data.processor
+        identifier: kumano-placement

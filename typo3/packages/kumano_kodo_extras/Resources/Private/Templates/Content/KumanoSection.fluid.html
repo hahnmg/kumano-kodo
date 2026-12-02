@@ -28,6 +28,6 @@
             <f:variable name="body">{column -> f:format.raw()}</f:variable>
         </f:else>
     </f:if>
-    <f:render partial="Kumano/Section" arguments="{record: record, data: data, heading: 0, bleed: 0, body: body}"/>
+    <f:render partial="Kumano/Section" arguments="{record: record, data: data, nested: nested, heading: 0, bleed: 0, body: body}"/>
 </f:section>
 </html>

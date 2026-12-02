@@ -4,24 +4,33 @@
 For editors
 ===========
 
-Layout comes from two containers, content from elements placed in them. An
-element placed directly on the page renders as its own section.
+Every element is a section of its own, unless it continues the section above.
+Elements side by side are areas of the page layout; there are no container
+elements.
 
 Every element has the same form: what it is on the tab General (display,
 heading, text, entries, links), photos on Images, and background, space above
 and anchor on Appearance. Spacing comes from the design, not from fields.
 
-Containers
-==========
+Sections and areas side by side
+===============================
 
-Section
-    One column with an optional heading.
+Continue the section above
+    A field on the tab Appearance. The element joins the section of the element
+    above it: one background, one space above, one anchor, all taken from the
+    first element of the section. A Header element that starts a section is the
+    section's heading. The page module marks such elements.
 
-Columns
-    Two columns: Even, Content and sidebar, Text and media, Heading and content,
-    Wide and narrow, Narrow and wide, or Page top: text and list. Colour box
-    sets the first or second column in the accent, with everything in it light
-    on that ground.
+Content page with sidebar
+    A page layout: Content beside the sidebar and Sidebar side by side, then
+    Content below in full width.
+
+Landing page
+    Its areas Page top and Beside the page top stand side by side when the
+    second holds an element, as the page top with a list of routes beside it.
+
+With the set Kumano Kodo · Containers of `kumano-kodo/theme-extras`, Section and
+Columns are also available as container elements of b13/container.
 
 Content elements
 ================

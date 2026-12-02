@@ -1,0 +1,11 @@
+# Children of a container render bare, as elements grouped on the page do.
+lib.contentElement.dataProcessing.15.parentField = tx_container_parent
+
+tt_content.kumano_section < lib.contentElement
+tt_content.kumano_section {
+  templateRootPaths.20 = EXT:kumano_kodo_extras/Resources/Private/Templates/Content/
+  dataProcessing.20 = container-content-area
+  dataProcessing.20.as = columns
+}
+
+tt_content.kumano_columns < tt_content.kumano_section

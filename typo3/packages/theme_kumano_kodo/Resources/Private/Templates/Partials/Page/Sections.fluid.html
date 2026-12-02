@@ -1,0 +1,44 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" xmlns:kk="http://typo3.org/ns/TYPO3/CMS/ThemeKumanoKodo/Components" data-namespace-typo3-fluid="true">
+<f:comment>An area from the sections processor: an element alone is its own section, a group one section around its elements.</f:comment>
+<f:for each="{blocks}" as="block">
+    <f:if condition="{block.record}">
+        <f:then>
+            <f:render.record record="{block.record}"/>
+        </f:then>
+        <f:else>
+            <f:render section="Group" arguments="{group: block.group}"/>
+        </f:else>
+    </f:if>
+</f:for>
+
+<f:section name="Group">
+    <f:variable name="records">
+        <f:if condition="{group.records -> f:count()} == 1">
+            <f:then>
+                <f:render.record record="{group.records.0}"/>
+            </f:then>
+            <f:else>
+                <kk:stack gap="elements">
+                    <f:for each="{group.records}" as="record">
+                        <f:render.record record="{record}"/>
+                    </f:for>
+                </kk:stack>
+            </f:else>
+        </f:if>
+    </f:variable>
+    <f:if condition="{group.headingData.header} && {group.headingData.header_layout} != 100">
+        <f:then>
+            <f:variable name="body">
+                <kk:stack gap="heading">
+                    <kk:sectionHeading title="{group.heading -> f:render.text(field: 'header')}" eyebrow="{group.heading -> f:render.text(field: 'subheader')}" aside="{group.headingData.tx_themekumanokodo_aside}"/>
+                    {records -> f:format.raw()}
+                </kk:stack>
+            </f:variable>
+        </f:then>
+        <f:else>
+            <f:variable name="body">{records -> f:format.raw()}</f:variable>
+        </f:else>
+    </f:if>
+    <kk:section tone="{f:if(condition: '{group.lead.frame_class} == sunk', then: 'sunk', else: 'paper')}" space="{f:if(condition: group.lead.space_before_class, then: group.lead.space_before_class, else: 'default')}" bleed="0" label="{f:if(condition: '{group.lead.header_layout} == 100', then: group.lead.header)}" id="{group.lead.tx_themekumanokodo_anchor}">{body -> f:format.raw()}</kk:section>
+</f:section>
+</html>

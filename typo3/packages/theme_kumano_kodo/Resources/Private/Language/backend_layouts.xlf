@@ -29,6 +29,24 @@
       <trans-unit id="layout.overview">
         <source>Kumano Kodo: overview with its own hero, without top bar</source>
       </trans-unit>
+      <trans-unit id="layout.sidebar">
+        <source>Kumano Kodo: content page with sidebar</source>
+      </trans-unit>
+      <trans-unit id="column.content">
+        <source>Content beside the sidebar</source>
+      </trans-unit>
+      <trans-unit id="column.sidebar">
+        <source>Sidebar</source>
+      </trans-unit>
+      <trans-unit id="column.below">
+        <source>Content below, full width</source>
+      </trans-unit>
+      <trans-unit id="column.top">
+        <source>Page top</source>
+      </trans-unit>
+      <trans-unit id="column.beside">
+        <source>Beside the page top (optional)</source>
+      </trans-unit>
     </body>
   </file>
 </xliff>
