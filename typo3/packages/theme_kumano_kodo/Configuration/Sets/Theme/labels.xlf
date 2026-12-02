@@ -224,9 +224,6 @@
       <trans-unit id="settings.kumanoKodo.font.display.enum.Inter">
         <source>Inter</source>
       </trans-unit>
-      <trans-unit id="settings.kumanoKodo.font.display.enum.Noto Sans JP">
-        <source>Noto Sans JP</source>
-      </trans-unit>
       <trans-unit id="settings.kumanoKodo.font.display.enum.Sora">
         <source>Sora</source>
       </trans-unit>
@@ -254,9 +251,6 @@
       <trans-unit id="settings.kumanoKodo.font.body.enum.Inter">
         <source>Inter</source>
       </trans-unit>
-      <trans-unit id="settings.kumanoKodo.font.body.enum.Noto Sans JP">
-        <source>Noto Sans JP</source>
-      </trans-unit>
       <trans-unit id="settings.kumanoKodo.font.body.enum.Sora">
         <source>Sora</source>
       </trans-unit>
@@ -283,9 +277,6 @@
       </trans-unit>
       <trans-unit id="settings.kumanoKodo.font.meta.enum.Inter">
         <source>Inter</source>
-      </trans-unit>
-      <trans-unit id="settings.kumanoKodo.font.meta.enum.Noto Sans JP">
-        <source>Noto Sans JP</source>
       </trans-unit>
       <trans-unit id="settings.kumanoKodo.font.meta.enum.Sora">
         <source>Sora</source>

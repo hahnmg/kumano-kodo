@@ -8,6 +8,8 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const target = join(root, 'typo3/packages/theme_kumano_kodo/Resources/Public/Fonts');
+// Noto Sans JP alone is 5 MB; it ships with the extras, and the theme falls back to the system's Japanese font.
+const extras = join(root, 'typo3/packages/kumano_kodo_extras/Resources/Public/Fonts');
 
 // Full axis ranges, so every weight the settings offer is in the file; Space Mono comes in two cuts only.
 const families = {
@@ -33,8 +35,9 @@ const get = async (url, as) => {
 const slug = (family) => family.toLowerCase().replaceAll(' ', '-');
 
 await rm(target, { recursive: true, force: true });
+await rm(extras, { recursive: true, force: true });
 for (const [family, { axes, licence }] of Object.entries(families)) {
-  const dir = join(target, slug(family));
+  const dir = join(family === 'Noto Sans JP' ? extras : target, slug(family));
   await mkdir(dir, { recursive: true });
   let css = await get(`https://fonts.googleapis.com/css2?family=${family.replaceAll(' ', '+')}:${axes}&display=swap`);
   const urls = [...new Set(css.match(/https:\/\/fonts\.gstatic\.com\/[^)]+/g))];

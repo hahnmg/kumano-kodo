@@ -1,0 +1,5 @@
+name: kumano-kodo/theme-extras-japanese
+label: 'Kumano Kodo · Japanese font'
+# Noto Sans JP for Japanese text; without it the theme falls back to the system's Japanese font.
+dependencies:
+  - typo3/theme-kumano-kodo

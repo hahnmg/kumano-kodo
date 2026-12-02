@@ -230,8 +230,8 @@ Typefaces
     Fraunces, Forest Instrument Sans, Ocean Sora, Violet Space Grotesk, Mono
     Inter.
 
-    One of ``, `Fraunces`, `Instrument Sans`, `Inter`, `Noto Sans JP`, `Sora`,
-    `Space Grotesk`, `Space Mono`.
+    One of ``, `Fraunces`, `Instrument Sans`, `Inter`, `Sora`, `Space Grotesk`,
+    `Space Mono`.
 
 .. confval:: kumanoKodo.font.body
     :name: kumanokodo-font-body
@@ -241,8 +241,8 @@ Typefaces
     Text typeface. Body text, captions, buttons. Empty: Caramel Inter, Forest
     Inter, Ocean Inter, Violet Inter, Mono Inter.
 
-    One of ``, `Fraunces`, `Instrument Sans`, `Inter`, `Noto Sans JP`, `Sora`,
-    `Space Grotesk`, `Space Mono`.
+    One of ``, `Fraunces`, `Instrument Sans`, `Inter`, `Sora`, `Space Grotesk`,
+    `Space Mono`.
 
 .. confval:: kumanoKodo.font.meta
     :name: kumanokodo-font-meta
@@ -252,8 +252,8 @@ Typefaces
     Label typeface. Small uppercase labels. Empty: Caramel Inter, Forest Inter,
     Ocean Inter, Violet Space Mono, Mono Inter.
 
-    One of ``, `Fraunces`, `Instrument Sans`, `Inter`, `Noto Sans JP`, `Sora`,
-    `Space Grotesk`, `Space Mono`.
+    One of ``, `Fraunces`, `Instrument Sans`, `Inter`, `Sora`, `Space Grotesk`,
+    `Space Mono`.
 
 .. confval:: kumanoKodo.font.displayWeight
     :name: kumanokodo-font-displayweight
