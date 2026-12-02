@@ -11,6 +11,10 @@ database:
     version: "11.8"
 use_dns_when_possible: true
 composer_root: typo3
+# Functional test instances stay in the container; syncing their thousands of files made a run take 30 minutes.
+upload_dirs:
+    - fileadmin
+    - typo3temp/var/tests
 composer_version: "2"
 web_environment: []
 fail_on_hook_fail: true

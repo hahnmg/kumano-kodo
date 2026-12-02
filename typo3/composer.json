@@ -49,7 +49,10 @@
 		"cs": "php-cs-fixer fix --dry-run --diff",
 		"cs:fix": "php-cs-fixer fix",
 		"phpstan": "phpstan analyse --no-progress --memory-limit=1G",
-		"test:functional": "typo3DatabaseDriver=pdo_sqlite phpunit -c Build/phpunit/FunctionalTests.xml",
+		"test:functional": [
+			"Composer\\Config::disableProcessTimeout",
+			"typo3DatabaseDriver=pdo_sqlite phpunit -c Build/phpunit/FunctionalTests.xml"
+		],
 		"demo:export": "Build/Scripts/demo-export.sh",
 		"starter:export": "Build/Scripts/starter-export.sh"
 	},
