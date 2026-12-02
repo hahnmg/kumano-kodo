@@ -186,6 +186,6 @@ placeholder clip made from four of the photos.
 
 ## License
 
-Code: GPL-2.0-or-later, as the TYPO3 core (`LICENSE`). Photos and video: CC BY
-4.0, © 2024 Alexander Hahn (`img/LICENSE.md`). Fonts: SIL Open Font License 1.1,
-one `OFL.txt` per family in `Resources/Public/Fonts`.
+Code: GPL-2.0-or-later, as the TYPO3 core (`LICENSE`). Photos and video:
+GPL-2.0-or-later as well, © 2024 Alexander Hahn (`img/LICENSE.md`). Fonts: SIL
+Open Font License 1.1, one `OFL.txt` per family in `Resources/Public/Fonts`.

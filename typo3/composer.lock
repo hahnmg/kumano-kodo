@@ -7513,7 +7513,7 @@
             "dist": {
                 "type": "path",
                 "url": "packages/theme_kumano_kodo",
-                "reference": "457697d65909cf4f50387d42414d1446c7e0fde5"
+                "reference": "c7795cd8f4547449f2fa72d83f783063a048d1f5"
             },
             "require": {
                 "typo3/cms-backend": "15.0.*@dev",
@@ -7527,7 +7527,7 @@
                 "typo3/cms-impexp": "Needed by kumano:starter:create",
                 "typo3/theme-kumano-kodo-demo": "The demo site, imported on installation"
             },
-            "type": "typo3-cms-extension",
+            "type": "typo3-cms-framework",
             "extra": {
                 "typo3/cms": {
                     "extension-key": "theme_kumano_kodo",
@@ -7544,7 +7544,7 @@
             "license": [
                 "GPL-2.0-or-later"
             ],
-            "description": "Kumano Kodo - A theme for TYPO3 sites, built from the Kumano Kodo design system",
+            "description": "TYPO3 Theme: \"Kumano Kodo\" - A theme for TYPO3 sites, built from the Kumano Kodo design system",
             "transport-options": {
                 "relative": true
             }

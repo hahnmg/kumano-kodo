@@ -20,9 +20,6 @@ earlier ones stay.
 
 ## Decided, to do
 
-- License headers in all PHP files; `original` and `date` in the English XLIFF
-  files; type `typo3-cms-framework` and the description in Camino's pattern.
-- Photos under GPL-2.0-or-later instead of CC BY 4.0.
 - The starter as a distribution of its own (`Initialisation/`), without the
   backend module and the command; next to the demo.
 - Noto Sans JP moves to `kumano-kodo/theme-extras`; Japanese falls back to the
@@ -39,6 +36,10 @@ earlier ones stay.
 - **TYPO3 v15**: development runs against the core main on PHP 8.5. news,
   b13/container and the Visual Editor do not support v15 yet, so
   `kumano-kodo/theme-extras` rests and is not installed.
+- **Core form**: PHP files carry the core's license header, the English XLIFF
+  files `original` and `date` as the core's check wants them, the theme is of
+  type `typo3-cms-framework` with Camino's description pattern.
+- **Photos**: GPL-2.0-or-later instead of CC BY 4.0, as the code.
 - **Demo**: stays as it is, three languages and all photos. Whether it is a
   package of its own or part of the theme, and whether the core takes the
   starter, Alexander settles with Benni Mack. The installer offers a choice only

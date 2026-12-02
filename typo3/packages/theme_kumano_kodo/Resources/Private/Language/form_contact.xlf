@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
-  <file source-language="en" datatype="plaintext" original="form_contact" product-name="theme_kumano_kodo">
+  <file source-language="en" datatype="plaintext" original="EXT:theme_kumano_kodo/Resources/Private/Language/form_contact.xlf" date="2026-12-02T00:00:00Z" product-name="theme_kumano_kodo">
     <body>
       <trans-unit id="kumano-contact.renderingOptions.submitButtonLabel">
         <source>Send</source>

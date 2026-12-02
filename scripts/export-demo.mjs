@@ -1479,7 +1479,7 @@ const walkForm = () => {
       .join('\n');
     return (
       `<?xml version="1.0" encoding="UTF-8"?>\n<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">\n` +
-      `  <file source-language="en"${lang === 'en' ? '' : ` target-language="${lang}"`} datatype="plaintext" original="form_walk" product-name="theme_kumano_kodo">\n    <body>\n${body}\n    </body>\n  </file>\n</xliff>\n`
+      `  <file source-language="en"${lang === 'en' ? '' : ` target-language="${lang}"`} datatype="plaintext" original="EXT:theme_kumano_kodo_demo/Resources/Private/Language/${lang === 'en' ? '' : `${lang}.`}form_walk.xlf" date="2026-12-02T00:00:00Z" product-name="theme_kumano_kodo_demo">\n    <body>\n${body}\n    </body>\n  </file>\n</xliff>\n`
     );
   };
   return { definition, xliff };

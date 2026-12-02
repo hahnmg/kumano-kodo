@@ -262,6 +262,8 @@ const contactFormLabelsOf = ({ ui }) => ({
   'kumano-contact.element.consent.properties.label': ui.contactConsent,
   'kumano-contact.finisher.Confirmation.message': ui.formSentText,
 });
+// The core checks original and date of every file; a fixed date keeps a rebuild free of changes.
+const xliffDate = '2026-12-02T00:00:00Z';
 const writeXliff = async (language, name, pick, { content, locales }, product = 'theme_kumano_kodo') => {
   const source = pick(content('en'));
   for (const locale of Object.keys(locales)) {
@@ -275,10 +277,12 @@ const writeXliff = async (language, name, pick, { content, locales }, product = 
           `      </trans-unit>`,
       )
       .join('\n');
+    const fileName = `${locale === 'en' ? '' : `${locale}.`}${name}.xlf`;
+    const original = `EXT:${product}/Resources/Private/Language/${fileName}`;
     const file =
       `<?xml version="1.0" encoding="UTF-8"?>\n<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">\n` +
-      `  <file source-language="en"${target} datatype="plaintext" original="${name}" product-name="${product}">\n    <body>\n${units}\n    </body>\n  </file>\n</xliff>\n`;
-    await writeFile(join(language, `${locale === 'en' ? '' : `${locale}.`}${name}.xlf`), file);
+      `  <file source-language="en"${target} datatype="plaintext" original="${original}" date="${xliffDate}" product-name="${product}">\n    <body>\n${units}\n    </body>\n  </file>\n</xliff>\n`;
+    await writeFile(join(language, fileName), file);
   }
 };
 const buildLabels = async (sources) => {
