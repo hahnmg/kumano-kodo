@@ -27,7 +27,7 @@ use TYPO3Fluid\Fluid\Core\Component\ComponentRenderer;
 final readonly class TrimComponentOutput
 {
     // The theme's collection and the demo's, which builds on it.
-    private const NAMESPACE_PREFIX = 'KumanoKodo\\';
+    private const NAMESPACE_PREFIX = 'TYPO3\\CMS\\ThemeKumanoKodo';
 
     public function __invoke(RenderComponentEvent $event): void
     {
