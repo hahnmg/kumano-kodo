@@ -33,14 +33,9 @@
 		"sort-packages": true
 	},
 	"require": {
-		"typo3/cms-backend": "15.0.*@dev",
-		"typo3/cms-core": "15.0.*@dev",
-		"typo3/cms-fluid": "15.0.*@dev",
-		"typo3/cms-frontend": "15.0.*@dev",
-		"typo3/cms-rte-ckeditor": "15.0.*@dev"
+		"typo3/cms-core": "15.0.*@dev"
 	},
 	"suggest": {
-		"typo3/cms-form": "Forms in the theme's markup",
 		"typo3/theme-kumano-kodo-demo": "The demo site, imported on installation",
 		"typo3/theme-kumano-kodo-starter": "Five pages to build a site on, imported on installation"
 	},
