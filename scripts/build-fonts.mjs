@@ -50,6 +50,8 @@ for (const [family, { axes, licence }] of Object.entries(families)) {
     css = css.replaceAll(url, name);
   }
   await writeFile(join(dir, 'font.css'), css);
-  await writeFile(join(dir, 'OFL.txt'), await get(`https://raw.githubusercontent.com/google/fonts/main/ofl/${licence}/OFL.txt`));
+  // Some upstream licences use CRLF, which the core's charset check rejects.
+  const ofl = await get(`https://raw.githubusercontent.com/google/fonts/main/ofl/${licence}/OFL.txt`);
+  await writeFile(join(dir, 'OFL.txt'), ofl.replaceAll('\r\n', '\n'));
   console.log(`${family}: ${urls.length} files, ${Math.round(bytes / 1024)} KB`);
 }
