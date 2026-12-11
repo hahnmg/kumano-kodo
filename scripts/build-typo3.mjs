@@ -134,6 +134,18 @@ const buildPartials = async () => {
           `<f:else>${sized(icon({ name, size: 9999 }))}</f:else></f:if></f:case>`,
       )
       .join('\n');
+    // The backend shows the same glyphs as a sprite: an <svg><use> keeps currentColor in light and dark mode.
+    const symbols = iconNames.map((name) =>
+      icon({ name })
+        .replace('<svg class="icon"', `<symbol id="${name}"`)
+        .replace(/ (?:width|height|aria-hidden)="[^"]*"/g, '')
+        .replace(/<\/svg>$/, '</symbol>'),
+    );
+    await mkdir(join(pkg, 'Resources/Public/Icons'), { recursive: true });
+    await writeFile(
+      join(pkg, 'Resources/Public/Icons/glyphs.svg'),
+      `<svg xmlns="http://www.w3.org/2000/svg"><!-- ${generated} -->\n${symbols.join('\n')}\n</svg>\n`,
+    );
     await mkdir(partials, { recursive: true });
     await component(
       'Icon',

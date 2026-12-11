@@ -43,57 +43,75 @@ return [
                     [
                         'label' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.clock',
                         'value' => 'clock',
+                        'icon' => 'kumano-glyph-clock',
                     ],
                     [
                         'label' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.phone',
                         'value' => 'phone',
+                        'icon' => 'kumano-glyph-phone',
                     ],
                     [
                         'label' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.mail',
                         'value' => 'mail',
+                        'icon' => 'kumano-glyph-mail',
                     ],
                     [
                         'label' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.map-pin',
                         'value' => 'map-pin',
+                        'icon' => 'kumano-glyph-map-pin',
                     ],
                     [
                         'label' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.home',
                         'value' => 'home',
+                        'icon' => 'kumano-glyph-home',
                     ],
                     [
                         'label' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.file',
                         'value' => 'file',
+                        'icon' => 'kumano-glyph-file',
                     ],
                     [
                         'label' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.search',
                         'value' => 'search',
+                        'icon' => 'kumano-glyph-search',
                     ],
                     [
                         'label' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.chevron-down',
                         'value' => 'chevron-down',
+                        'icon' => 'kumano-glyph-chevron-down',
                     ],
                     [
                         'label' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.alert',
                         'value' => 'alert',
+                        'icon' => 'kumano-glyph-alert',
                     ],
                     [
                         'label' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.arrow-right',
                         'value' => 'arrow-right',
+                        'icon' => 'kumano-glyph-arrow-right',
                     ],
                     [
                         'label' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.sun',
                         'value' => 'sun',
+                        'icon' => 'kumano-glyph-sun',
                     ],
                     [
                         'label' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.close',
                         'value' => 'close',
+                        'icon' => 'kumano-glyph-close',
                     ],
                     [
                         'label' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.download',
                         'value' => 'download',
+                        'icon' => 'kumano-glyph-download',
                     ],
                 ],
                 'default' => 'clock',
+                'fieldWizard' => [
+                    'selectIcons' => [
+                        'disabled' => false,
+                    ],
+                ],
             ],
             'description' => 'theme_kumano_kodo.backend_fields:tx_themekumanokodo_fact.icon.description',
         ],
