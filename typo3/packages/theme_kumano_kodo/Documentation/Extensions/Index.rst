@@ -10,14 +10,14 @@ Core
 ====
 
 Search (indexed_search)
-    A magnifier in the header opens the search; results show like the Media
-    List. The header finds the search page by its plugin, or by the setting
-    Search page.
+    A magnifier in the header opens the search; with the set Kumano Kodo ·
+    Search, results show like the Media List. The header finds the search page
+    by its plugin, or by the setting Search page.
 
 Login (felogin)
-    The Login Form with its failed and logged-in states. Redirect after login
-    and logout through the plugin's redirect settings; the logout goes straight
-    to the logout target.
+    With the set Kumano Kodo · Login, the Login Form with its failed and
+    logged-in states. Redirect after login and logout through the plugin's
+    redirect settings; the logout goes straight to the logout target.
 
 Forms (form)
     Every element type of the form framework is styled, from text fields to file

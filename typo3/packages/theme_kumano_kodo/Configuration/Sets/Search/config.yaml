@@ -1,0 +1,6 @@
+name: typo3/theme-kumano-kodo-search
+label: 'Kumano Kodo · Search'
+dependencies:
+  - typo3/theme-kumano-kodo
+optionalDependencies:
+  - typo3/indexed-search

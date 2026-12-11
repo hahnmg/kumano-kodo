@@ -11,7 +11,7 @@ ExtensionManagementUtility::addRecordType(
         'label' => 'theme_kumano_kodo.backend_fields:tt_content.CType.kumano_facts',
         'description' => 'theme_kumano_kodo.backend_fields:tt_content.CType.kumano_facts.description',
         'value' => 'kumano_facts',
-        'icon' => 'kumano-facts',
+        'icon' => 'theme-kumano-kodo-facts',
         'group' => 'kumano_lists',
     ],
     'tx_themekumanokodo_variant, --palette--;theme_kumano_kodo.backend_fields:palettes.heading;kumanoHeading_full, tx_themekumanokodo_facts, --div--;core.form.tabs:appearance, --palette--;;frames, tx_themekumanokodo_columns',

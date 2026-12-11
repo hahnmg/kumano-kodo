@@ -11,7 +11,7 @@ ExtensionManagementUtility::addRecordType(
         'label' => 'theme_kumano_kodo_demo.journal_fields:tt_content.CType.kumano_chapter',
         'description' => 'theme_kumano_kodo_demo.journal_fields:tt_content.CType.kumano_chapter.description',
         'value' => 'kumano_chapter',
-        'icon' => 'kumano-chapter',
+        'icon' => 'theme-kumano-kodo-chapter',
         'group' => 'kumano_journal',
     ],
     '--palette--;theme_kumano_kodo.backend_fields:palettes.heading;kumanoHeading_eyebrow, bodytext, --div--;core.form.tabs:images, image, --div--;core.form.tabs:appearance, --palette--;;frames',

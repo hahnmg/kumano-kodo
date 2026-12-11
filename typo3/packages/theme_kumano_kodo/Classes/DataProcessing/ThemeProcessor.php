@@ -30,6 +30,7 @@ use TYPO3\CMS\ThemeKumanoKodo\Theme\SiteLogo;
 use TYPO3\CMS\ThemeKumanoKodo\Theme\ThemePresets;
 
 // Theme site settings become custom properties over the chosen theme; empty ones keep the theme's value.
+/** @internal */
 final class ThemeProcessor implements DataProcessorInterface
 {
     private const ROLES = ['paper', 'surface', 'sunk', 'ink', 'muted', 'line', 'hair', 'secondary', 'accent'];

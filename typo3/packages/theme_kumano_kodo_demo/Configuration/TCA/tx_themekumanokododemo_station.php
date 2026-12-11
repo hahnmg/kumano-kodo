@@ -20,7 +20,7 @@ return [
             'disabled' => 'hidden',
         ],
         'typeicon_classes' => [
-            'default' => 'kumano-station',
+            'default' => 'theme-kumano-kodo-station',
         ],
         'security' => [
             'ignoreWebMountRestriction' => true,

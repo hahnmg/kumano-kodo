@@ -22,6 +22,7 @@ use TYPO3\CMS\Core\Resource\FileRepository;
 use TYPO3\CMS\Core\Resource\Security\SvgSanitizer;
 
 // The logo uploaded on the site's root page, as inline markup; '' when none is set.
+/** @internal */
 final class SiteLogo
 {
     private const GROUPS = ['bird' => 'logo-bird', 'text' => 'logo-text'];

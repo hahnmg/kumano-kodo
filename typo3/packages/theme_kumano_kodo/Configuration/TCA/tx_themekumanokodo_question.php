@@ -20,7 +20,7 @@ return [
             'disabled' => 'hidden',
         ],
         'typeicon_classes' => [
-            'default' => 'kumano-question',
+            'default' => 'theme-kumano-kodo-question',
         ],
         'security' => [
             'ignoreWebMountRestriction' => true,

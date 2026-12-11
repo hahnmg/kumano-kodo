@@ -20,7 +20,7 @@ return [
             'disabled' => 'hidden',
         ],
         'typeicon_classes' => [
-            'default' => 'kumano-day-mark',
+            'default' => 'theme-kumano-kodo-day-mark',
         ],
         'security' => [
             'ignoreWebMountRestriction' => true,

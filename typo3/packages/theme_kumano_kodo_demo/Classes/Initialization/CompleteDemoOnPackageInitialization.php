@@ -29,6 +29,7 @@ use TYPO3\CMS\ThemeKumanoKodoDemo\WalkForm;
 
 // The core remaps only the root page of an imported site; its error pages and page settings would still point at
 // the exported uids. EXT:form keeps impexp from writing form records, so the walk form is stored again.
+/** @internal */
 final readonly class CompleteDemoOnPackageInitialization
 {
     private const PAGE_SETTINGS = ['kumanoKodo.newsletter.target', 'kumanoKodo.search.page', 'kumanoKodo.privacy.page'];

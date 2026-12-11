@@ -1,5 +1,8 @@
 name: typo3/theme-kumano-kodo-demo
 label: 'Kumano Kodo · Demo'
-# What the demo site uses: the theme, and the journal's page layout and elements from this package.
+# What the demo site uses: the theme with its search and login templates, and the journal's page layout and elements
+# from this package.
 dependencies:
   - typo3/theme-kumano-kodo
+  - typo3/theme-kumano-kodo-search
+  - typo3/theme-kumano-kodo-login

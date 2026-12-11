@@ -24,6 +24,7 @@ use TYPO3\CMS\Frontend\ContentObject\DataProcessorInterface;
 use TYPO3\CMS\Frontend\Page\PageInformation;
 
 // JSON-LD for the site, the page and its trail, built only from what TYPO3 already holds (forge.typo3.org/issues/110854).
+/** @internal */
 final class StructuredDataProcessor implements DataProcessorInterface
 {
     public function process(ContentObjectRenderer $cObj, array $contentObjectConfiguration, array $processorConfiguration, array $processedData): array

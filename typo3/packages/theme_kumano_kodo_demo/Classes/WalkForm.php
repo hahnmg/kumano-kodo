@@ -27,6 +27,7 @@ use TYPO3\CMS\Form\Command\TransferFormDefinitionCommand;
 // The demo form shows a content element by uid, and uids change with every build and import. Its definition is a
 // template in the package, stored in the form database by the build and again after an import: EXT:form keeps
 // impexp from writing form records.
+/** @internal */
 final readonly class WalkForm
 {
     public const TEMPLATE = 'EXT:theme_kumano_kodo_demo/Resources/Private/Forms/walk.form.yaml';

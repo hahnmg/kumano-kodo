@@ -1,0 +1,6 @@
+name: typo3/theme-kumano-kodo-login
+label: 'Kumano Kodo · Login'
+dependencies:
+  - typo3/theme-kumano-kodo
+optionalDependencies:
+  - typo3/felogin

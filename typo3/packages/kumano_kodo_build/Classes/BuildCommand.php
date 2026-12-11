@@ -31,6 +31,9 @@ final class BuildCommand extends Command
     private const SITE = 'kumano-kodo';
     private const LANGUAGES = ['de' => 1, 'ja' => 2];
 
+    /** Elements that take videos as well keep their files in assets, as the core's Text & Media does. */
+    private const ASSET_FIELDS = ['kumano_text_image' => 'assets', 'kumano_images' => 'assets'];
+
     /** Inline fields of content elements and pages, and the item table each holds. */
     private const ITEMS = [
         'tx_themekumanokodo_entries' => 'tx_themekumanokodo_entry',
@@ -342,7 +345,7 @@ final class BuildCommand extends Command
         }
         $data = ['tt_content' => ['NEWce' => $fields]];
         if ($element['image'] ?? []) {
-            $data['tt_content']['NEWce']['image'] = $this->references($data, $element['image'], $pid);
+            $data['tt_content']['NEWce'][$this->fileField($element)] = $this->references($data, $element['image'], $pid);
         }
         foreach ($element['media']['en'] ?? [] as $i => $slug) {
             $data['sys_file_reference']['NEWfile' . $i] = ['pid' => $pid, 'uid_local' => $this->files[$slug]];
@@ -374,6 +377,11 @@ final class BuildCommand extends Command
         return $count;
     }
 
+    private function fileField(array $element): string
+    {
+        return self::ASSET_FIELDS[$element['type']] ?? 'image';
+    }
+
     // Translating a container translates its children (EXT:container); their texts are set afterwards.
     private function translateElement(array $element, int $uid, int $language, string $code): void
     {
@@ -385,7 +393,7 @@ final class BuildCommand extends Command
         }
         $this->translate('tt_content', $uid, $language, $fields);
         if ($element['image'] ?? []) {
-            $this->syncInline('tt_content', $uid, 'image', $language);
+            $this->syncInline('tt_content', $uid, $this->fileField($element), $language);
         }
         if ($element['media'] ?? []) {
             $this->syncInline('tt_content', $uid, 'media', $language);

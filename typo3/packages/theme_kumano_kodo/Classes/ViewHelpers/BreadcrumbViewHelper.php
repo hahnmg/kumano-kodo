@@ -24,6 +24,7 @@ use TYPO3Fluid\Fluid\Core\ViewHelper\AbstractViewHelper;
 
 // The page's breadcrumb as the page template gets it, for plugins that show a record on a page of their own:
 // a news detail ends with the news title instead of the page title.
+/** @internal */
 final class BreadcrumbViewHelper extends AbstractViewHelper
 {
     private const SKIPPED_DOKTYPES = [PageRepository::DOKTYPE_SYSFOLDER, PageRepository::DOKTYPE_SPACER];

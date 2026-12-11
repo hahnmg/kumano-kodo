@@ -24,6 +24,7 @@ use TYPO3\CMS\Frontend\ContentObject\DataProcessorInterface;
 
 // Sections without container elements: an element that continues the section above joins it. Two areas of a page
 // layout side by side (rows) render their elements bare in one row.
+/** @internal */
 final class SectionsProcessor implements DataProcessorInterface
 {
     /** @var array<int, true> uids of the elements a group or row renders, which therefore render bare */

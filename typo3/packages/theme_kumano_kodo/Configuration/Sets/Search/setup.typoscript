@@ -1,0 +1,5 @@
+plugin.tx_indexedsearch.view {
+  templateRootPaths.20 = EXT:theme_kumano_kodo/Resources/Private/Extensions/IndexedSearch/Templates/
+  partialRootPaths.20 = EXT:theme_kumano_kodo/Resources/Private/Extensions/IndexedSearch/Partials/
+  partialRootPaths.30 = EXT:theme_kumano_kodo/Resources/Private/Templates/Partials/
+}

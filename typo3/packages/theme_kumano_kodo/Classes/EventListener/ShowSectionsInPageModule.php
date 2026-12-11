@@ -22,10 +22,11 @@ use TYPO3\CMS\Core\Attribute\AsEventListener;
 use TYPO3\CMS\Core\Localization\LanguageService;
 
 // A section exists only in the elements' fields, so the page module names it on every element that joins one.
+/** @internal */
 #[AsEventListener]
 final readonly class ShowSectionsInPageModule
 {
-    private const LABELS = 'LLL:EXT:theme_kumano_kodo/Resources/Private/Language/backend_fields.xlf:';
+    private const LABELS = 'theme_kumano_kodo.backend_fields:';
 
     public function __invoke(AfterPageContentPreviewRenderedEvent $event): void
     {

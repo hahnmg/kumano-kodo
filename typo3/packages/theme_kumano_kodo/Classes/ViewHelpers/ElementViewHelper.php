@@ -20,6 +20,7 @@ namespace TYPO3\CMS\ThemeKumanoKodo\ViewHelpers;
 use TYPO3Fluid\Fluid\Core\ViewHelper\AbstractViewHelper;
 
 // Leaves out empty attributes like attrs() in src/lib/html.ts; flags are attributes without a value.
+/** @internal */
 final class ElementViewHelper extends AbstractViewHelper
 {
     protected $escapeOutput = false;

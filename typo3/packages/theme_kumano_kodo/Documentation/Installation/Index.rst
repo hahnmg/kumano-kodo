@@ -23,9 +23,14 @@ theme. Sets for third-party extensions such as news come with the package
 `kumano-kodo/theme-extras` (:ref:`extensions`).
 
 `typo3/theme-kumano-kodo` · Kumano Kodo
-    The theme. It loads fluid_styled_content, felogin, indexed_search, form and
-    the sitemap of seo before itself where they are installed; none of them is
-    required.
+    The theme. It loads fluid_styled_content, form and the sitemap of seo before
+    itself where they are installed; none of them is required.
+
+`typo3/theme-kumano-kodo-search` · Kumano Kodo · Search
+    The search results of indexed_search in the theme's markup.
+
+`typo3/theme-kumano-kodo-login` · Kumano Kodo · Login
+    The login form of felogin in the theme's markup.
 
 The demo
 ========
@@ -42,8 +47,8 @@ pages, photos, a search page, a contact form and a log-in with a published
 account (user `pilgrim`, password `Kumano-Kodo-2024`) that leads to a page only
 logged-in visitors see. Unknown addresses answer with its page "Page not found".
 The package brings the set Kumano Kodo · Demo (`typo3/theme-kumano-kodo-demo`)
-with the journal's own page layout Journal and its elements Route map and
-Chapter, and needs impexp and form.
+with the search and login sets, the journal's own page layout Journal and its
+elements Route map and Chapter, and needs impexp and form.
 
 The starter
 ===========

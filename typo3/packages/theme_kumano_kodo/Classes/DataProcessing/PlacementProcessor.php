@@ -22,6 +22,7 @@ use TYPO3\CMS\Frontend\ContentObject\DataProcessorInterface;
 
 // An element renders bare inside a page's group, in the frame columns, or in a container that names its
 // parent field (parentField), so the theme itself knows no container extension.
+/** @internal */
 final readonly class PlacementProcessor implements DataProcessorInterface
 {
     public function __construct(private SectionsProcessor $sections) {}

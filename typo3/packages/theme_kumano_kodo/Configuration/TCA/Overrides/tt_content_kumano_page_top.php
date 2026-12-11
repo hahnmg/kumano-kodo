@@ -11,7 +11,7 @@ ExtensionManagementUtility::addRecordType(
         'label' => 'theme_kumano_kodo.backend_fields:tt_content.CType.kumano_page_top',
         'description' => 'theme_kumano_kodo.backend_fields:tt_content.CType.kumano_page_top.description',
         'value' => 'kumano_page_top',
-        'icon' => 'kumano-page-top',
+        'icon' => 'theme-kumano-kodo-page-top',
         'group' => 'kumano_text',
     ],
     'tx_themekumanokodo_variant, --palette--;theme_kumano_kodo.backend_fields:palettes.heading;kumanoHeading_eyebrow, bodytext, tx_themekumanokodo_meta, tx_themekumanokodo_facts, tx_themekumanokodo_links, --div--;core.form.tabs:images, image, tx_themekumanokodo_entries, --div--;core.form.tabs:appearance, --palette--;;frames',

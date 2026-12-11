@@ -1,7 +1,7 @@
 <html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" xmlns:k="http://typo3.org/ns/TYPO3/CMS/ThemeKumanoKodo/ViewHelpers" xmlns:kk="http://typo3.org/ns/TYPO3/CMS/ThemeKumanoKodo/Components" data-namespace-typo3-fluid="true">
 <f:layout name="Content/Default"/>
 <f:section name="Main">
-    <f:variable name="media" value="{k:media(items: record.image)}"/>
+    <f:variable name="media" value="{k:media(items: record.assets)}"/>
     <f:variable name="first" value="{media -> f:first()}"/>
     <f:comment>The element's text is the caption; without it the first image's description, for a video its poster's.</f:comment>
     <f:if condition="{record.bodytext}">

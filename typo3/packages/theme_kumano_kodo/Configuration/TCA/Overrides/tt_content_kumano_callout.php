@@ -11,7 +11,7 @@ ExtensionManagementUtility::addRecordType(
         'label' => 'theme_kumano_kodo.backend_fields:tt_content.CType.kumano_callout',
         'description' => 'theme_kumano_kodo.backend_fields:tt_content.CType.kumano_callout.description',
         'value' => 'kumano_callout',
-        'icon' => 'kumano-callout',
+        'icon' => 'theme-kumano-kodo-callout',
         'group' => 'kumano_text',
     ],
     'tx_themekumanokodo_variant, --palette--;theme_kumano_kodo.backend_fields:palettes.heading;kumanoHeading_eyebrow, bodytext, tx_themekumanokodo_links, --div--;core.form.tabs:appearance, --palette--;;frames',

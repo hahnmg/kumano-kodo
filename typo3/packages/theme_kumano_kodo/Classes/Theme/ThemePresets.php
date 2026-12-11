@@ -18,6 +18,7 @@ declare(strict_types=1);
 namespace TYPO3\CMS\ThemeKumanoKodo\Theme;
 
 // themes.json is written by `npm run build:typo3` from the Figma variables.
+/** @internal */
 final class ThemePresets
 {
     private ?array $data = null;

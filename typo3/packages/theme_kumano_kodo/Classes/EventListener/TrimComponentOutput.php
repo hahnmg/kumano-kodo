@@ -23,6 +23,7 @@ use TYPO3Fluid\Fluid\Core\Component\ComponentRenderer;
 
 // Components are written one tag per line; the line breaks around a component would render as spaces beside
 // an inline one, such as an icon in a link. Trimming them keeps the templates readable and the output exact.
+/** @internal */
 #[AsEventListener]
 final readonly class TrimComponentOutput
 {

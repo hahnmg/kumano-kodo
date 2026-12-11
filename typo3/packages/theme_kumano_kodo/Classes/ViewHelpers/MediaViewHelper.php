@@ -22,6 +22,7 @@ use TYPO3Fluid\Fluid\Core\ViewHelper\AbstractViewHelper;
 
 // The files of an image field as the theme shows them: images as they are, a video as {video, poster, width, height}.
 // An image right after a video is its poster; YouTube and Vimeo fall back to their own preview.
+/** @internal */
 final class MediaViewHelper extends AbstractViewHelper
 {
     private const ONLINE = ['youtube', 'vimeo'];

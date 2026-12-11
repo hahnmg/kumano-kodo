@@ -21,7 +21,7 @@ return [
             'fe_group' => 'fe_group',
         ],
         'typeicon_classes' => [
-            'default' => 'kumano-entry',
+            'default' => 'theme-kumano-kodo-entry',
         ],
         'security' => [
             'ignoreWebMountRestriction' => true,

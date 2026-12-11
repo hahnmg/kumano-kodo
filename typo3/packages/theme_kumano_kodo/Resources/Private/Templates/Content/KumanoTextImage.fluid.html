@@ -8,7 +8,7 @@
     <f:variable name="body">
         <kk:textMedia
             title="{record -> f:render.text(field: 'header')}"
-            image="{k:media(items: record.image) -> f:first()}"
+            image="{k:media(items: record.assets) -> f:first()}"
             imageSide="{f:if(condition: '{data.imageorient} == 25', then: 'right', else: 'left')}"
             linkLabel="{linkLabel}"
             href="{f:if(condition: link, then: '{f:uri.typolink(parameter: link.link)}')}"

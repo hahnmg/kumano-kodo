@@ -11,10 +11,10 @@ ExtensionManagementUtility::addRecordType(
         'label' => 'theme_kumano_kodo.backend_fields:tt_content.CType.kumano_images',
         'description' => 'theme_kumano_kodo.backend_fields:tt_content.CType.kumano_images.description',
         'value' => 'kumano_images',
-        'icon' => 'kumano-images',
+        'icon' => 'theme-kumano-kodo-images',
         'group' => 'kumano_text',
     ],
-    'tx_themekumanokodo_variant, --palette--;theme_kumano_kodo.backend_fields:palettes.heading;kumanoHeading_full, bodytext, --div--;core.form.tabs:images, image, --div--;core.form.tabs:appearance, --palette--;;frames',
+    'tx_themekumanokodo_variant, --palette--;theme_kumano_kodo.backend_fields:palettes.heading;kumanoHeading_full, bodytext, --div--;core.form.tabs:media, assets, --div--;core.form.tabs:appearance, --palette--;;frames',
     [
         'columnsOverrides' => [
             'tx_themekumanokodo_variant' => [
@@ -41,7 +41,7 @@ ExtensionManagementUtility::addRecordType(
                     'default' => 'figure',
                 ],
             ],
-            'image' => [
+            'assets' => [
                 'description' => 'theme_kumano_kodo.backend_fields:tt_content.image.description.video',
                 'config' => [
                     'allowed' => 'common-image-types,mp4,webm,youtube,vimeo',

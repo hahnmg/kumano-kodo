@@ -17,7 +17,9 @@ return [
         'enablecolumns' => [
             'disabled' => 'hidden',
         ],
-        'typeicon_classes' => ['default' => 'kumano-nav-column'],
+        'typeicon_classes' => [
+            'default' => 'theme-kumano-kodo-nav-column',
+        ],
         'security' => [
             'ignoreWebMountRestriction' => true,
             'ignoreRootLevelRestriction' => true,
