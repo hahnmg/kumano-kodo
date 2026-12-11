@@ -1,4 +1,4 @@
-import { attrs, esc, fill, img, type Image } from '../../src/lib/html';
+import { attrs, esc, img, type Image } from '../../src/lib/html';
 import { button } from './button.markup';
 import { checkbox } from './checkbox.markup';
 import { icon } from './icon.markup';
@@ -16,7 +16,7 @@ export const videoSource = ({ video, alt }: VideoImage): string =>
   `</template>`;
 
 export interface VideoConsentLabels {
-  // %1$s is the provider.
+  // %1$s is the provider; src/scripts/video.ts fills it in.
   text: string;
   remember: string;
   load: string;
@@ -24,31 +24,26 @@ export interface VideoConsentLabels {
 }
 
 // Asked before a provider's player loads, as that sends the visitor's address to the provider; a ticked box keeps
-// the answer for every external video (src/scripts/video.ts).
-export const videoConsent = (provider: string, labels: VideoConsentLabels): string =>
+// the answer for every external video (src/scripts/video.ts). Once per page.
+export const videoConsent = (labels: VideoConsentLabels): string =>
   `<template class="video-consent-source"><div class="video-consent" role="group"${attrs({ 'aria-label': labels.load })}>` +
-  `<p class="video-consent-text type-small">${esc(fill(labels.text, provider))}` +
+  `<p class="video-consent-text type-small"><span class="video-consent-message">${esc(labels.text)}</span>` +
   (labels.privacy ? ` <a${attrs({ href: labels.privacy.href })}>${esc(labels.privacy.label)}</a>` : '') +
   `</p>` +
   checkbox({ label: labels.remember, name: 'video-consent-remember' }) +
   button({ label: labels.load }) +
   `</div></template>`;
 
-export const consentFor = (image: VideoImage, labels?: VideoConsentLabels): string =>
-  image.video.provider && labels ? videoConsent(image.video.provider, labels) : '';
+// As TYPO3 names the source: its file extension, which tells video.ts whether to ask.
+export const videoType = (image: VideoImage): string => image.video.type.split('/')[1];
 
 export const playBadge = (): string => `<span class="video-badge" aria-hidden="true">${icon({ name: 'play', size: 24 })}</span>`;
 
 // The image as poster with a play button, in the video's format; the player opens in its place. `box` passes the
 // element's own class, where its layout hangs on it (Text & Media).
-export const videoPoster = (
-  image: VideoImage,
-  play: string,
-  { box = '', sizes, consent }: { box?: string; sizes?: string; consent?: VideoConsentLabels } = {},
-): string =>
-  `<div class="${box ? `video ${box}` : 'video'}" style="aspect-ratio: ${image.video.width} / ${image.video.height}">` +
+export const videoPoster = (image: VideoImage, play: string, { box = '', sizes }: { box?: string; sizes?: string } = {}): string =>
+  `<div class="${box ? `video ${box}` : 'video'}" data-video="${videoType(image)}" style="aspect-ratio: ${image.video.width} / ${image.video.height}">` +
   img(image, 'video-poster', sizes) +
   `<button class="video-play" type="button" aria-label="${esc(play)}">${icon({ name: 'play', size: 28 })}</button>` +
   videoSource(image) +
-  consentFor(image, consent) +
   `</div>`;

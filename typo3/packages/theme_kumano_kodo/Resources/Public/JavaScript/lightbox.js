@@ -1,4 +1,4 @@
-import { i as e, r as t } from "./video-B96lhCtT.js";
+import { i as e, r as t } from "./video-BLJUrWFd.js";
 //#region src/scripts/lightbox.ts
 var n = {
 	close: "Close",

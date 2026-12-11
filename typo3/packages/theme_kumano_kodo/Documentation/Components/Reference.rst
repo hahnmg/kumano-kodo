@@ -1217,8 +1217,8 @@ kk:videoConsent
 ===============
 
 The question asked before a YouTube or Vimeo player loads, as that sends the
-visitor's address to the provider. It waits in a template for the play button;
-own video files need none and get nothing.
+visitor's address to the provider. The page layout renders it once, in a
+template; video.js names the provider. An own page layout needs it too.
 
 ..  list-table::
     :header-rows: 1
@@ -1226,6 +1226,6 @@ own video files need none and get nothing.
     *   - Argument
         - Type
         - Meaning
-    *   - ``video``
-        - object, required
-        - The video file or reference.
+    *   - ``privacy``
+        - int
+        - The privacy page, linked from the question.

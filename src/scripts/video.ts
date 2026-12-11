@@ -37,14 +37,21 @@ export const setExternalAllowed = (allowed: boolean): void => {
   }
 };
 
-// A provider's player waits for the visitor's yes; own files and an earlier "always" start at once.
-export const withConsent = (source: ParentNode, host: HTMLElement, start: () => void): void => {
-  const notice = source.querySelector<HTMLTemplateElement>('template.video-consent-source');
+// The providers whose player sends the visitor's address away, by the source's data-video (the file extension).
+const providers: Record<string, string> = { youtube: 'YouTube', vimeo: 'Vimeo' };
+
+// A provider's player waits for the visitor's yes; own files and an earlier "always" start at once. The question
+// is in the page once, as a template; its %1$s takes the provider.
+export const withConsent = (source: HTMLElement, host: HTMLElement, start: () => void): void => {
+  const provider = providers[source.dataset.video ?? ''];
+  const notice = provider ? source.ownerDocument.querySelector<HTMLTemplateElement>('template.video-consent-source') : null;
   const panel = notice?.content.firstElementChild?.cloneNode(true);
   if (!(panel instanceof HTMLElement) || externalAllowed()) {
     start();
     return;
   }
+  const message = panel.querySelector('.video-consent-message');
+  if (message) message.textContent = (message.textContent ?? '').replaceAll('%1$s', provider);
   host.append(panel);
   const load = panel.querySelector<HTMLButtonElement>('.button');
   load?.addEventListener('click', () => {

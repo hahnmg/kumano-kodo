@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/html-vite';
 import { asExternalVideo, asVideo } from '../content/videos';
 import { paths } from '../content/paths';
 import { content } from '../templates/content';
-import { videoPoster, type VideoConsentLabels } from './video.markup';
+import { videoConsent, videoPoster, type VideoConsentLabels } from './video.markup';
 
 const frame = (html: string) => `<div style="max-width:765px">${html}</div>`;
 
@@ -29,7 +29,7 @@ export const Video: StoryObj = {};
 export const External: StoryObj = {
   render: (_, { globals }) => {
     const { photos, ui } = content(globals.locale);
-    return frame(videoPoster(asExternalVideo(photos['sea-of-clouds']), ui.playVideo, { consent: consentLabels(ui) }));
+    return frame(videoPoster(asExternalVideo(photos['sea-of-clouds']), ui.playVideo) + videoConsent(consentLabels(ui)));
   },
 };
 
@@ -38,9 +38,13 @@ export const ExternalAsked: StoryObj = {
   name: 'External, asked',
   render: (_, { globals }) => {
     const { photos, ui } = content(globals.locale);
-    const html = videoPoster(asExternalVideo(photos['sea-of-clouds']), ui.playVideo, { consent: consentLabels(ui) })
+    const video = asExternalVideo(photos['sea-of-clouds']);
+    const panel = videoConsent(consentLabels(ui))
+      .replace(/^<template[^>]*>|<\/template>$/g, '')
+      .replaceAll('%1$s', video.video.provider ?? '');
+    const html = videoPoster(video, ui.playVideo)
       .replace('<div class="video"', '<div class="video" data-playing')
-      .replace(/<template class="video-consent-source">([\s\S]*)<\/template>/, '$1');
+      .replace(/<\/div>$/, `${panel}</div>`);
     return `<div style="max-width:358px">${html}</div>`;
   },
 };

@@ -12,7 +12,7 @@
 <f:argument name="sizes" type="string" optional="{true}" default="(width <= 900px) 100vw, 50vw" description="As for image."/>
 
 <f:asset.script identifier="kumano-video" src="EXT:theme_kumano_kodo/Resources/Public/JavaScript/video.js" type="module"/>
-<div class="video{f:if(condition: class, then: ' {class}')}" style="aspect-ratio: {width} / {height}">
+<div class="video{f:if(condition: class, then: ' {class}')}" data-video="{video.extension}" style="aspect-ratio: {width} / {height}">
     <f:if condition="{poster}">
         <kk:image image="{poster}" class="video-poster" sizes="{sizes}"/>
     </f:if>
@@ -22,6 +22,5 @@
     <template class="video-source">
         <f:media file="{video}" width="{width}" height="{height}" class="video-player"/>
     </template>
-    <kk:videoConsent video="{video}"/>
 </div>
 </html>

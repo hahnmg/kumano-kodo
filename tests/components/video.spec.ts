@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { bindLightbox } from '../../src/scripts/lightbox';
 import { bindMediaConsent, bindVideos, externalAllowed } from '../../src/scripts/video';
-import { videoPoster } from '../../stories/atoms/video.markup';
+import { videoConsent, videoPoster } from '../../stories/atoms/video.markup';
 import { asExternalVideo, asVideo } from '../../stories/content/videos';
 import { mediaConsent } from '../../stories/molecules/media-consent.markup';
 import { figure } from '../../stories/molecules/figure.markup';
@@ -58,7 +58,7 @@ describe('video', () => {
   describe('from a provider', () => {
     afterEach(() => localStorage.clear());
     const ask = (): HTMLElement => {
-      document.body.innerHTML = videoPoster(external, 'Video abspielen', { consent });
+      document.body.innerHTML = videoPoster(external, 'Video abspielen') + videoConsent(consent);
       unbind.push(bindVideos(document));
       document.querySelector<HTMLButtonElement>('.video-play')!.click();
       return document.querySelector<HTMLElement>('.video > .video-consent')!;
@@ -69,6 +69,13 @@ describe('video', () => {
       expect(panel.textContent).toContain('Lädt von YouTube.');
       expect(document.querySelector('iframe')).toBeNull();
       expect(document.activeElement?.textContent).toBe('Video laden');
+    });
+    it('never asks for an own file, though the question is in the page', () => {
+      document.body.innerHTML = videoPoster(poster, 'Video abspielen') + videoConsent(consent);
+      unbind.push(bindVideos(document));
+      document.querySelector<HTMLButtonElement>('.video-play')!.click();
+      expect(document.querySelector('.video > .video-consent')).toBeNull();
+      expect(document.querySelector('.video-stage video')).not.toBeNull();
     });
     it('loads on the yes and remembers it only when asked to', () => {
       ask().querySelector<HTMLButtonElement>('.button')!.click();
@@ -83,7 +90,7 @@ describe('video', () => {
       expect(document.querySelector('.video-stage iframe')).not.toBeNull();
     });
     it('asks in the lightbox too', () => {
-      document.body.innerHTML = gallery({ images: [external], labels, consent });
+      document.body.innerHTML = gallery({ images: [external], labels }) + videoConsent(consent);
       unbind.push(bindLightbox(document));
       document.querySelector<HTMLAnchorElement>('a[data-lightbox]')!.click();
       const player = document.querySelector('dialog.lightbox .lightbox-player')!;

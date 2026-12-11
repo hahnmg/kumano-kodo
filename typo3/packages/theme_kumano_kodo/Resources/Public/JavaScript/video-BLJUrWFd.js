@@ -20,37 +20,41 @@ var e = (e) => {
 	try {
 		e ? localStorage.setItem(t, "allow") : localStorage.removeItem(t);
 	} catch {}
-}, i = (e, t, i) => {
-	let a = e.querySelector("template.video-consent-source")?.content.firstElementChild?.cloneNode(!0);
-	if (!(a instanceof HTMLElement) || n()) {
-		i();
+}, i = {
+	youtube: "YouTube",
+	vimeo: "Vimeo"
+}, a = (e, t, a) => {
+	let o = i[e.dataset.video ?? ""], s = (o ? e.ownerDocument.querySelector("template.video-consent-source") : null)?.content.firstElementChild?.cloneNode(!0);
+	if (!(s instanceof HTMLElement) || n()) {
+		a();
 		return;
 	}
-	t.append(a);
-	let o = a.querySelector(".button");
-	o?.addEventListener("click", () => {
-		a.querySelector(".choice-input")?.checked && r(!0), a.remove(), i();
-	}), o?.focus();
-}, a = (t) => {
+	let c = s.querySelector(".video-consent-message");
+	c && (c.textContent = (c.textContent ?? "").replaceAll("%1$s", o)), t.append(s);
+	let l = s.querySelector(".button");
+	l?.addEventListener("click", () => {
+		s.querySelector(".choice-input")?.checked && r(!0), s.remove(), a();
+	}), l?.focus();
+}, o = (t) => {
 	let n = t.querySelector("template.video-source");
-	!n || "playing" in t.dataset || (t.dataset.playing = "", i(t, t, () => {
+	!n || "playing" in t.dataset || (t.dataset.playing = "", a(t, t, () => {
 		let r = document.createElement("div");
 		r.className = "video-stage", r.append(n.content.cloneNode(!0)), t.append(r), e(r);
 	}));
-}, o = (e = document) => {
+}, s = (e = document) => {
 	e.querySelectorAll(".media-consent .choice-input").forEach((e) => e.checked = n());
-}, s = (e) => {
+}, c = (e) => {
 	let t = (e) => {
 		let t = e.target instanceof HTMLInputElement ? e.target : null;
 		t?.closest(".media-consent") && r(t.checked);
 	};
-	return e.addEventListener("change", t), o(e), () => e.removeEventListener("change", t);
-}, c = (e) => {
+	return e.addEventListener("change", t), s(e), () => e.removeEventListener("change", t);
+}, l = (e) => {
 	let t = (e) => {
 		let t = (e.target instanceof Element ? e.target.closest(".video-play") : null)?.closest(".video");
-		t && a(t);
+		t && o(t);
 	};
 	return e.addEventListener("click", t), () => e.removeEventListener("click", t);
 };
 //#endregion
-export { i, c as n, e as r, s as t };
+export { a as i, l as n, e as r, c as t };

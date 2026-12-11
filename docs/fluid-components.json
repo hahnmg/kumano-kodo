@@ -1362,13 +1362,13 @@
 	},
 	{
 		"name": "videoConsent",
-		"description": "The question asked before a YouTube or Vimeo player loads, as that sends the visitor's address to the provider. It waits in a template for the play button; own video files need none and get nothing.",
+		"description": "The question asked before a YouTube or Vimeo player loads, as that sends the visitor's address to the provider. The page layout renders it once, in a template; video.js names the provider. An own page layout needs it too.",
 		"arguments": [
 			{
-				"name": "video",
-				"type": "object",
-				"required": true,
-				"description": "The video file or reference."
+				"name": "privacy",
+				"type": "int",
+				"required": false,
+				"description": "The privacy page, linked from the question."
 			}
 		],
 		"slots": []
