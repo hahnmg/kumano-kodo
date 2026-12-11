@@ -89,7 +89,7 @@ const buildPartials = async () => {
     const { logo, logoBird } = await server.ssrLoadModule('/stories/atoms/logo.markup.ts');
     const fluid = (body) =>
       // No whitespace around the body: every newline would become a text node in the rendered markup.
-      `<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true"><f:comment>${generated}</f:comment>${body.replaceAll('\n', '')}</html>`;
+      `<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true"><f:comment>${generated}</f:comment>${body.replaceAll('\n', '')}</html>\n`;
     // Public atoms become Fluid components; their arguments are declared so extensions get a checked API.
     // One tag per line, as the hand-written components; TrimComponentOutput trims the line breaks around them.
     const argument = (name, type, description, fallback) =>
@@ -297,7 +297,7 @@ const writeXliff = async (language, name, pick, { content, locales }, product = 
     const fileName = `${locale === 'en' ? '' : `${locale}.`}${name}.xlf`;
     const original = `EXT:${product}/Resources/Private/Language/${fileName}`;
     const file =
-      `<?xml version="1.0" encoding="UTF-8"?>\n<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">\n` +
+      `<?xml version="1.0" encoding="UTF-8"?>\n<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">\n` +
       `  <file source-language="en"${target} datatype="plaintext" original="${original}" date="${xliffDate}" product-name="${product}">\n    <body>\n${units}\n    </body>\n  </file>\n</xliff>\n`;
     await writeFile(join(language, fileName), file);
   }
@@ -525,7 +525,7 @@ const buildSettings = async (themes, fonts) => {
   ];
   await writeFile(
     join(set, 'labels.xlf'),
-    `<?xml version="1.0" encoding="UTF-8"?>\n<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">\n` +
+    `<?xml version="1.0" encoding="UTF-8"?>\n<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">\n` +
       `  <file source-language="en" datatype="plaintext" original="labels" product-name="theme_kumano_kodo">\n    <body>\n${units.join('\n')}\n    </body>\n  </file>\n</xliff>\n`,
   );
 };
