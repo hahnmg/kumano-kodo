@@ -478,8 +478,13 @@
 	],
 	"pages": [
 		{
-			"name": "Kumano Home · Caramel",
+			"name": "Home",
 			"slug": "home",
+			"node": "103:3584"
+		},
+		{
+			"name": "At a glance · Caramel",
+			"slug": "at-a-glance",
 			"node": "12:2"
 		},
 		{
@@ -498,18 +503,18 @@
 			"node": "22:1579"
 		},
 		{
-			"name": "Kumano Home · Forest",
-			"slug": "home-forest",
+			"name": "At a glance · Forest",
+			"slug": "at-a-glance-forest",
 			"node": "39:1702"
 		},
 		{
-			"name": "Kumano Home · Ocean",
-			"slug": "home-ocean",
+			"name": "At a glance · Ocean",
+			"slug": "at-a-glance-ocean",
 			"node": "39:1768"
 		},
 		{
-			"name": "Kumano Home · Violet",
-			"slug": "home-violet",
+			"name": "At a glance · Violet",
+			"slug": "at-a-glance-violet",
 			"node": "39:1834"
 		},
 		{
