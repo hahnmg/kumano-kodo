@@ -29,8 +29,8 @@ Association's permission.
 The toolbar switches **language** (日本語, Deutsch, English) and **scheme**
 (light, dark). The JA · DE · EN links and the dark mode button in the site
 header do the same and keep the toolbar in step. Themes are shown as templates
-(Kumano Home · Caramel, Forest, Ocean, Violet, Mono, and the starter set in
-Mono); components render in Caramel.
+(Home · Caramel, Forest, Ocean, Violet, Mono, and the starter set in Mono);
+components render in Caramel.
 
 Sample content lives in `stories/content/en.ts`, `de.ts` and `ja.ts`, one object
 each with the same shape; `npx tsc --noEmit` reports a language that misses a

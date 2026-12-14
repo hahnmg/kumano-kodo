@@ -153,6 +153,10 @@ the date when synced.
 - [x] 2026-10-13 Page frames: section padding on `layout/section-sm` (96), as
       `.section` in code; only the Kumano Home quote keeps `layout/section`
       (large). Site frames without the footer notice, as in code
+- [x] 2026-12-14 Pages: the journal (Site · Home) is the first frame, named
+      Home, as the demo's start page; the four Kumano Home frames are At a
+      glance, the code's `/at-a-glance`. Cover page: the mist photo with the
+      name.
 
 ## Known differences between Figma and code
 
@@ -170,9 +174,9 @@ the date when synced.
 - The chapters' photo grids on Site · Home are frames below a Chapter instance
   (its sample photos hidden): the component holds two photos, the code lays out
   up to twelve per day.
-- The four Kumano Home frames match Storybook's Site › At a glance, the code's
+- The four At a glance frames match Storybook's Site › At a glance, the code's
   `/at-a-glance` page; Storybook's Home · Caramel to Mono are the journal, which
-  Figma has as Site · Home in Caramel.
+  Figma has as Home in Caramel.
 - The header dark mode toggle, menu, flyouts, slider, lightbox and sticky state
   are drawn as states; their behaviour lives in `src/scripts/`.
 
