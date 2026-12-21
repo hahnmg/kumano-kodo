@@ -2,7 +2,7 @@
 .lightbox-link {
     display: block;
     overflow: hidden;
-    cursor: zoom-in;
+    cursor: pointer;
     border-radius: var(--radius-surface);
 }
 

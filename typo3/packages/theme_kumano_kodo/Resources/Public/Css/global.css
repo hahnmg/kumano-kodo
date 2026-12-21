@@ -2224,8 +2224,28 @@ body {
 /* stories/organisms/site-footer.css */
 .site-footer {
     padding: var(--space-96) var(--gutter) var(--space-28);
-    border-top: var(--border-rule) solid var(--color-ink);
-    background: var(--color-paper);
+    background: var(--palette-dark-paper);
+}
+
+/* On a dark page the footer is the lighter ground; the line parts it from a sunk last section. */
+[data-scheme='dark'] .site-footer {
+    border-top: var(--border-hairline) solid var(--palette-dark-hair);
+    background: var(--palette-dark-sunk);
+}
+
+/* Dark in either scheme; the back-to-top button floats over the page and keeps the page's colours. */
+.site-footer > :where(:not(.back-to-top)) {
+    --color-paper: var(--palette-dark-paper);
+    --color-surface: var(--palette-dark-surface);
+    --color-sunk: var(--palette-dark-sunk);
+    --color-ink: var(--palette-dark-ink);
+    --color-muted: var(--palette-dark-muted);
+    --color-line: var(--palette-dark-line);
+    --color-hair: var(--palette-dark-hair);
+    --color-secondary: var(--palette-dark-secondary);
+    --color-accent: var(--palette-dark-accent);
+
+    color: var(--color-ink);
 }
 
 .site-footer > * {
@@ -2312,9 +2332,15 @@ body {
     color: var(--color-muted);
 }
 
+/* Keeps the last links clear of the back-to-top button, which rests on this row at the end of the page. */
+.site-footer:has(.back-to-top) .site-footer-legal {
+    padding-inline-end: calc(44px + var(--space-16));
+}
+
 .site-footer-legal ul {
     display: flex;
-    gap: var(--space-24);
+    flex-wrap: wrap;
+    gap: var(--space-8) var(--space-24);
 }
 
 @media (width <= 900px) {
