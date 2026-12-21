@@ -113,6 +113,7 @@ export const routePage = (c: Content = content()): string => {
       title: s.title,
       text: s.text,
       action: { label: s.action, href: paths.days },
+      secondaryAction: { label: s.glance, href: paths.glance },
       panel: { title: s.panelTitle, items: guide.routes, more: { label: s.panelMore, href: paths.days } },
     }) +
       section({ label: s.factsLabel, content: grid(guide.facts.map(iconFact), 4) }) +
@@ -166,8 +167,8 @@ export const daysPage = (c: Content = content()): string => {
   const stations = kumano.route.stations;
   const stays: TeaserCardProps[] = [
     { image: c.photos['misty-valley'], title: stations[1].name, meta: kumano.days[0].date, href: paths.day(1) },
-    { image: c.photos['vending-machines'], title: stations[2].name, meta: kumano.days[1].date, href: paths.place('chikatsuyu') },
-    { image: c.photos['outdoor-bath'], title: guide.entries[5].title, meta: kumano.days[2].date, href: paths.place('yunomine') },
+    { image: c.photos['vending-machines'], title: stations[2].name, meta: kumano.days[1].date, href: paths.day(2) },
+    { image: c.photos['outdoor-bath'], title: guide.entries[5].title, meta: kumano.days[2].date, href: paths.day(3) },
     { image: c.photos['ryokan-room'], title: guide.entries[7].title, meta: kumano.days[3].date, href: paths.day(4) },
   ];
   const group = (id: string, title: string, items: TeaserCardProps[]) =>

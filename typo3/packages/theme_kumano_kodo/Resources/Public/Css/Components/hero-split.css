@@ -32,6 +32,12 @@
     color: var(--color-muted);
 }
 
+.hero-split-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-12);
+}
+
 @media (width <= 900px) {
     .hero-split-inner {
         grid-template-columns: minmax(0, 1fr);

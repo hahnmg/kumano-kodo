@@ -164,6 +164,7 @@ const build = (p: Photos): LocaleContent => {
           { label: '中辺路', href: paths.route },
           { label: '小辺路', href: paths.kohechi },
           { label: 'ルートマップ', href: paths.map },
+          { label: '一覧で見る', href: paths.glance },
         ],
       },
       {
@@ -482,6 +483,7 @@ const build = (p: Photos): LocaleContent => {
       title: '四日間の中辺路',
       text: '2024年4月20日〜23日、滝尻から那智まで徒歩で。日ごとの記録、寄り道する価値のある場所、出発前に知っておきたかったこと。',
       action: '日程を見る',
+      glance: '4日間を一覧で見る',
       panelTitle: '歩き方',
       panelMore: 'すべての日程と見どころ',
       factsLabel: 'ひと目でわかる',

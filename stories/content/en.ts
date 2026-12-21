@@ -166,6 +166,7 @@ const build = (p: Photos) => {
           { label: 'Nakahechi', href: paths.route },
           { label: 'Kohechi', href: paths.kohechi },
           { label: 'Trail map', href: paths.map },
+          { label: 'At a glance', href: paths.glance },
         ],
       },
       {
@@ -503,6 +504,7 @@ const build = (p: Photos) => {
       title: 'The Nakahechi in four days',
       text: 'From Takijiri to Nachi on foot, 20 to 23 April 2024: the days, the places worth a detour and what we wish we had known before setting out.',
       action: 'See the days',
+      glance: 'All four days at a glance',
       panelTitle: 'Ways to walk it',
       panelMore: 'All days and places',
       factsLabel: 'At a glance',

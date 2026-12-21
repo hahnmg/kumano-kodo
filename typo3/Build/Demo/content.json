@@ -491,6 +491,14 @@
 									"ja": "ルートマップ"
 								},
 								"link": "page:route#map"
+							},
+							{
+								"title": {
+									"en": "At a glance",
+									"de": "Auf einen Blick",
+									"ja": "一覧で見る"
+								},
+								"link": "page:at-a-glance"
 							}
 						],
 						"tx_themekumanokodo_links": []
@@ -944,6 +952,26 @@
 					]
 				},
 				{
+					"type": "kumano_list",
+					"fields": {
+						"tx_themekumanokodo_variant": "links"
+					},
+					"items": {
+						"tx_themekumanokodo_entries": [
+							{
+								"title": {
+									"en": "All four days at a glance",
+									"de": "Alle vier Tage auf einen Blick",
+									"ja": "4日間を一覧で見る"
+								},
+								"link": "page:at-a-glance",
+								"direction": "forward"
+							}
+						],
+						"tx_themekumanokodo_links": []
+					}
+				},
+				{
 					"type": "kumano_route_map",
 					"fields": {
 						"header": {
@@ -1225,6 +1253,14 @@
 									"ja": "日程を見る"
 								},
 								"link": "page:days"
+							},
+							{
+								"title": {
+									"en": "All four days at a glance",
+									"de": "Alle vier Tage auf einen Blick",
+									"ja": "4日間を一覧で見る"
+								},
+								"link": "page:at-a-glance"
 							}
 						]
 					},
@@ -2191,7 +2227,7 @@
 									"de": "Tag 2 · 21. April",
 									"ja": "2日目 · 4月21日"
 								},
-								"link": "page:place-chikatsuyu"
+								"link": "page:day-2"
 							},
 							{
 								"image": "outdoor-bath",
@@ -2205,7 +2241,7 @@
 									"de": "Tag 3 · 22. April",
 									"ja": "3日目 · 4月22日"
 								},
-								"link": "page:place-yunomine"
+								"link": "page:day-3"
 							},
 							{
 								"image": "ryokan-room",

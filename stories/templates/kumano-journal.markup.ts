@@ -1,6 +1,7 @@
+import { link } from '../atoms/link.markup';
 import { skipLink } from '../atoms/skip-link.markup';
-import { linkRoute } from '../content/paths';
-import { section, split, stack } from '../layout/layout.markup';
+import { linkRoute, paths } from '../content/paths';
+import { cluster, section, split, stack } from '../layout/layout.markup';
 import { faqList } from '../molecules/faq-item.markup';
 import { highlight } from '../molecules/highlight.markup';
 import { newsletterForm } from '../molecules/newsletter-form.markup';
@@ -16,7 +17,7 @@ import { content, type Content } from './content';
 import { dayPhotos } from './journal-photos';
 
 // Editorial counter-proposal to Kumano Home: one chapter per day instead of repeated section formulas.
-export const kumanoJournal = ({ kumano, photos, home, ui, languages }: Content = content()): string => {
+export const kumanoJournal = ({ kumano, photos, home, pages, ui, languages }: Content = content()): string => {
   const labels = { close: ui.close, previous: ui.previous, next: ui.next, play: ui.playVideo };
   const d = home.draft;
   const chapters = dayPhotos.map((list, i) =>
@@ -52,6 +53,7 @@ export const kumanoJournal = ({ kumano, photos, home, ui, languages }: Content =
     chapters[2] +
     chapters[3] +
     bleedImage(photos['evening-rooftops'], `${d.coda} ${photos['evening-rooftops'].caption ?? ''}`, labels) +
+    section({ content: cluster([link({ label: pages.start.glance, href: paths.glance })]) }) +
     section({
       content: stack(
         [sectionHeading({ title: d.mapTitle, variant: 'with-aside', aside: home.map.aside }), routeMap(linkRoute(kumano.route))],

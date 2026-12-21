@@ -17,5 +17,10 @@ describe('hero-split', () => {
     expect(el.querySelector('.button-primary')).not.toBeNull();
     expect(el.querySelector('.media-list')).not.toBeNull();
   });
+  it('adds a secondary action beside the primary one', () => {
+    const el = mount(heroSplit({ ...props, secondaryAction: { label: 'At a glance', href: '#glance' } }));
+    expect(el.querySelector('.hero-split-actions .button-secondary')?.getAttribute('href')).toBe('#glance');
+    expect(mount(heroSplit(props)).querySelector('.button-secondary')).toBeNull();
+  });
   it('passes axe', () => expectAccessible(heroSplit(props)));
 });

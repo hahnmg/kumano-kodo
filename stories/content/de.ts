@@ -165,6 +165,7 @@ const build = (p: Photos): LocaleContent => {
           { label: 'Nakahechi', href: paths.route },
           { label: 'Kohechi', href: paths.kohechi },
           { label: 'Wegekarte', href: paths.map },
+          { label: 'Auf einen Blick', href: paths.glance },
         ],
       },
       {
@@ -497,6 +498,7 @@ const build = (p: Photos): LocaleContent => {
       title: 'Der Nakahechi in vier Tagen',
       text: 'Zu Fuß von Takijiri nach Nachi, 20. bis 23. April 2024: die Tage, die Orte, die einen Umweg lohnen, und was wir gern vor dem Aufbruch gewusst hätten.',
       action: 'Zu den Tagen',
+      glance: 'Alle vier Tage auf einen Blick',
       panelTitle: 'Wege, ihn zu gehen',
       panelMore: 'Alle Tage und Orte',
       factsLabel: 'Auf einen Blick',

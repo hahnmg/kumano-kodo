@@ -222,6 +222,7 @@ const journal = [
   chapter(2, 'day-3'),
   chapter(3, 'day-4'),
   images('fullwidth', ['evening-rooftops'], { bodytext: coda }),
+  listEl('links', {}, [{ title: t((x) => x.pages.start.glance), link: link(paths.glance), direction: 'forward' }]),
   routeMap(heading((x) => ({ title: x.home.draft.mapTitle, aside: x.home.map.aside }))),
   questions({ ...sunk, header: t((x) => x.home.draft.practicalTitle) }),
   el('kumano_newsletter', { header: t((x) => x.home.newsletter.title), bodytext: t((x) => x.home.newsletter.text) }),
@@ -256,7 +257,12 @@ const routeContent = [
       el(
         'kumano_page_top',
         { tx_themekumanokodo_variant: 'text', header: t((x) => s(x).title), bodytext: t((x) => s(x).text) },
-        { items: links({ title: t((x) => s(x).action), link: link(paths.days) }) },
+        {
+          items: links(
+            { title: t((x) => s(x).action), link: link(paths.days) },
+            { title: t((x) => s(x).glance), link: link(paths.glance) },
+          ),
+        },
       ),
     ],
     [
@@ -292,8 +298,8 @@ const stays = (x) => {
   const st = x.kumano.route.stations;
   return [
     { image: x.photos['misty-valley'], title: st[1].name, meta: x.kumano.days[0].date, href: paths.day(1) },
-    { image: x.photos['vending-machines'], title: st[2].name, meta: x.kumano.days[1].date, href: paths.place('chikatsuyu') },
-    { image: x.photos['outdoor-bath'], title: x.guide.entries[5].title, meta: x.kumano.days[2].date, href: paths.place('yunomine') },
+    { image: x.photos['vending-machines'], title: st[2].name, meta: x.kumano.days[1].date, href: paths.day(2) },
+    { image: x.photos['outdoor-bath'], title: x.guide.entries[5].title, meta: x.kumano.days[2].date, href: paths.day(3) },
     { image: x.photos['ryokan-room'], title: x.guide.entries[7].title, meta: x.kumano.days[3].date, href: paths.day(4) },
   ];
 };

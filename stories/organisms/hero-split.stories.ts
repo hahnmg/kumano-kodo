@@ -8,6 +8,7 @@ const meta: Meta<HeroSplitProps> = {
     title: s.title,
     text: s.text,
     action: { label: s.action, href: '#' },
+    secondaryAction: { label: s.glance, href: '#' },
     panel: { title: s.panelTitle, items: guide.routes, more: { label: s.panelMore, href: '#' } },
   })),
   parameters: { layout: 'fullscreen' },
